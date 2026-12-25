@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+    "description": "Validating References with Lifetimes, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/scope/lifetime.html",
+    "description": "Lifetimes, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/lifetime-elision.html",
+    "description": "Lifetime elision, in the Rust reference"
+  }
+]

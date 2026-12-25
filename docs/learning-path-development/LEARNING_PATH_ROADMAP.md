@@ -234,33 +234,33 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: Defining and implementing a trait, default methods, trait bounds, `impl Trait` and `where`.
 - **Concept Exercise**: *Airport Robot* (`airport-robot`, existing story, from `go/airport-robot`): greet travellers in different languages through one trait.
 
-### `ordering`
+### `ordering` ✅
 
 - **Prerequisites**: `traits`, `iterators`
 - **Teaches**: `PartialEq`, `Eq`, `PartialOrd` and `Ord`, deriving them, `cmp`, `Ordering`, `sort_by` and `sort_by_key`, and `total_cmp`.
 - **Concept Exercise**: *Blorkemon Cards* (`blorkemon-cards`, existing story, from `elm/blorkemon-cards`): compare and sort trading cards.
 
-### `operator-overloading`
+### `operator-overloading` ✅
 
 - **Prerequisites**: `traits`
 - **Teaches**: `Add`, `Sub`, `Mul` and `Neg`, associated types, and traits between different types.
 - **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`): calculate with amounts of money in a currency.
 
-### `conversions`
+### `conversions` ✅
 
 - **Prerequisites**: `traits`, `error-propagation`
 - **Teaches**: `From` and `Into`, `TryFrom`, `FromStr`, and `Display`.
 - **Concept Exercise**: *Magical Measurements* (`magical-measurements`, existing story, from `cairo/magical-measurements`): convert between units of measurement.
 
-### `implementing-iterators`
+### `implementing-iterators` ✅
 
 - **Prerequisites**: `traits`, `iterators`
 - **Teaches**: The `Iterator` trait, `next`, `type Item`, infinite iterators, `take` and `take_while`.
 - **Concept Exercise**: *Lucas Numbers* (`lucas-numbers`, existing story, from `elixir/lucas-numbers`): generate a sequence like the Fibonacci numbers, as far as it is needed.
 
-### `lifetimes`
+### `lifetimes` ✅
 
-- **Prerequisites**: `generics`, `slices`
+- **Prerequisites**: `generics`, `iterators`
 - **Teaches**: What a lifetime says, elision, naming lifetimes in functions and structs, and `'static`.
 - **Concept Exercise**: *Poetry Club* (`poetry-club`, existing story, from `swift/poetry-club`): pick lines and phrases out of poems without copying them.
 - **Note**: The compiler checks the concept, so the signatures and a struct in the stub return borrowed text.

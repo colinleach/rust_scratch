@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs",
+      "Cargo.toml"
+    ],
+    "test": [
+      "tests/blorkemon_cards.rs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.rs"
+    ]
+  },
+  "forked_from": [
+    "elm/blorkemon-cards"
+  ],
+  "blurb": "Learn about ordering by comparing and sorting trading cards."
+}

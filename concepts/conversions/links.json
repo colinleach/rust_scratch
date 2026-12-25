@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/conversion.html",
+    "description": "Conversion, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/convert/index.html",
+    "description": "The documentation of conversions in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/fmt/trait.Display.html",
+    "description": "The documentation of `Display` in the standard library"
+  }
+]

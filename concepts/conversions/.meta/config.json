@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Traits describe how one type turns into another: `From` if it always works, `TryFrom` if it may fail, and `FromStr` and `Display` for text."
+}

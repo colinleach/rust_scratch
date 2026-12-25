@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "`cmp` compares two values, and gives an `Ordering`. Derive the order of your own types, and sort by any rule with `sort_by` and `sort_by_key`."
+}

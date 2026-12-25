@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Operators such as `+` and `*` are methods of traits. Implement `Add`, `Sub`, `Mul` or `Neg` to use the operators with your own types."
+}

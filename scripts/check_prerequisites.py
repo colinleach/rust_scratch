@@ -104,6 +104,7 @@ ALLOWED = {
     ("elyses-enchantments", "slices"): "the introduction explains the type, as was done for &str",
     ("go", "closures"): "the introduction explains the argument of map_err",
     ("mecha-munch-management", "closures"): "the introduction explains the argument of and_modify",
+    ("magical-measurements", "closures"): "the argument of map_err, as in error-propagation",
     ("log-levels", "references"): "the introduction explains joining with &",
 }
 

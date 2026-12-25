@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A type becomes an iterator when it has a method `next`. All the other iterator methods come for free, and the series may even be endless."
+}

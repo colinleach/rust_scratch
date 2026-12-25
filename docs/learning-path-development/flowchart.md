@@ -121,16 +121,22 @@ style traits fill:#0f0
 
 traits -->|ordering| ordering["blorkemon-cards"]
 iterators -->|ordering| ordering["blorkemon-cards"]
+style ordering fill:#0f0
 
 traits -->|operator-overloading| operator-overloading["hyperia-forex"]
+style operator-overloading fill:#0f0
 
 traits -->|conversions| conversions["magical-measurements"]
 error-propagation -->|conversions| conversions["magical-measurements"]
+style conversions fill:#0f0
 
 traits -->|implementing-iterators| implementing-iterators["lucas-numbers"]
 iterators -->|implementing-iterators| implementing-iterators["lucas-numbers"]
+style implementing-iterators fill:#0f0
 
 generics -->|lifetimes| lifetimes["poetry-club"]
+iterators -->|lifetimes| lifetimes["poetry-club"]
+style lifetimes fill:#0f0
 
 traits -->|trait-objects| trait-objects["remote-control-competition"]
 boxes -->|trait-objects| trait-objects["remote-control-competition"]

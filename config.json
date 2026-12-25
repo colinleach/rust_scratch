@@ -449,6 +449,75 @@
           "string-formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blorkemon-cards",
+        "name": "Blorkemon Cards",
+        "uuid": "29d281dd-bb68-4fa2-8ea7-b7b792b9584a",
+        "difficulty": 1,
+        "concepts": [
+          "ordering"
+        ],
+        "prerequisites": [
+          "traits",
+          "iterators"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "hyperia-forex",
+        "name": "Hyperia Forex",
+        "uuid": "da1601b9-7cc6-43bc-a6f0-f0bdfd3f08e5",
+        "difficulty": 1,
+        "concepts": [
+          "operator-overloading"
+        ],
+        "prerequisites": [
+          "traits"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "magical-measurements",
+        "name": "Magical Measurements",
+        "uuid": "04d3b1b7-c638-474b-bfde-aa203ae70192",
+        "difficulty": 1,
+        "concepts": [
+          "conversions"
+        ],
+        "prerequisites": [
+          "traits",
+          "error-propagation"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "lucas-numbers",
+        "name": "Lucas Numbers",
+        "uuid": "cd7ca090-faa3-465f-a611-eddefaa4a9af",
+        "difficulty": 1,
+        "concepts": [
+          "implementing-iterators"
+        ],
+        "prerequisites": [
+          "traits",
+          "iterators"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "poetry-club",
+        "name": "Poetry Club",
+        "uuid": "9d4631e6-3ce0-4800-aacf-58d707b1c4b5",
+        "difficulty": 1,
+        "concepts": [
+          "lifetimes"
+        ],
+        "prerequisites": [
+          "generics",
+          "iterators"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1889,6 +1958,31 @@
       "uuid": "ad73a7b0-065d-4dbe-8876-9346c1fc4333",
       "slug": "traits",
       "name": "Traits"
+    },
+    {
+      "uuid": "1cb1cc0b-1ac8-4301-844f-5200fa32a94a",
+      "slug": "ordering",
+      "name": "Ordering"
+    },
+    {
+      "uuid": "a730c938-4acd-43e6-bb9a-b44a9f7b4629",
+      "slug": "operator-overloading",
+      "name": "Operator Overloading"
+    },
+    {
+      "uuid": "c9a48f9a-0c9a-44b6-9f49-dd2d128f47ee",
+      "slug": "conversions",
+      "name": "Conversions"
+    },
+    {
+      "uuid": "fe70e83e-d11d-45bb-aa67-6d2ad02e0f84",
+      "slug": "implementing-iterators",
+      "name": "Implementing Iterators"
+    },
+    {
+      "uuid": "105646b0-83e4-4610-aca4-aab7e76256e9",
+      "slug": "lifetimes",
+      "name": "Lifetimes"
     }
   ],
   "key_features": [

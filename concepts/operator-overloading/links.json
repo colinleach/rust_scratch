@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/ops/index.html",
+    "description": "The documentation of the operator traits in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/trait/ops.html",
+    "description": "Operator Overloading, in Rust by Example"
+  }
+]

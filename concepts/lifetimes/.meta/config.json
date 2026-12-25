@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A lifetime says how long a reference is valid. Name lifetimes to tell the compiler which argument a returned reference comes from, or to keep references in a struct."
+}

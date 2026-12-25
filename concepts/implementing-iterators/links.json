@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/iter/index.html#implementing-iterator",
+    "description": "Implementing Iterator, in the documentation of the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/trait/iter.html",
+    "description": "Iterators, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html",
+    "description": "The documentation of `Iterator`, with all its methods"
+  }
+]

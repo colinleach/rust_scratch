@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/cmp/index.html",
+    "description": "The documentation of comparing in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.slice.html#method.sort_by",
+    "description": "The documentation of `sort_by` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/appendix-03-derivable-traits.html",
+    "description": "Derivable Traits, in The Rust Programming Language"
+  }
+]
