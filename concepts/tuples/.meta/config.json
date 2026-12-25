@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A tuple groups a fixed number of values, which may have different types. Take it apart with a pattern, or by position."
+}

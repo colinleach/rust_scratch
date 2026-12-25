@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Rust has two types for text: `&str`, for text that is only looked at, and `String`, for text that is built while the program runs."
+}

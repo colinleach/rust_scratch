@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/flow_control/for.html",
+    "description": "for loops, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/ops/struct.RangeInclusive.html",
+    "description": "The documentation of `RangeInclusive` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/expressions/range-expr.html",
+    "description": "Range expressions, in the Rust reference"
+  }
+]

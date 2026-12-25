@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A range such as `1..5` or `1..=5` stands for a series of values. Use it to repeat code with `for`, or to test whether a value lies within limits."
+}

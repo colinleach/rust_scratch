@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/fmt/index.html",
+    "description": "The documentation of formatting in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/hello/print.html",
+    "description": "Formatted print, in Rust by Example"
+  }
+]

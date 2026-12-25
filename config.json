@@ -97,6 +97,84 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "interest-is-interesting",
+        "name": "Interest is Interesting",
+        "uuid": "2e81d13b-6288-42bc-b4e6-66b3e936fe50",
+        "difficulty": 1,
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "chessboard",
+        "name": "Chessboard",
+        "uuid": "3961271d-3bfc-4b0e-8c2a-88a1cd6bfaa7",
+        "difficulty": 1,
+        "concepts": [
+          "ranges"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "94367785-861e-48ed-b573-8000e3dd275d",
+        "difficulty": 1,
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "faa671d1-d41a-4d6d-bc9b-58855c998001",
+        "difficulty": 1,
+        "concepts": [
+          "string-formatting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "48eea512-fe8e-4121-af55-871277ffe283",
+        "difficulty": 1,
+        "concepts": [
+          "pattern-matching"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "tisbury-treasure-hunt",
+        "name": "Tisbury Treasure Hunt",
+        "uuid": "e934ec5f-f376-4d48-8b7d-a68c8e32bd8b",
+        "difficulty": 1,
+        "concepts": [
+          "tuples"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1407,6 +1485,36 @@
       "uuid": "79096cc5-a231-4963-8ade-ffa4ac50d7ba",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "a21db77c-8d77-42c2-a90d-4388fe8e166f",
+      "slug": "loops",
+      "name": "Loops"
+    },
+    {
+      "uuid": "16133094-b444-466d-977f-cd2d49b4246b",
+      "slug": "ranges",
+      "name": "Ranges"
+    },
+    {
+      "uuid": "cb11ef40-c82f-4ab1-9691-7fd617f35ef5",
+      "slug": "strings",
+      "name": "Strings"
+    },
+    {
+      "uuid": "e33f185a-fe00-4ea6-a626-968e035fd701",
+      "slug": "string-formatting",
+      "name": "String Formatting"
+    },
+    {
+      "uuid": "0ccf900a-ed27-41cb-9f81-b3efb5724a01",
+      "slug": "pattern-matching",
+      "name": "Pattern Matching"
+    },
+    {
+      "uuid": "32b1471c-a162-47c1-9e94-f6486ac5e9e9",
+      "slug": "tuples",
+      "name": "Tuples"
     }
   ],
   "key_features": [

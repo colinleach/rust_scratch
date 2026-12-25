@@ -65,7 +65,7 @@ FEATURES = {
     "pattern-matching": r"\bmatch\b",
     "tuples": r"\b[a-z_]\w*\.[0-9]\b|-> \([^)]*,|\blet \(",
     "ownership": r"\.clone\(|\bdrop\(",
-    "references": r"&mut \w|&(?!str\b|mut\b|'|&)\w",
+    "references": r"&mut \w|&(?!str\b|mut\b|'|&)\w+\b(?!\[)",
     "vectors": r"\bVec\b|\bvec!",
     "slices": r"&(?:mut )?\[",
     "chars": r"\bchar\b|\.chars\(",
@@ -85,10 +85,10 @@ FEATURES = {
     "generics": r"^\s*(?:pub )?(?:fn|struct|enum) \w+<(?!'\w+>)",
     "traits": r"^\s*(?:pub )?trait\b|^\s*impl\b.* for \w",
     "ordering": r"\b(?:Ordering|PartialOrd|Ord)\b|\.(?:cmp|sort_by|sort_by_key|total_cmp)\b",
-    "operator-overloading": r"\bops::|\bimpl\b.*\b(?:Add|Sub|Mul|Neg)\b",
+    "operator-overloading": r"\bops::(?!Range)|\bimpl\b.*\b(?:Add|Sub|Mul|Neg)\b",
     "conversions": r"\b(?:TryFrom|FromStr|Into)\b|\bimpl.* From<",
     "implementing-iterators": r"\bIterator for\b",
-    "lifetimes": r"<'[a-z]\w*[,>]|&'[a-z]",
+    "lifetimes": r"<'[a-z]\w*[,>]|&'(?!static)[a-z]",
     "trait-objects": r"\bdyn\b",
     "reference-counting": r"\bRc\b",
     "interior-mutability": r"\b(?:Ref)?Cell\b",
@@ -99,6 +99,9 @@ FEATURES = {
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
 ALLOWED = {
+    ("chessboard", "chars"): "the introduction explains ranges of char",
+    ("chessboard", "references"): "contains needs a &, which the introduction explains",
+    ("log-levels", "references"): "the introduction explains joining with &",
 }
 
 

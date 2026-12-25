@@ -25,12 +25,12 @@ println!("{:08b} {:x}", 165, 165); // => 10100101 a5
 
 ## Operators
 
-| Operator | Name         | A bit of the result is 1 if              |
-| -------- | ------------ | ---------------------------------------- |
-| `&`      | and          | both bits are 1                          |
-| `\|`     | or           | at least one of the bits is 1            |
-| `^`      | exclusive or | the two bits differ                      |
-| `!`      | not          | the bit was 0                            |
+| Operator | Name         | A bit of the result is 1 if   |
+| -------- | ------------ | ----------------------------- |
+| `&`      | and          | both bits are 1               |
+| `\|`     | or           | at least one of the bits is 1 |
+| `^`      | exclusive or | the two bits differ           |
+| `!`      | not          | the bit was 0                 |
 
 ```rust
 println!("{:04b}", 0b1100 & 0b1010); // => 1000
@@ -46,12 +46,12 @@ Python and JavaScript write it `~`, which Rust does not have.
 
 A [*mask*][wiki-mask] is a number that picks out some of the bits of another:
 
-| Task                               | Expression      |
-| ---------------------------------- | --------------- |
-| keep only the bits in the mask     | `value & mask`  |
-| set the bits in the mask to 1      | `value \| mask` |
-| clear the bits in the mask to 0    | `value & !mask` |
-| flip the bits in the mask          | `value ^ mask`  |
+| Task                            | Expression      |
+| ------------------------------- | --------------- |
+| keep only the bits in the mask  | `value & mask`  |
+| set the bits in the mask to 1   | `value \| mask` |
+| clear the bits in the mask to 0 | `value & !mask` |
+| flip the bits in the mask       | `value ^ mask`  |
 
 `1 << n` makes a mask for the single bit at position `n`, counting from 0 on the right.
 

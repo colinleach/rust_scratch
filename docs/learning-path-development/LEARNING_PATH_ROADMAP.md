@@ -71,41 +71,41 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `&`, `|`, `^`, `!`, `<<` and `>>`, unsigned types, and binary and hexadecimal literals.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `let mut`, assignment and `+=`, `while`, `loop` with `break`, and `continue`.
   `about.md` also covers `break` with a value, labels, and shadowing compared with mutation.
 - **Concept Exercise**: *Interest is Interesting* (`interest-is-interesting`, existing story, from `cpp/interest-is-interesting`): work out how a savings account grows year by year.
 
-### `ranges`
+### `ranges` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: `a..b` and `a..=b`, `for` over a range, `rev`, `step_by`, and `contains`.
-- **Concept Exercise**: *Chessboard* (`chessboard`, existing story, from `julia/chessboard`): describe the ranks, files and squares of a chessboard.
+- **Concept Exercise**: *Chessboard* (`chessboard`, existing story, from `julia/chessboard`): describe the ranks and files of a chessboard, and count grains of rice on its squares.
 - **Note**: `char` ranges need one sentence of explanation.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
-- **Teaches**: String literals and `&str` as a whole, `String`, `len` in bytes, `trim`, `to_uppercase`, `replace`, `contains`, `starts_with`, `to_string`, and comparing strings.
+- **Teaches**: String literals and `&str` as a whole, `String`, `len` in bytes, `trim`, `to_uppercase`, `replace`, `contains`, `starts_with`, `to_string`, joining with `+`, slices of ASCII text such as `&s[1..4]`, and comparing strings.
   `about.md` also covers escapes, raw strings and UTF-8.
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`): extract the level and message from log lines.
 - **Note**: `&str` is presented as one type; `references` explains the `&`.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `format!`, names and expressions in `{}`, width, alignment, padding and precision, and `println!`.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings.
 
-### `pattern-matching`
+### `pattern-matching` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `match` on numbers and strings, exhaustiveness, `_`, `|`, ranges, bindings and guards.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 
-### `tuples`
+### `tuples` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: Tuples, `.0`, destructuring in `let`, parameters and `match`, and the unit type `()`.
@@ -134,7 +134,8 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 ### `slices`
 
 - **Prerequisites**: `vectors`
-- **Teaches**: `&[T]` and `&mut [T]`, ranges as indexes, `for` over a slice, `first`, `last`, `contains`, and slices accepting arrays and vectors.
+- **Teaches**: `&[T]` and `&mut [T]`, ranges as indexes, `for` over a slice, `contains`, and slices accepting arrays and vectors.
+  `about.md` also covers `first` and `last`, which return an `Option`.
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query daily bird counts, and fix a mistake in place.
 
 ### `chars`
@@ -145,13 +146,13 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `structs`
 
-- **Prerequisites**: `ownership`
+- **Prerequisites**: `references`
 - **Teaches**: Defining a `struct`, fields, creating and updating values, field init shorthand, update syntax, `#[derive(Debug, Clone, PartialEq)]`, and tuple structs.
 - **Concept Exercise**: *Bandwagoner* (`bandwagoner`, existing story, from `fsharp/bandwagoner`): model sports teams and their coaches.
 
 ### `methods`
 
-- **Prerequisites**: `structs`, `references`
+- **Prerequisites**: `structs`
 - **Teaches**: `impl` blocks, associated functions such as `new`, `&self`, `&mut self` and `self`, and `Self`.
 - **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, and display its distance and battery.
 
@@ -163,7 +164,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `options`
 
-- **Prerequisites**: `enums`, `references`
+- **Prerequisites**: `enums`
 - **Teaches**: `Option`, `Some` and `None`, `match`, `if let` and `let else`, `unwrap_or`, `map`, `is_some`, and why there is no null.
 - **Concept Exercise**: *Pizza Slices* (`pizza-slices`, existing story, from `swift/pizza-slices`): compute the size of a slice when the input may be missing or invalid.
 

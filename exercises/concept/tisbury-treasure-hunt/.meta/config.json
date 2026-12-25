@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs",
+      "Cargo.toml"
+    ],
+    "test": [
+      "tests/tisbury_treasure_hunt.rs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.rs"
+    ]
+  },
+  "forked_from": [
+    "fsharp/tisbury-treasure-hunt"
+  ],
+  "blurb": "Learn about tuples by helping two friends to find a treasure."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Build text from values with `format!`: put them in braces, and choose their width, alignment and number of digits."
+}

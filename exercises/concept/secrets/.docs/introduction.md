@@ -21,12 +21,12 @@ The rightmost bit is at position 0.
 
 ### Operators
 
-| Operator | Name         | A bit of the result is 1 if              |
-| -------- | ------------ | ---------------------------------------- |
-| `&`      | and          | both bits are 1                          |
-| `\|`     | or           | at least one of the bits is 1            |
-| `^`      | exclusive or | the two bits differ                      |
-| `!`      | not          | the bit was 0                            |
+| Operator | Name         | A bit of the result is 1 if   |
+| -------- | ------------ | ----------------------------- |
+| `&`      | and          | both bits are 1               |
+| `\|`     | or           | at least one of the bits is 1 |
+| `^`      | exclusive or | the two bits differ           |
+| `!`      | not          | the bit was 0                 |
 
 ```rust
 0b1100 & 0b1010; // => 8

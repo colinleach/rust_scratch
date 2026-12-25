@@ -4,10 +4,10 @@
 
 The [comparison operators][ref-reference-comparison] give a `bool`:
 
-| Operator   | Meaning                            |
-| ---------- | ---------------------------------- |
-| `==`, `!=` | equal, not equal                   |
-| `<`, `<=`  | less than, less than or equal      |
+| Operator   | Meaning                             |
+| ---------- | ----------------------------------- |
+| `==`, `!=` | equal, not equal                    |
+| `<`, `<=`  | less than, less than or equal       |
 | `>`, `>=`  | greater than, greater than or equal |
 
 ```rust

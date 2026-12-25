@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html#the-tuple-type",
+    "description": "The Tuple Type, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/primitives/tuples.html",
+    "description": "Tuples, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.tuple.html",
+    "description": "The documentation of tuples in the standard library"
+  }
+]

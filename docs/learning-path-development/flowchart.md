@@ -30,16 +30,22 @@ conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals -->|loops| loops["interest-is-interesting"]
+style loops fill:#0f0
 
 loops -->|ranges| ranges["chessboard"]
+style ranges fill:#0f0
 
 conditionals -->|strings| strings["log-levels"]
+style strings fill:#0f0
 
 strings -->|string-formatting| string-formatting["party-robot"]
+style string-formatting fill:#0f0
 
 strings -->|pattern-matching| pattern-matching["blackjack"]
+style pattern-matching fill:#0f0
 
 pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+style tuples fill:#0f0
 
 string-formatting -->|ownership| ownership["cloakroom"]
 tuples -->|ownership| ownership["cloakroom"]

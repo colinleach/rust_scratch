@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch08-02-strings.html",
+    "description": "Storing UTF-8 Encoded Text with Strings, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.str.html",
+    "description": "The documentation of `str`, with all its methods"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/str.html",
+    "description": "Strings, in Rust by Example"
+  }
+]

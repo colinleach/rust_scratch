@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "`match` compares a value with a list of patterns, and chooses the first that fits. The compiler checks that no value has been forgotten."
+}

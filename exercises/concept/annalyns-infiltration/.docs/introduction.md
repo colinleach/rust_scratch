@@ -6,11 +6,11 @@ The type `bool` has two values, `true` and `false`, always in lower case.
 
 Three operators work on them:
 
-| Operator | Meaning | Result                                 |
-| -------- | ------- | -------------------------------------- |
-| `!`      | not     | the opposite value                     |
-| `&&`     | and     | `true` if both sides are `true`        |
-| `\|\|`   | or      | `true` if at least one side is `true`  |
+| Operator | Meaning | Result                                |
+| -------- | ------- | ------------------------------------- |
+| `!`      | not     | the opposite value                    |
+| `&&`     | and     | `true` if both sides are `true`       |
+| `\|\|`   | or      | `true` if at least one side is `true` |
 
 ```rust
 !true; // => false

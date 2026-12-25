@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html",
+    "description": "Pattern Syntax, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/flow_control/match.html",
+    "description": "match, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/patterns.html",
+    "description": "Patterns, in the Rust reference"
+  }
+]
