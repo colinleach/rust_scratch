@@ -3,7 +3,10 @@ pub fn is_emphatic(ratings: &[u32]) -> bool {
 }
 
 pub fn to_binary(ratings: &[u32]) -> Vec<u32> {
-    ratings.iter().map(|rating| rating / 5).collect()
+    ratings
+        .iter()
+        .map(|rating| if *rating == 5 { 1 } else { 0 })
+        .collect()
 }
 
 pub fn average_rating(ratings: &[u32]) -> f64 {

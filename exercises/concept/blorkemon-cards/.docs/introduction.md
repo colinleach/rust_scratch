@@ -5,6 +5,7 @@
 ### Comparing two values
 
 The method `cmp` compares two values, and returns an `Ordering`.
+It takes a reference to the other value, which text in quotes is already.
 This is an enum with three variants:
 
 ```rust

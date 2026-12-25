@@ -66,4 +66,8 @@ impl<G: Greeter> Greeter for Loud<G> {
     fn greet(&self, name: &str) -> String {
         self.greeter.greet(name).to_uppercase()
     }
+
+    fn farewell(&self, name: &str) -> String {
+        self.greeter.farewell(name).to_uppercase()
+    }
 }

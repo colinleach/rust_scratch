@@ -20,6 +20,7 @@ Teach the `traits` concept: defining methods for a trait, and writing functions 
 
 - The tests define greeters of their own, so the trait is given in the stub.
 - `Portuguese` has no `impl` block in the stub, and the tests use it only through `welcome_from_lisbon`.
+- The stub for `Loud` has no `farewell`, so that students see what a default method can hide.
 
 ## Concepts
 

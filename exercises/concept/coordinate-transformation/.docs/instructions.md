@@ -14,6 +14,7 @@ A *transformation* is a function or closure that takes a point and returns a poi
 
 Some of the functions in this exercise return a closure.
 Their stubs contain one already, with a `todo!` in it, since the stub would not compile without it.
+The stub of `transform_all` calls `transformation` only so that this parameter is used, and not as a clue.
 
 ## 1. Translate the coordinates
 

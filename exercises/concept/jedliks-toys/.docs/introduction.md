@@ -70,12 +70,13 @@ A type can have several `impl` blocks.
 
 ### Associated functions
 
-A function without `self`, such as `new`, is called with the name of the type and `::`, as in `Jar::new(2)`.
-It is known as an *associated function*, and mostly creates a value.
+All the functions in an `impl` block are known as *associated functions*.
+One without `self`, such as `new`, is called with the name of the type and `::`, as in `Jar::new(2)`.
+It mostly creates a value.
 
 The name `new` has no special meaning, but it is what everybody expects.
 
 ### Hiding the fields
 
-The fields of `Jar` are not `pub`, so code in other files can only use its `pub` methods.
+The fields of `Jar` are not `pub`, so code in other files could use only those methods that are marked with `pub`.
 You can then change the fields later, without breaking that code.

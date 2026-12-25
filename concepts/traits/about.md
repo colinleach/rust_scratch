@@ -177,6 +177,31 @@ impl Doubled for u32 {
 
 But [either the trait or the type has to be yours][ref-reference-orphan].
 You cannot implement a trait of the standard library for a type of the standard library, since two crates might do it differently.
+A type of your own between the `<` and `>` of the trait counts as well, as in `impl From<Celsius> for f64`.
+
+## `Drop`
+
+The trait [`Drop`][ref-std-drop] has a method that Rust calls when a value is [dropped][concept-ownership]:
+
+```rust
+struct Guest;
+
+impl Drop for Guest {
+    fn drop(&mut self) {
+        println!("goodbye");
+    }
+}
+
+{
+    let guest = Guest;
+    println!("welcome");
+}
+// => welcome
+// => goodbye
+```
+
+This is how files are closed, and locks are released.
+You need it only for types that have something to clean up.
 
 ## More in a trait
 
@@ -221,6 +246,7 @@ println!("{Dog}"); // => a good dog
 [concept-implementing-iterators]: https://exercism.org/tracks/rust/concepts/implementing-iterators
 [concept-operator-overloading]: https://exercism.org/tracks/rust/concepts/operator-overloading
 [concept-ordering]: https://exercism.org/tracks/rust/concepts/ordering
+[concept-ownership]: https://exercism.org/tracks/rust/concepts/ownership
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
 [concept-trait-objects]: https://exercism.org/tracks/rust/concepts/trait-objects
 [ref-book-bounds]: https://doc.rust-lang.org/book/ch10-02-traits.html#using-traits-as-parameters
@@ -228,3 +254,4 @@ println!("{Dog}"); // => a good dog
 [ref-book-traits]: https://doc.rust-lang.org/book/ch10-02-traits.html
 [ref-reference-orphan]: https://doc.rust-lang.org/reference/items/implementations.html#orphan-rules
 [ref-std-display]: https://doc.rust-lang.org/std/fmt/trait.Display.html
+[ref-std-drop]: https://doc.rust-lang.org/std/ops/trait.Drop.html

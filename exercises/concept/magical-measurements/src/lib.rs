@@ -50,6 +50,7 @@ impl FromStr for Essence {
 
 impl fmt::Display for Elixir {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+        // `{:p}` is there only to use the parameter `f`.
         todo!("write {self:?} into {:p}", f)
     }
 }

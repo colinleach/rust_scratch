@@ -67,3 +67,5 @@ fn weather(is_sunny: bool, degrees: i32) -> &'static str {
 
 weather(true, 18); // => "park"
 ```
+
+The pattern `25..` fits 25 and everything above it.

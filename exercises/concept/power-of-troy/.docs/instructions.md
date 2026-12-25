@@ -18,7 +18,7 @@ If they had a power before, the new one replaces it.
 ```rust
 let mut eleven = Human { own_power: None, influenced_by: None };
 manifest_power(&mut eleven, "psychokinesis");
-eleven.own_power.unwrap().effect; // => "psychokinesis"
+eleven.own_power.unwrap().effect == "psychokinesis"; // => true
 ```
 
 ## 2. Use the power
@@ -36,7 +36,7 @@ let mut pamela = Human { own_power: None, influenced_by: None };
 let mut werner = Human { own_power: None, influenced_by: None };
 manifest_power(&mut pamela, "control pheromones");
 use_power(&pamela, &mut werner);
-werner.influenced_by.unwrap().effect; // => "control pheromones"
+werner.influenced_by.unwrap().effect == "control pheromones"; // => true
 ```
 
 ## 3. Measure the intensity of a power

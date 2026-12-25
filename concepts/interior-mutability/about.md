@@ -21,7 +21,7 @@ visits.get(); // => 10
 ```
 
 `get` needs a type that is `Copy`.
-For other types, `replace`, `take` and `set` still work.
+For other types, `replace` and `set` still work, and so does `take`, if the type has a default value.
 
 A `Cell` cannot panic, and costs nothing, so prefer it for numbers, flags and other small values.
 

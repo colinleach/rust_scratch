@@ -11,7 +11,7 @@ It was started on 2026-12-25.
   The user accepted the order of the concepts on 2026-12-25.
 - All 47 concepts are written, and the 42 of them that have an exercise have theirs, all with status `wip`.
 - They were checked with the scripts and with trial solutions, and reviewed with the skill `review-syllabus` on 2026-12-25, but **not by a person**.
-  The report is `syllabus-review.md`; its "Must fix" findings and its seven themes have been applied, and the other suggestions and nits are open.
+  The report is `syllabus-review.md`; nearly all its findings have been applied, and its last section lists those that were not.
 
 ## Decisions
 
@@ -31,7 +31,8 @@ It was started on 2026-12-25.
 
 ## Deferred work
 
-- **A review by a person**, and the other suggestions and nits in `syllabus-review.md`.
+- **A review by a person**.
+- **For the launch**: mention the syllabus in `docs/LEARNING.md` and `docs/CONTRIBUTING.md`, and check that `idris/cloakroom`, which `cloakroom` names as its source, has been published.
 - **Icons**: the website has none for `currency-exchange`, `cloakroom`, `password-checker`, `go`, `mecha-munch-management`, `librarians-ledger`, `gotta-snatch-em-all`, `airport-robot`, `blorkemon-cards`, `magical-measurements`, `lucas-numbers` and `visitors-book`.
   The skill `request-exercise-icon` asks for one, in a public issue.
 - **The test runner** gives no `task_id`, so the website cannot group tests by task.

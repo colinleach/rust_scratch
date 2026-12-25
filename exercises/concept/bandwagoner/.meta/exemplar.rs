@@ -6,8 +6,8 @@ pub struct Coach {
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct Stats {
-    wins: u32,
-    losses: u32,
+    pub wins: u32,
+    pub losses: u32,
 }
 
 #[derive(Debug, Clone, PartialEq)]

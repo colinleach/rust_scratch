@@ -24,6 +24,7 @@ let scores = vec![7, 2, 9];
 scores[0]; // => 7
 scores[2]; // => 9
 scores.len(); // => 3
+scores.is_empty(); // => false
 ```
 
 There is no value at the position `scores.len()`, and asking for it stops the program with a panic.
@@ -51,6 +52,7 @@ scores; // => [7, 3, 9]
 ```
 
 `pop` removes the last value.
+It also returns it, in a form that the later concept Options explains, and the semicolon throws that away.
 `remove` removes the value at the given position, and returns it.
 
 ### Vectors as arguments
@@ -64,7 +66,8 @@ There are three types to choose from:
 | `&mut [u32]`    | also replace values        |
 | `&mut Vec<u32>` | also add and remove values |
 
-`&[u32]` relates to `Vec<u32>` as `&str` does to `String`.
+`&[u32]` is called a *slice*, and relates to `Vec<u32>` as `&str` does to `String`.
+You can also make one directly from its values, as in `&[7, 2, 9]`.
 The call is the same as for any other reference:
 
 ```rust

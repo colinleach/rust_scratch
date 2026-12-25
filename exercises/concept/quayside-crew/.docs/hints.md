@@ -19,7 +19,7 @@
 ## 3. Survive an accident
 
 - [`join`][ref-std-join] returns a `Result`.
-- One method turns a `Result` into an `Option`.
+- [`ok`][ref-std-ok] turns a `Result` into an `Option`, and a `match` works as well.
 
 ## 4. Weigh the cargo of two ships
 
@@ -35,4 +35,5 @@
 [concept-threads]: https://exercism.org/tracks/rust/concepts/threads
 [ref-book-threads]: https://doc.rust-lang.org/book/ch16-01-threads.html
 [ref-std-join]: https://doc.rust-lang.org/std/thread/struct.JoinHandle.html#method.join
+[ref-std-ok]: https://doc.rust-lang.org/std/result/enum.Result.html#method.ok
 [ref-std-scope]: https://doc.rust-lang.org/std/thread/fn.scope.html

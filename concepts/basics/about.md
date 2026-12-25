@@ -121,7 +121,7 @@ fn tiles(boxes: i32) -> i32 {
 tiles(3); // => 36
 ```
 
-The type of a constant is compulsory, and its name is in capital letters.
+The type of a constant is compulsory, and by convention its name is in capital letters.
 
 ## Types
 

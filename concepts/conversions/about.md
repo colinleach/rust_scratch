@@ -67,6 +67,7 @@ Guest::new("Ada").name; // => "Ada"
 
 The operator [`?`][concept-error-propagation] calls `from` on the error.
 If your type of error has a `From` for another error, `?` converts it without a `map_err`.
+That concept has an example.
 
 ## `TryFrom`
 

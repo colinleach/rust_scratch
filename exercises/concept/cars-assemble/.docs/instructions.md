@@ -7,7 +7,6 @@ At its lowest speed, 1, the line produces 221 cars each hour.
 The production increases in step with the speed, so at speed 4 it produces 4 * 221 = 884 cars each hour.
 However, at higher speeds more cars have faults, and faulty cars have to be thrown away.
 
-You have three tasks.
 Each function takes one argument, the speed, which is always from 0 to 10.
 
 ## 1. Calculate the success rate

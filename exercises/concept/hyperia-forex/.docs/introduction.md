@@ -39,6 +39,10 @@ These are the most common operator traits, all of them in `std::ops`:
 
 The methods take `self` by value.
 Deriving `Copy` lets you use a value again afterwards.
+If you have a reference, such as from a loop, put a `*` in front of it.
+
+`+=` has a trait of its own, `AddAssign`.
+With `Add` alone, write `total = total + amount`.
 
 ### Two different types
 

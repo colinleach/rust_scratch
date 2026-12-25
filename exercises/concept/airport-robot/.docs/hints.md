@@ -8,7 +8,7 @@
 ## 1. Say hello in any language
 
 - You do not know which type the greeter has, but you know its methods from the trait.
-- A method call cannot go into the braces of `format!`, so get the results first.
+- A method call cannot go into the braces of `format!`, so put it after the text, or get the results first.
 
 ## 2. Speak Italian
 

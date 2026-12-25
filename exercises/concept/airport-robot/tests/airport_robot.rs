@@ -125,6 +125,24 @@ fn task_5_loud_german() {
 
 #[test]
 #[ignore]
+fn task_5_loud_farewell_in_italian() {
+    assert_eq!(
+        say_goodbye(&["Flora"], &Loud { greeter: Italian }),
+        ["ARRIVEDERCI, FLORA!"]
+    );
+}
+
+#[test]
+#[ignore]
+fn task_5_loud_farewell_by_default() {
+    assert_eq!(
+        say_goodbye(&["Jutta"], &Loud { greeter: German }),
+        ["GOODBYE, JUTTA!"]
+    );
+}
+
+#[test]
+#[ignore]
 fn task_5_very_loud_german() {
     assert_eq!(
         Loud {

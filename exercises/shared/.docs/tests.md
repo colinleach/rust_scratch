@@ -36,6 +36,13 @@ If the specific test is ignored, use:
 $ cargo test some_test -- --ignored
 ```
 
+The names of the tests of concept exercises start with the number of the task.
+So this runs all the tests for the second one:
+
+```bash
+$ cargo test task_2 -- --include-ignored
+```
+
 To learn more about Rust tests refer to the online [test documentation][rust-tests].
 
 [rust-tests]: https://doc.rust-lang.org/book/ch11-02-running-tests.html

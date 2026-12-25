@@ -9,7 +9,7 @@ Rust's core and the standard library are intentionally minimal; batteries are no
 Rustaceans are instead encouraged to add libraries, called _crates_, to the language by sharing them on [crates.io](https://crates.io/).
 
 Rust is most frequently used for applications where speed, performance and stability are essential.
-The [Awesome Rust](https://github.com/kud1ing/awesome-rust) list collects examples of Rust projects, which include CLI tools, ORMs, operating systems and games.
+The [Awesome Rust](https://github.com/rust-unofficial/awesome-rust) list collects examples of Rust projects, which include CLI tools, ORMs, operating systems and games.
 Regardless of what you build in Rust, it will be fast and memory safe!
 
 The home page for Rust is [rust-lang.org](https://www.rust-lang.org/).

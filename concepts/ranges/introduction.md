@@ -23,7 +23,9 @@ There is no counter to update, so this loop cannot run for ever.
 
 If you do not need the value, write `_` in place of a name, as in `for _ in 0..3`.
 
-A range whose start is after its end is empty, and the block does not run.
+`1..1` leaves out its only number, so it is empty, while `1..=1` has one value.
+A range whose start is after its end is empty, too.
+For an empty range, the block does not run.
 
 ## Steps
 
@@ -37,8 +39,6 @@ for number in (1..=10).step_by(3) {
 }
 total; // => 22
 ```
-
-`(1..=5).rev()` goes backwards, from 5 to 1.
 
 ## Testing with `contains`
 

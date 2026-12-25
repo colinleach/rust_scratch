@@ -93,3 +93,17 @@ Card 1 is at the bottom.
 ```rust
 new_stack(5); // => [1, 2, 3, 4, 5]
 ```
+
+## 9. Move the top card to the bottom
+
+For her last trick, Elyse moves a card without anybody noticing.
+
+Complete the function `move_top_to_bottom`.
+It takes a stack, takes the card at the top, and puts it under the stack.
+If the stack is empty, nothing happens.
+
+```rust
+let mut stack = vec![5, 9, 7, 1];
+move_top_to_bottom(&mut stack);
+stack; // => [1, 5, 9, 7]
+```

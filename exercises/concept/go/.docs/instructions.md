@@ -33,6 +33,7 @@ Each takes a reference to a point, and returns `Ok(())` if all is well.
 
 - `check_on_board` returns the error `OffTheBoard` if the column or the row is less than 1, or more than the size of the board.
 - `check_free` returns the error `Occupied` if there is a stone on the point, and the error `Ko` if the point is the forbidden one.
+  The field `ko` holds a `Point`, while the parameter is a reference to one.
 
 ```rust
 let game = Game {

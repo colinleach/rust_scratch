@@ -3,7 +3,7 @@
 In this exercise, you will be working with savings accounts.
 Each year, the bank adds interest to the *balance*, the amount of money in the account.
 
-You have four tasks, all about the balance and its interest.
+All the tasks are about the balance and its interest.
 
 ## 1. Find the interest rate
 

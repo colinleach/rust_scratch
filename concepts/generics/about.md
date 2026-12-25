@@ -27,7 +27,7 @@ nothing::<u32>(); // => None
 let missing: Option<String> = nothing();
 ```
 
-You have seen this notation with `parse::<u32>()` and `collect::<Vec<_>>()`.
+The same notation is used in `parse::<u32>()`, from the [Results concept][concept-results], and `collect::<Vec<_>>()`, from the [Iterators concept][concept-iterators].
 
 ## Types
 
@@ -121,7 +121,7 @@ The price is a larger program, which takes longer to compile.
 
 ## Parameters that are numbers
 
-A type can also have a [number as a parameter][ref-book-const-generics], as arrays do:
+A type can also have a [number as a parameter][ref-reference-const-generics], as arrays do:
 
 ```rust
 fn first_and_last<const N: usize>(values: [i32; N]) -> (i32, i32) {
@@ -133,7 +133,9 @@ first_and_last([4, 5, 6]); // => (4, 6)
 
 This is rarely needed.
 
+[concept-iterators]: https://exercism.org/tracks/rust/concepts/iterators
+[concept-results]: https://exercism.org/tracks/rust/concepts/results
 [concept-traits]: https://exercism.org/tracks/rust/concepts/traits
-[ref-book-const-generics]: https://doc.rust-lang.org/reference/items/generics.html#const-generics
 [ref-book-generics]: https://doc.rust-lang.org/book/ch10-01-syntax.html
 [ref-book-monomorphization]: https://doc.rust-lang.org/book/ch10-01-syntax.html#performance-of-code-using-generics
+[ref-reference-const-generics]: https://doc.rust-lang.org/reference/items/generics.html#const-generics

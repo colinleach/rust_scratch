@@ -94,7 +94,7 @@ results; // => [10, 20, 30]
 [`mpsc`][ref-std-mpsc] stands for "multiple producer, single consumer": there can be many senders, but only one receiver.
 
 - `send` fails if the receiver is gone.
-- `recv` waits for the next value, and fails if all the senders are gone.
+- `recv` waits for the next value, and fails if all the senders are gone and no values are left.
 - `try_recv` does not wait.
 - `sync_channel(n)` holds at most `n` values, and makes the senders wait if it is full.
 

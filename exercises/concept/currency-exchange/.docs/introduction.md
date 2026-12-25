@@ -10,12 +10,13 @@ Two of them are:
 - `i32`, for numbers that may be negative;
 - `u32`, for numbers that are never negative, such as a count.
   The `u` stands for *unsigned*.
+  If a subtraction would give a negative `u32`, the program stops with an error.
 
 The 32 is the size in bits.
 So `i64` and `u64` are for larger numbers, and `u8` and `u16` for smaller ones: the largest `u8` is 255.
 
 `f64` is the type of numbers with a fractional part, called *floating-point numbers*.
-They are always written with a decimal point, even if the fraction is zero, as in `2.0`.
+Write them with a decimal point, even if the fraction is zero, as in `2.0`.
 
 ### Arithmetic
 

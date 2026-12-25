@@ -45,7 +45,7 @@ scores[3]; // Panics: index out of bounds: the len is 3 but the index is 3
 ```
 
 If the position may be wrong, `get` returns an [Option][concept-options] instead.
-There are no negative positions, as in Python: the last value is `scores[scores.len() - 1]`.
+Unlike Python, Rust has no negative positions: the last value is `scores[scores.len() - 1]`.
 On an empty vector, that subtraction is a panic.
 
 ### Values that are not `Copy`

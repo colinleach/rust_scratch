@@ -16,7 +16,7 @@ Each method ends with a semicolon instead of a body.
 ## Implementing a trait
 
 `impl Animal for Dog` makes `Dog` a type with this trait.
-It has to define all the methods, with the same signatures:
+It has to define all the methods, with the same parameters and results:
 
 ```rust
 struct Dog;

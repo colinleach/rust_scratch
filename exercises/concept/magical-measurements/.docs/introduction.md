@@ -96,6 +96,7 @@ impl FromStr for Celsius {
 ```
 
 `strip_suffix` removes some text from the end of a string, and returns `None` if it is not there.
+`parse()` needs no `::<f64>` here, since the compiler knows the type of the field in `Celsius(degrees)`.
 
 ### `Display`: to text
 

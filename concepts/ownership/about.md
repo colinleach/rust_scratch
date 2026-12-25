@@ -21,7 +21,7 @@ println!("{gift}"); // Error: borrow of moved value: `gift`
 
 If both names stayed valid, both would free the same memory at the end.
 
-A move is cheap: the text itself stays where it is in memory, and only its address and length are passed on.
+A move is cheap: the text itself stays where it is in memory, and only a few numbers, such as its address and length, are passed on.
 
 [Calling a function][ref-book-functions] moves its arguments in the same way, and `return` moves the result to the caller:
 
@@ -96,6 +96,7 @@ Only values that have not moved away are dropped there.
 
 This is not only about memory.
 A file is closed when its owner goes out of scope, and a lock is released.
+With the trait `Drop`, your own types can do something at this moment, as the [Traits concept][concept-traits] shows.
 
 [`drop`][ref-std-drop] ends a value early.
 It is an ordinary function, which takes the value and does nothing with it.
@@ -140,6 +141,7 @@ Still, a `clone` that makes the code simpler is nothing to be ashamed of.
 
 [concept-references]: https://exercism.org/tracks/rust/concepts/references
 [concept-strings]: https://exercism.org/tracks/rust/concepts/strings
+[concept-traits]: https://exercism.org/tracks/rust/concepts/traits
 [ref-book-clone]: https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html#variables-and-data-interacting-with-clone
 [ref-book-functions]: https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html#ownership-and-functions
 [ref-book-ownership]: https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html

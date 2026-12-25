@@ -111,7 +111,7 @@ scores.contains(&9); // => true
 scores.starts_with(&[7, 2]); // => true
 scores.first(); // => Some(7)
 scores.last(); // => Some(4)
-[scores.as_slice(), &[1]].concat(); // => [7, 2, 9, 4, 1]
+[[7, 2], [9, 4]].concat(); // => [7, 2, 9, 4]
 ["a", "b"].join("-"); // => "a-b"
 scores[1..].to_vec(); // => [2, 9, 4]
 ```

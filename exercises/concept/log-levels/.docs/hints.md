@@ -14,6 +14,8 @@
 
 ## 2. Get the message from a log line
 
+- If the compiler says "expected `&str`, found `String`", you have made new text, for instance with `replace`.
+  This function has to return a part of the line instead.
 - The message is the part of the line after the level, two brackets and a colon.
 - The position at which it starts depends on the length of the level, which you can find with the function from task 1.
 - Another method removes the spaces and line breaks at both ends.

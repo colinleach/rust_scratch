@@ -88,6 +88,15 @@ fn task_4_try_to_sign_while_somebody_reads() {
 
 #[test]
 #[ignore]
+fn task_4_try_to_sign_while_somebody_writes() {
+    let book = VisitorsBook::open("Welcome!");
+    let page = book.entries.borrow_mut();
+    assert!(!book.try_sign("Ada: lovely"));
+    assert_eq!(*page, ["Welcome!"]);
+}
+
+#[test]
+#[ignore]
 fn task_5_guides_share_a_book() {
     let book = Rc::new(VisitorsBook::open("Welcome!"));
     let cyd = Guide::new("Cyd", &book);

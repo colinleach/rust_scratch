@@ -50,7 +50,7 @@ Unlike references, they can be null, can point to memory that is gone, and can o
 ## Unsafe functions
 
 An `unsafe fn` has conditions that the caller has to meet.
-They belong into its documentation, under the heading "Safety":
+They belong in its documentation, under the heading "Safety":
 
 ```rust
 /// Returns the first value.
@@ -73,14 +73,15 @@ Functions of other languages are declared in an `extern` block:
 
 ```rust
 unsafe extern "C" {
-    safe fn abs(number: i32) -> i32;
+    fn abs(number: i32) -> i32;
 }
 
-abs(-3); // => 3
+// SAFETY: -3 is not `i32::MIN`, whose absolute value does not fit.
+unsafe { abs(-3) }; // => 3
 ```
 
-`safe` promises that this function can be called with any argument.
-Without it, each call needs an `unsafe` block.
+If a function can be called with any argument, it can be declared with `safe fn`.
+This is a promise as well, and calls then need no `unsafe` block.
 
 ## Safe functions around unsafe code
 

@@ -29,7 +29,19 @@ let age = 12;
 age >= 10 && age < 10 + 10; // => true
 ```
 
-They cannot be chained, as they can in Python:
+After `as`, a `<` needs parentheses in front of it, since the compiler takes it for the start of a type such as `Vec<u32>`:
+
+```rust
+let age = 12.5;
+(age as u32) < 20; // => true
+```
+
+```rust
+let age = 12.5;
+age as u32 < 20; // Error: `<` is interpreted as a start of generic arguments
+```
+
+Comparisons cannot be chained, as they can in Python:
 
 ```rust
 let age = 12;

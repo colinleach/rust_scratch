@@ -11,19 +11,24 @@ While one of them waits, the thread works on another.
 A function that may have to wait is marked with `async`, and `.await` marks the places where it waits:
 
 ```rust,ignore
-async fn page_length(url: &str) -> usize {
-    let page = download(url).await;
-    page.len()
+use std::time::Duration;
+use tokio::time::sleep;
+
+async fn brew(drink: &str) -> String {
+    sleep(Duration::from_millis(100)).await;
+    format!("one {drink}")
 }
 ```
 
+`sleep` stands for any work that takes time, but keeps nobody busy.
+
 Calling an async function does not run it.
 The call returns a *future*, a value that stands for work to be done.
-Only `.await` starts it, and waits for its result:
+It does nothing until you write `.await`, or hand it to a runtime:
 
 ```rust,ignore
-let future = page_length("https://exercism.org");
-let length = future.await;
+let future = brew("tea");
+let tea = future.await;
 ```
 
 `.await` is allowed only inside `async` code.
@@ -45,8 +50,8 @@ It can then run your `main` function:
 ```rust,ignore
 #[tokio::main]
 async fn main() {
-    let length = page_length("https://exercism.org").await;
-    println!("{length}");
+    let tea = brew("tea").await;
+    println!("{tea}");
 }
 ```
 
@@ -56,8 +61,11 @@ Two `.await`s in a row wait for one thing after the other.
 `join!` runs several futures at the same time, and waits for all of them:
 
 ```rust,ignore
-let (first, second) = tokio::join!(page_length(url), page_length(other_url));
+let (tea, coffee) = tokio::join!(brew("tea"), brew("coffee"));
 ```
+
+This takes 100 milliseconds, and not 200.
+All of it happens in one thread: while one future waits, another goes on.
 
 Async is for much waiting.
 For much calculating, use threads.

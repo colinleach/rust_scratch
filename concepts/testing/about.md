@@ -14,7 +14,7 @@ A test passes, unless it panics.
 ## Assertions
 
 [`assert_eq!`][ref-std-assert-eq] and `assert_ne!` compare two values, and show both if the test fails.
-So the values need the traits `PartialEq` and `Debug`.
+So the values need the [traits][concept-traits] `PartialEq` and `Debug`.
 `assert!` checks a condition.
 
 All three take a message as well, with the same arguments as `format!`:
@@ -45,7 +45,7 @@ fn division_by_zero() {
 }
 ```
 
-A test can return a [`Result`][concept-results], and then use `?` in place of `unwrap`:
+A test can return a [`Result`][concept-results], and then use [`?`][concept-error-propagation] in place of `unwrap`:
 
 ```rust,ignore
 #[test]
@@ -81,7 +81,7 @@ As an inner module, it can also test private functions.
 Each of them is a crate of its own, which uses yours from the outside, and so sees only what is public.
 The tests of the exercises on this track are of this kind.
 
-They work only for a library, with a `src/lib.rs`.
+They can use your functions only if there is a library, with a `src/lib.rs`.
 This is a good reason to keep `src/main.rs` short.
 
 ## Documentation tests
@@ -124,8 +124,10 @@ So they must not depend on each other, or use the same file.
 - When you find a mistake, write a test that shows it before you correct it.
 - Crates such as [`proptest`][ref-crate-proptest] try many random values, and look for the smallest one that fails.
 
+[concept-error-propagation]: https://exercism.org/tracks/rust/concepts/error-propagation
 [concept-modules]: https://exercism.org/tracks/rust/concepts/modules
 [concept-results]: https://exercism.org/tracks/rust/concepts/results
+[concept-traits]: https://exercism.org/tracks/rust/concepts/traits
 [ref-book-running-tests]: https://doc.rust-lang.org/book/ch11-02-running-tests.html
 [ref-book-test-organization]: https://doc.rust-lang.org/book/ch11-03-test-organization.html
 [ref-book-testing]: https://doc.rust-lang.org/book/ch11-00-testing.html

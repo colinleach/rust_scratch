@@ -1,12 +1,6 @@
 use lucas_numbers::*;
 
 #[test]
-fn task_1_a_number_far_away() {
-    assert_eq!(lucas_numbers().nth(50), Some(28_143_753_123));
-}
-
-#[test]
-#[ignore]
 fn task_1_the_first_two_numbers() {
     let mut lucas = lucas_numbers();
     assert_eq!(lucas.next(), Some(2));
@@ -23,6 +17,12 @@ fn task_1_the_following_numbers() {
     assert_eq!(lucas.next(), Some(4));
     assert_eq!(lucas.next(), Some(7));
     assert_eq!(lucas.next(), Some(11));
+}
+
+#[test]
+#[ignore]
+fn task_1_the_number_at_position_50() {
+    assert_eq!(lucas_numbers().nth(50), Some(28_143_753_123));
 }
 
 #[test]

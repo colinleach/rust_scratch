@@ -90,9 +90,11 @@ mod shop {
         20
     }
 
+    const DELIVERY: u32 = 5;
+
     pub mod online {
         pub fn price() -> u32 {
-            super::price() + 5
+            super::price() + super::DELIVERY
         }
     }
 }
@@ -101,4 +103,30 @@ shop::online::price(); // => 25
 ```
 
 An inner module can use everything of the modules around it, even what is private.
+So `online` can use the constant `DELIVERY`, which has no `pub`.
 It does not work the other way round.
+
+`use` also accepts these words.
+Each module needs its own `use`, even if the module around it has the same one:
+
+```rust
+mod bakery {
+    pub enum Size {
+        Small,
+        Large,
+    }
+
+    pub mod orders {
+        use super::Size;
+
+        pub fn price(size: Size) -> u32 {
+            match size {
+                Size::Small => 3,
+                Size::Large => 5,
+            }
+        }
+    }
+}
+
+bakery::orders::price(bakery::Size::Large); // => 5
+```

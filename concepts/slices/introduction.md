@@ -42,7 +42,15 @@ fn count_wins(scores: &[u32]) -> u32 {
 count_wins(&[7, 2, 9, 4]); // => 2
 ```
 
-A comparison needs the `*`, but arithmetic such as `total += score` works without it.
+A comparison needs the `*`, so this does not compile:
+
+```rust
+for score in &[7, 2, 9, 4] {
+    score >= 5; // Error: mismatched types
+}
+```
+
+Arithmetic, such as `total += score`, works without it.
 
 To change the values, take a `&mut [u32]`:
 
@@ -63,9 +71,11 @@ If the position matters, loop over the positions instead:
 ```rust
 let mut scores = vec![7, 2, 9];
 for position in 0..scores.len() {
-    scores[position] += position;
+    if position > 0 {
+        scores[position] += 1;
+    }
 }
-scores; // => [7, 3, 11]
+scores; // => [7, 3, 10]
 ```
 
 ## Methods

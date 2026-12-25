@@ -67,7 +67,7 @@ large.count(); // => 3
 ```
 
 Each call needs some space on the stack, so with hundreds of thousands of dolls the program would crash.
-A loop has no such limit:
+A loop that counts them has no such limit, but dropping so long a chain is recursive, too, and can crash in the same way:
 
 ```rust
 fn count_with_loop(doll: &Doll) -> u32 {

@@ -25,7 +25,7 @@ let book = ("Dune", 1965);
 book.2; // Error: no field `2` on type
 ```
 
-If the variable is `mut`, a single value can be changed:
+If the variable is [`mut`][concept-loops], a single value can be changed:
 
 ```rust
 let mut score = (3, 1);
@@ -124,7 +124,7 @@ A tuple of one value needs a comma, as in `(5,)`.
 
 The [empty tuple `()`][ref-std-unit] is called *unit*.
 It is the result of a function or a block that has nothing to return, such as one that ends with a semicolon.
-A function with no `->` returns it:
+A function with no `->` returns it, such as this one, which [prints][concept-string-formatting] a text:
 
 ```rust
 fn greet(name: &str) {
@@ -143,7 +143,9 @@ If an error message says "found `()`", look for a missing expression, or a semic
 A tuple suits values that belong together for a moment, such as the two results of a function.
 For data that is used in several places, a [struct][concept-structs] gives each value a name.
 
+[concept-loops]: https://exercism.org/tracks/rust/concepts/loops
 [concept-pattern-matching]: https://exercism.org/tracks/rust/concepts/pattern-matching
+[concept-string-formatting]: https://exercism.org/tracks/rust/concepts/string-formatting
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
 [ref-book-destructuring]: https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html#destructuring-to-break-apart-values
 [ref-book-tuples]: https://doc.rust-lang.org/book/ch03-02-data-types.html#the-tuple-type

@@ -81,7 +81,7 @@ bad.clone().ok(); // => None
 bad.err(); // => Some("no eggs")
 ```
 
-`ok` turns a result into an `Option`, and forgets the reason of the failure.
+`ok` turns a result into an `Option`, and forgets the reason for the failure.
 `map`, `map_err` and `and_then` take a [closure][concept-closures]:
 
 ```rust

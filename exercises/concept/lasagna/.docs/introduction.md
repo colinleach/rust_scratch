@@ -57,7 +57,7 @@ Multiplication comes first, and parentheses change the order:
 
 ### Names for values
 
-Inside a function, `let` gives a name to a value.
+Inside a function, `let` gives a name to a value, which is called a *binding*.
 A line with `let` ends with a semicolon:
 
 ```rust
@@ -72,7 +72,7 @@ framed_area(3, 4, 1); // => 30
 
 You do not have to write the type here, since the compiler works it out.
 
-The names of functions and values are in lower case, with underscores between words.
+By convention, the names of functions and values are in lower case, with underscores between words.
 
 ### Comments
 
@@ -95,7 +95,7 @@ pub fn perimeter(width: i32, height: i32) -> i32 {
 ```
 
 `todo!` stops the function with an error, and the text in quotes is the message that you see in the test results.
-Replace the whole line with your own code.
+Replace the whole `todo!(...)`, which may take several lines, with your own code.
 
 `pub` makes the function public, so that the tests can call it.
 Leave it there.

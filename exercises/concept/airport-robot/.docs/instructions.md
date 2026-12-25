@@ -82,11 +82,16 @@ say_goodbye(&["Flora"], &Italian); // => ["Arrivederci, Flora!"]
 An airport can be noisy.
 
 The struct `Loud` contains another greeter, of any type.
-Complete the two methods of `Greeter` for it:
+It needs three methods of `Greeter`:
 
 - the name of the language is that of the greeter inside;
-- the greeting is that of the greeter inside, in upper case.
+- the greeting is that of the greeter inside, in upper case;
+- the farewell is that of the greeter inside, in upper case.
+
+The stub has only the first two, and compiles without the third.
+So be careful: until you add it, everybody gets the default farewell.
 
 ```rust
 say_hello("Flora", &Loud { greeter: Italian }); // => "I can speak Italian: CIAO FLORA!"
+say_goodbye(&["Flora"], &Loud { greeter: Italian }); // => ["ARRIVEDERCI, FLORA!"]
 ```

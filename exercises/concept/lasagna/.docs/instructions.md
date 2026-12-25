@@ -2,7 +2,7 @@
 
 In this exercise you are going to write some code to help you cook a brilliant lasagna from your favorite cooking book.
 
-You have four tasks, all related to the time spent cooking the lasagna.
+All the tasks are related to the time spent cooking the lasagna.
 
 ## 1. Define the expected oven time in minutes
 

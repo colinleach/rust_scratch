@@ -21,10 +21,13 @@ let tally = Mutex::new(0);
 *tally.lock().unwrap(); // => 35
 ```
 
+`lock` returns a `Result`, which is an `Err` if another thread has panicked while it had the lock.
+
 The *guard* behaves like a mutable reference.
 When it is dropped, the lock is free again.
 
 This is like a `RefCell`, but a second borrower waits, instead of causing a panic.
+So never lock a mutex twice in the same thread, since that may wait for ever.
 
 Threads in a scope can simply borrow the mutex:
 
@@ -43,9 +46,13 @@ thread::scope(|scope| {
 *tally.lock().unwrap(); // => 60
 ```
 
+`move` is needed for `weight`, but would also take the mutex away.
+That is why the closure gets a reference to it, which is also called `tally`.
+
 ## `Arc`
 
 Threads that are not in a scope have to own what they use.
+The compiler does not let an `Rc` go to another thread, since its count is not safe there.
 `Arc` is an `Rc` for threads, and its clones all own the same value:
 
 ```rust

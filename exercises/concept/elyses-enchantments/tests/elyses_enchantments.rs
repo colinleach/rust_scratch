@@ -132,3 +132,27 @@ fn task_8_stack_of_one() {
 fn task_8_stack_of_none() {
     assert_eq!(new_stack(0), []);
 }
+
+#[test]
+#[ignore]
+fn task_9_move_a_card() {
+    let mut stack = vec![5, 9, 7, 1];
+    move_top_to_bottom(&mut stack);
+    assert_eq!(stack, [1, 5, 9, 7]);
+}
+
+#[test]
+#[ignore]
+fn task_9_move_the_only_card() {
+    let mut stack = vec![5];
+    move_top_to_bottom(&mut stack);
+    assert_eq!(stack, [5]);
+}
+
+#[test]
+#[ignore]
+fn task_9_move_nothing() {
+    let mut stack = Vec::new();
+    move_top_to_bottom(&mut stack);
+    assert_eq!(stack, []);
+}

@@ -22,8 +22,8 @@ pub struct Game {
 
 pub fn parse_point(text: &str) -> Result<Point, MoveError> {
     let (column, row) = text.split_once(',').ok_or(MoveError::BadFormat)?;
-    let column = column.parse().map_err(|_| MoveError::NotANumber)?;
-    let row = row.parse().map_err(|_| MoveError::NotANumber)?;
+    let column = column.parse::<u32>().map_err(|_| MoveError::NotANumber)?;
+    let row = row.parse::<u32>().map_err(|_| MoveError::NotANumber)?;
     Ok(Point { column, row })
 }
 

@@ -149,13 +149,34 @@ The tree of modules belongs to a *crate*, which is what the compiler builds at o
 Its root is `src/main.rs` for a program, and `src/lib.rs` for a library.
 The [Crates concept][concept-crates] shows how to use the crates of others.
 
+## A whole program
+
+The exercises on this track are libraries, but a program of your own needs a function `main`.
+`cargo new hello` makes a directory `hello` with a small program in `src/main.rs`, and `cargo run` compiles and starts it.
+This one asks for a name:
+
+```rust
+use std::io;
+
+fn main() {
+    println!("What is your name?");
+    let mut name = String::new();
+    io::stdin().read_line(&mut name).expect("some text to read");
+    println!("Hello, {}!", name.trim());
+}
+```
+
+[`read_line`][ref-std-read-line] adds the line to the end of a string, with its line break, and returns a [`Result`][concept-results].
+
 On Exercism, a solution is mostly a single file, and modules can be written in it.
 
 [concept-crates]: https://exercism.org/tracks/rust/concepts/crates
 [concept-enums]: https://exercism.org/tracks/rust/concepts/enums
+[concept-results]: https://exercism.org/tracks/rust/concepts/results
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
 [concept-testing]: https://exercism.org/tracks/rust/concepts/testing
 [ref-book-files]: https://doc.rust-lang.org/book/ch07-05-separating-modules-into-different-files.html
 [ref-book-modules]: https://doc.rust-lang.org/book/ch07-02-defining-modules-to-control-scope-and-privacy.html
 [ref-book-paths]: https://doc.rust-lang.org/book/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html
 [ref-book-use]: https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html
+[ref-std-read-line]: https://doc.rust-lang.org/std/io/struct.Stdin.html#method.read_line

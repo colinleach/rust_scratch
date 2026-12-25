@@ -5,7 +5,7 @@ A web server is the typical example.
 
 ## Futures
 
-An `async fn` returns a *future*, a value with the trait [`Future`][ref-std-future].
+An `async fn` returns a *future*, a value with the [trait][concept-traits] [`Future`][ref-std-future].
 `async fn double(n: i32) -> i32` is short for a function that returns `impl Future<Output = i32>`.
 
 Futures are lazy: they do nothing until they are awaited or handed to a runtime.
@@ -42,7 +42,6 @@ A *runtime*, or *executor*, calls `poll` again when there is something to do.
 For a future that never really waits, this very simple one is enough:
 
 ```rust
-use std::future::Future;
 use std::pin::pin;
 use std::task::{Context, Poll, Waker};
 
@@ -128,6 +127,7 @@ If a program does only a few things at once, threads are simpler.
 [concept-crates]: https://exercism.org/tracks/rust/concepts/crates
 [concept-shared-state]: https://exercism.org/tracks/rust/concepts/shared-state
 [concept-threads]: https://exercism.org/tracks/rust/concepts/threads
+[concept-traits]: https://exercism.org/tracks/rust/concepts/traits
 [ref-book-async]: https://doc.rust-lang.org/book/ch17-00-async-await.html
 [ref-crate-futures]: https://docs.rs/futures/latest/futures/
 [ref-crate-tokio]: https://docs.rs/tokio/latest/tokio/

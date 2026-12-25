@@ -91,6 +91,25 @@ fn task_4_couplet_from_a_single_line() {
 
 #[test]
 #[ignore]
+fn task_4_couplet_from_nothing() {
+    assert_eq!(Couplet::from_poem(""), None);
+}
+
+#[test]
+#[ignore]
+fn task_4_last_word_of_a_line_with_only_spaces() {
+    assert_eq!(
+        Couplet {
+            first: "Silence",
+            second: "   "
+        }
+        .last_word(),
+        ""
+    );
+}
+
+#[test]
+#[ignore]
 fn task_4_last_word_of_an_empty_line() {
     assert_eq!(
         Couplet {

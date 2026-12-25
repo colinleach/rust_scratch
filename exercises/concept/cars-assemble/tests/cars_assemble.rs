@@ -68,8 +68,8 @@ fn task_2_production_rate_at_speed_4() {
 
 #[test]
 #[ignore]
-fn task_2_production_rate_at_speed_7() {
-    assert_close(production_rate_per_hour(7), 1392.3);
+fn task_2_production_rate_at_speed_6() {
+    assert_close(production_rate_per_hour(6), 1193.4);
 }
 
 #[test]
@@ -98,8 +98,8 @@ fn task_3_working_items_at_speed_1() {
 
 #[test]
 #[ignore]
-fn task_3_working_items_at_speed_5() {
-    assert_eq!(working_items_per_minute(5), 16);
+fn task_3_working_items_at_speed_6() {
+    assert_eq!(working_items_per_minute(6), 19);
 }
 
 #[test]

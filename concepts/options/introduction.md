@@ -61,7 +61,8 @@ if let Some(cakes) = divide(8, 4) {
 ```
 
 `let ... else` gets the value, or leaves the function if there is none.
-After it, the name can be used in the rest of the function:
+`return` ends the function at once, with the value after it.
+After the `let ... else`, the name can be used in the rest of the function:
 
 ```rust
 fn price_tag(price: Option<u32>) -> String {

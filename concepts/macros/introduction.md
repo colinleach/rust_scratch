@@ -13,13 +13,13 @@ You can define one with `macro_rules!`.
 It looks like a `match`, but the patterns are for code:
 
 ```rust
-macro_rules! square {
+macro_rules! double {
     ($number:expr) => {
-        $number * $number
+        2 * $number
     };
 }
 
-square!(7); // => 49
+double!(7); // => 14
 ```
 
 `$number` is a variable for a piece of code, and `expr` says that this has to be an expression.
@@ -38,6 +38,7 @@ total!(); // => 0
 ```
 
 The call `total!(1, 2, 3)` is replaced by `0 + 1 + 2 + 3`.
+In the result, `$(+ $number)*` writes a `+` and the number once for each argument.
 
 You will use macros much more often than write them.
 If a function can do the job, write a function.

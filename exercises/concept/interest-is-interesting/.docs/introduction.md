@@ -5,7 +5,7 @@
 ### Values that change
 
 A name defined with `let` keeps its value.
-To be able to change it, add `mut`, short for *mutable*:
+To be able to change it, add `mut`, short for *mutable*, which makes it a *variable*:
 
 ```rust
 let mut height = 10;
@@ -43,17 +43,17 @@ grow(10); // => 15
 `while` repeats a block of code for as long as a condition is `true`:
 
 ```rust
-fn days_to_fill(barrel: u32, rain_per_day: u32) -> u32 {
-    let mut water = 0;
-    let mut days = 0;
-    while water < barrel {
-        water += rain_per_day;
-        days += 1;
+fn sum_of_digits(number: u32) -> u32 {
+    let mut rest = number;
+    let mut sum = 0;
+    while rest > 0 {
+        sum += rest % 10;
+        rest /= 10;
     }
-    days
+    sum
 }
 
-days_to_fill(100, 30); // => 4
+sum_of_digits(407); // => 11
 ```
 
 The condition is checked before each round.
@@ -78,7 +78,5 @@ number; // => 128
 ```
 
 An `if` that only does something, like this one, needs no `else`.
-
-`continue` skips the rest of the block, and goes on with the next round.
 
 A loop whose condition never becomes `false` runs for ever, and the tests stop it with "One of the tests timed out".

@@ -4,9 +4,10 @@ pub struct TreasureChest<T> {
 }
 
 impl<T> TreasureChest<T> {
+    // Nothing is known about a treasure of type `T`, so the messages below can show only its size.
     pub fn new(password: &str, treasure: T) -> Self {
         todo!(
-            "make a chest with the password {password} and {} bytes of treasure",
+            "make a chest with the password {password} and a treasure of {} bytes",
             size_of_val(&treasure)
         )
     }
@@ -21,7 +22,7 @@ impl<T> TreasureChest<T> {
 
     pub fn add_treasure<U>(self, extra: U) -> TreasureChest<(T, U)> {
         todo!(
-            "add {} bytes of extra treasure to the chest",
+            "add an extra treasure of {} bytes to the chest",
             size_of_val(&extra)
         )
     }

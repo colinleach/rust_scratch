@@ -40,16 +40,18 @@ title; // => "Dune II"
 ```
 
 This function returns nothing, so it has no `->`.
+In its messages, the compiler writes `()` for "nothing".
 `push_str` adds text to the end of a `String`.
 
 ## Getting to the value
 
 `*` stands for the value that a reference points to.
-You need it to do arithmetic with the value, or to replace it:
+You need it to change or replace the value, and to compare it with a number.
+With a shared reference, arithmetic also works without it:
 
 ```rust
 fn double(price: &mut u32) {
-    *price = *price * 2;
+    *price = *price + *price;
 }
 
 let mut price = 12;
@@ -79,5 +81,13 @@ At any one time, a value can have:
 - any number of shared references;
 - or a single mutable reference, and no others.
 
-So nobody can change a value while somebody else is reading it.
+So nobody can change a value while somebody else is reading it:
+
+```rust
+let mut title = "Dune".to_string();
+let first = &title;
+let second = &mut title; // Error: cannot borrow `title` as mutable because it is also borrowed as immutable
+println!("{first} {second}");
+```
+
 The compiler checks this, and also that no reference lives longer than its value.

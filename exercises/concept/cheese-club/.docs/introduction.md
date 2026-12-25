@@ -57,10 +57,12 @@ After `iter`, that is a reference to a reference, and `**` gets to the value:
 
 ```rust
 let scores = [7, 2, 9];
+scores.iter().filter(|score| **score >= 5).count(); // => 2
 let wins: Vec<u32> = scores.iter().copied().filter(|score| *score >= 5).collect();
 wins; // => [7, 9]
-scores.iter().filter(|score| **score >= 5).count(); // => 2
 ```
+
+After `copied`, one `*` is enough.
 
 These methods are *lazy*: nothing happens until something asks for the values.
 

@@ -29,3 +29,7 @@ pub fn has_size(stack: &[u32], size: usize) -> bool {
 pub fn new_stack(highest: u32) -> Vec<u32> {
     todo!("return a stack of the cards from 1 to {highest}")
 }
+
+pub fn move_top_to_bottom(stack: &mut Vec<u32>) {
+    todo!("move the top card of {stack:?} to the bottom")
+}

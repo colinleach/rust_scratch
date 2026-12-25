@@ -9,6 +9,7 @@
 
 - Go through the characters once, and remember what you have seen in some variables of type `bool`.
   The [Chars concept][concept-chars] has the methods that you need.
+- `match` can test for several characters with `|`, and an arm that does nothing is written `_ => {}`.
 - Then check the rules in the order of the table.
 - `len` counts bytes, and not characters.
 

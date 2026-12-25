@@ -103,7 +103,7 @@ The [`Ordering`][ref-std-atomic] says how this access relates to those of other 
 ## Values for the whole program
 
 A `static` is one value for the whole program, and all threads can use it.
-It can be changed only if there is a lock or an atomic type in it:
+It can be changed safely only if there is a lock or an atomic type in it:
 
 ```rust
 static LOG: Mutex<Vec<String>> = Mutex::new(Vec::new());
@@ -117,10 +117,10 @@ LOG.lock().unwrap().len(); // => 1
 ## Deadlock
 
 The compiler prevents data races, but not a [*deadlock*][wiki-deadlock], in which threads wait for each other for ever.
-This happens if:
+This can happen if:
 
 - one thread has lock A and waits for B, while another has B and waits for A;
-- a thread calls `lock` on a mutex that it has locked already.
+- a thread calls `lock` on a mutex that it has locked already, which may also be a panic.
 
 To avoid it:
 

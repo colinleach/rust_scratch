@@ -40,6 +40,14 @@ The condition must be a `bool`.
 So it can be the result of a function, or go after `let`.
 As in a function, a semicolon after that last expression would throw the value away.
 
+After `let`, the whole statement ends with a semicolon:
+
+```rust
+let age = 8;
+let price = if age < 12 { 4.5 } else { 9.0 };
+price; // => 4.5
+```
+
 Both blocks must give a value of the same type.
 
 ## More than two choices

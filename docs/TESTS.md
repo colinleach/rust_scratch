@@ -23,7 +23,8 @@ You can also remove the flag from all the tests at once if you prefer.
 Feel free to write as little code as possible to get the tests to pass.
 The test failures will guide you to what should be written next.
 
-Because Rust checks all code at compile time, you may find that your tests won't compile until you write the required code.
+The stubs of the concept exercises compile from the start.
+In a practice exercise, because Rust checks all code at compile time, you may find that your tests won't compile until you write the required code.
 Even `ignore`d tests are checked at compile time.
 You can [comment out][comments] tests that won't compile by starting each line with a `//`.
 Then, when you're ready to work on that test, you can un-comment it.

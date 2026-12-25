@@ -19,7 +19,8 @@ It makes another pointer to the same value, and adds 1 to the count, so it is ve
 `song.clone()` does the same.
 
 When a pointer is dropped, the count goes down by 1.
-At 0, the value is dropped, too:
+At 0, the value is dropped, too.
+The function `drop` takes a value, and drops it at once:
 
 ```rust
 drop(song);
@@ -30,6 +31,20 @@ copy.len(); // => 9
 As with a `Box`, you can call the methods of the value directly.
 
 All the owners can only read the value, since none of them has it for itself.
+
+An `Rc` can also be in a field, for instance in an `Option`.
+Match on a reference to the field, so that the pointer stays where it is:
+
+```rust
+struct Player {
+    song: Option<Rc<String>>,
+}
+
+let player = Player { song: Some(Rc::new("Yesterday".to_string())) };
+if let Some(song) = &player.song {
+    println!("{song} has {} owner", Rc::strong_count(song)); // => Yesterday has 1 owner
+}
+```
 
 ## The same value, or an equal one
 
@@ -47,7 +62,9 @@ Rc::ptr_eq(&first, &third); // => true
 
 ## `Weak` pointers
 
-`Rc::downgrade` makes a `Weak` pointer, which does not count as an owner.
+Two values that own each other would never be dropped, since neither count would reach 0.
+A `Weak` pointer avoids this, since it does not count as an owner.
+`Rc::downgrade` makes one.
 It does not keep the value alive, so the value may be gone when you want to use it.
 That is why `upgrade` returns an `Option`:
 

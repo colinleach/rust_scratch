@@ -39,7 +39,7 @@ random_stardate(); // => 41458.15721310934
 Some players have complained about the many digits.
 
 Complete the function `random_rounded_stardate`.
-It returns a random stardate in the same range as before, with at most one digit after the decimal point.
+It returns a random stardate in the same range as before, so never 42000.0 itself, with at most one digit after the decimal point.
 
 ```rust,ignore
 random_rounded_stardate(); // => 41458.2

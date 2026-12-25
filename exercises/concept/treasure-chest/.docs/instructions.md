@@ -7,7 +7,7 @@ The generic struct `TreasureChest` is defined for you.
 
 ## 1. Make a chest, and look inside
 
-Complete two functions:
+Complete the function `new` and the method `peek`:
 
 - `new` takes a password and a treasure, and returns a chest;
 - `peek` takes a password.

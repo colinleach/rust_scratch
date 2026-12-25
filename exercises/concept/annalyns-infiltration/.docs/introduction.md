@@ -43,4 +43,13 @@ true || true && false; // => true
 !(false || true); // => false
 ```
 
-When an expression gets long, `let` can give names to its parts.
+When an expression gets long, `let` can give names to its parts:
+
+```rust
+fn can_go_sailing(is_stormy: bool, has_boat: bool, has_ticket: bool) -> bool {
+    let has_own_way = has_boat && !is_stormy;
+    has_own_way || has_ticket
+}
+
+can_go_sailing(true, true, false); // => false
+```

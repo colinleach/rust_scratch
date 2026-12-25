@@ -2,7 +2,7 @@
 
 This is a review of the whole concept syllabus from a student's point of view, made with the skill `review-syllabus`.
 It is for maintainers.
-The findings under "Must fix" and all seven themes have been applied: see "Decisions" at the end.
+Nearly all the findings have been applied: see "Decisions" at the end, which also lists the few that were not.
 
 ## Method
 
@@ -590,4 +590,15 @@ The instructions of the exercises have no `// Error:` claims, so problem no. 1 d
   - `treasure-chest`: students write the generic function `swap_treasures` with its whole signature, and the tests use it through the new function `trade_jewel`.
   - `quayside-crew`: the introduction has a channel with one sender, and says in words that all the clones must be gone, too.
   - `hyperia-forex` and `annalyns-infiltration`: the introductions have other examples.
-- The other suggestions and nits are still open.
+- **2026-12-25, by the user**: apply the remaining suggestions and nits.
+  They are done, with these changes to exercises:
+  - `elyses-enchantments` has a ninth task, `move_top_to_bottom`, which combines two operations;
+  - in `airport-robot`, `Loud` needs a `farewell`, which the stub leaves out on purpose;
+  - in `bandwagoner`, the fields of `Stats` are public.
+
+  The missing topics are covered as well: `Drop` in the `about.md` of `traits`, and a whole program in that of `modules`.
+- **Not applied** (2026-12-25, by Claude):
+  - `poetry-club` still gives all the lifetimes, since the stub has to compile, and the reviewer doubted that a change is worth it;
+  - `cloakroom` still names `idris/cloakroom` as its source, though it is only in the fork of that track so far;
+  - `docs/LEARNING.md` and `docs/CONTRIBUTING.md` should mention the syllabus only when it goes live;
+  - `Display` stays in `conversions`, unless students find it too much.

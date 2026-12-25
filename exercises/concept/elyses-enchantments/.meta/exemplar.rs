@@ -33,3 +33,11 @@ pub fn new_stack(highest: u32) -> Vec<u32> {
     }
     stack
 }
+
+pub fn move_top_to_bottom(stack: &mut Vec<u32>) {
+    if !stack.is_empty() {
+        let top = stack.len() - 1;
+        let card = remove_card(stack, top);
+        insert_card_at_bottom(stack, card);
+    }
+}

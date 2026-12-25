@@ -4,6 +4,7 @@
 
 - The [Bitwise Operations concept][concept-bitwise-operations] has a table of the operators.
 - Write the value and the mask in binary, one above the other, and look at one column at a time.
+- A failed test shows its values in base ten, so convert them to binary before you compare them.
 - The Rust reference has more [examples][ref-reference-arithmetic].
 
 ## 1. Shift back the bits

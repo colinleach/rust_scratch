@@ -55,6 +55,7 @@ size(20); // => "large"
 - `n` in the third arm is a name, which fits any value and stands for it.
 - `if` after a pattern adds a condition, called a *guard*.
   If the condition is `false`, `match` goes on with the next arm.
+  So the compiler does not count such an arm when it checks that every value is covered.
 
 `&'static str` is the type of text that is written into the program.
 A function has to use it when it returns such text and it is not clear from its parameters where a `&str` comes from.

@@ -13,8 +13,8 @@ fn task_2_remaining_minutes_at_the_start() {
 
 #[test]
 #[ignore]
-fn task_2_remaining_minutes_after_25_minutes() {
-    assert_eq!(remaining_minutes_in_oven(25), 15);
+fn task_2_remaining_minutes_after_30_minutes() {
+    assert_eq!(remaining_minutes_in_oven(30), 10);
 }
 
 #[test]
@@ -31,8 +31,8 @@ fn task_3_preparation_time_for_one_layer() {
 
 #[test]
 #[ignore]
-fn task_3_preparation_time_for_four_layers() {
-    assert_eq!(preparation_time_in_minutes(4), 8);
+fn task_3_preparation_time_for_two_layers() {
+    assert_eq!(preparation_time_in_minutes(2), 4);
 }
 
 #[test]
@@ -49,8 +49,8 @@ fn task_4_total_time_for_one_layer() {
 
 #[test]
 #[ignore]
-fn task_4_total_time_for_four_layers() {
-    assert_eq!(total_time_in_minutes(4, 8), 16);
+fn task_4_total_time_for_three_layers() {
+    assert_eq!(total_time_in_minutes(3, 20), 26);
 }
 
 #[test]

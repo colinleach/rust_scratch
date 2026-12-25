@@ -63,6 +63,8 @@ These are the simplest [patterns][ref-book-patterns]; [tuples][concept-tuples], 
 | `n @ 1..=9`  | what fits the pattern after the `@`, and names it |
 | `_`          | anything, without a name                          |
 
+`format!` puts values into a text, as the [String Formatting concept][concept-string-formatting] shows:
+
 ```rust
 fn describe(guests: u32) -> String {
     match guests {
@@ -129,6 +131,7 @@ matches!(guests, 1..=9); // => true
 [concept-conditionals]: https://exercism.org/tracks/rust/concepts/conditionals
 [concept-enums]: https://exercism.org/tracks/rust/concepts/enums
 [concept-slices]: https://exercism.org/tracks/rust/concepts/slices
+[concept-string-formatting]: https://exercism.org/tracks/rust/concepts/string-formatting
 [concept-strings]: https://exercism.org/tracks/rust/concepts/strings
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
 [concept-tuples]: https://exercism.org/tracks/rust/concepts/tuples

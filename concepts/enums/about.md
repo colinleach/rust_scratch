@@ -53,7 +53,7 @@ describe(&Drink::Tea("mint".to_string())); // => "mint tea"
 describe(&Drink::Coffee { size: Size::Large, sugars: 2 }); // => "a large coffee with 2 sugars"
 ```
 
-There is no other way to get at the data, so a program cannot ask a water for its flavor.
+Only a pattern gets at the data, so a program cannot ask a water for its flavor.
 
 ### Covering all variants
 

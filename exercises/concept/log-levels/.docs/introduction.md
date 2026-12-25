@@ -37,7 +37,7 @@ title.to_lowercase(); // => "the rust book"
 title.replace("Rust", "Phrase"); // => "The Phrase Book"
 ```
 
-`trim` returns the text without the spaces at both ends:
+`trim` returns a part of the text, as a `&str`, without the spaces and line breaks at both ends:
 
 ```rust
 "  hello ".trim(); // => "hello"
@@ -55,6 +55,7 @@ let title = "The Rust Book";
 ```
 
 The `&` is needed, and the result is again a `&str`.
+Only if a method call follows, leave it out, as in `title[4..].to_uppercase()`.
 `9..` is a range without an end, which goes on to the end of the text.
 
 The positions count bytes, not characters.

@@ -86,7 +86,7 @@ So `jar.eat()` does the same as `Jar::eat(&mut jar)`, and it also works if `jar`
 
 All the functions in an `impl` block are called [*associated functions*][ref-book-associated].
 Those without `self` are called with the name of the type and `::`.
-You have used some before, such as `String::new()`.
+`String::new()`, which makes an empty string, is one of them.
 
 They mostly create values.
 Rust has no special constructors: `new` is an ordinary function with a name that everybody expects.

@@ -58,6 +58,10 @@ height; // => 15.0
 ```
 
 Unlike an assignment, it can change the type.
+
+A parameter cannot change either, and shadowing helps there, as in `let mut height = height;`.
+With `mut` in front of the parameter, as in `fn grow(mut height: u32)`, this line is not needed.
+
 In a loop, a `let` in the block does not help, since its variable ends with each round.
 
 ## `while`

@@ -36,16 +36,24 @@ numbers.next(); // => Some(0)
 numbers.next(); // => Some(2)
 ```
 
+`Self::Item` stands for the type chosen above it.
+
 `next` first keeps the value to return, and then prepares the one after it.
 
 ### The other methods come for free
 
 The trait has a default for all its other methods, which call `next`.
-So `map`, `filter`, `zip`, `sum` and the rest work for your type, and so does a `for` loop:
+So `map`, `filter`, `zip`, `sum` and the rest work for your type, and so does a `for` loop.
+Here, `take(4)` gives only the first four values:
 
 ```rust
 let doubled: Vec<u32> = EvenNumbers::new().map(|n| n * 2).take(4).collect();
 doubled; // => [0, 4, 8, 12]
+for number in EvenNumbers::new().take(2) {
+    println!("{number}");
+}
+// => 0
+// => 2
 ```
 
 ### Endless iterators
@@ -55,7 +63,7 @@ That is fine, since a value is worked out only when it is asked for.
 But `collect` or `sum` would never finish, so cut the series off first:
 
 - `take(n)` gives only the first `n` values;
-- `take_while(f)` gives the values up to the first for which the closure returns `false`.
+- `take_while(f)` gives the values before the first one for which the closure returns `false`.
   The closure gets a reference to the value.
 
 ```rust

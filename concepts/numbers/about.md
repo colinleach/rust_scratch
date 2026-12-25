@@ -9,7 +9,7 @@ The names give the number of bits, and so the range of values:
 | ------- | -------- | ---------------------------------- |
 | `i8`    | `u8`     | -128 to 127                        |
 | `i16`   | `u16`    | -32,768 to 32,767                  |
-| `i32`   | `u32`    | about -2.1 to 2.1 thousand million |
+| `i32`   | `u32`    | -2,147,483,648 to 2,147,483,647    |
 | `i64`   | `u64`    | 19 digits                          |
 | `i128`  | `u128`   | 39 digits                          |
 | `isize` | `usize`  | depends on the computer            |
@@ -35,7 +35,7 @@ Use `i32` unless you have a reason for another type.
 1.5e3; // => 1500.0
 ```
 
-A literal such as `2` is always an integer, and `2.0` always a floating-point number.
+A literal such as `2` is an integer, and `2.0` or `2e0` is a floating-point number.
 Most decimal fractions cannot be stored exactly, as in [nearly every language][web-floating-point]:
 
 ```rust
@@ -151,6 +151,12 @@ next(255); // Panics: attempt to add with overflow
 In a release build, made for speed, the result *wraps around* instead: here, to 0.
 Subtraction with unsigned types is the most common case: `2 - 3` has no answer in a `u32`.
 
+If the compiler can work out that there will be an overflow, it is a compile error, and not a panic:
+
+```rust
+let rest: u32 = 2 - 3; // Error: this arithmetic operation will overflow
+```
+
 If overflow is expected, choose a method that says what should happen:
 
 ```rust
@@ -181,7 +187,7 @@ Integers have some too:
 ```rust
 (-5_i32).abs(); // => 5
 2_i32.pow(10); // => 1024
-3.min(8); // => 3
+3_i32.min(8); // => 3
 ```
 
 A minus sign is worked out after a method call, so `-5_i32.abs()` is `-5`: write the parentheses.

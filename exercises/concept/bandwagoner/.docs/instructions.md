@@ -10,7 +10,7 @@ The structs `Coach` and `Team` are defined for you, and `Stats` is only begun.
 ## 1. Create the stats of a team
 
 First, complete the struct `Stats`.
-It needs two fields of type `u32`:
+It needs two public fields of type `u32`:
 
 - `wins`: the number of games that the team has won;
 - `losses`: the number of games that the team has lost.

@@ -27,11 +27,11 @@ After the name, a colon starts the description of the format:
 
 | Format   | Meaning                                    |
 | -------- | ------------------------------------------ |
-| `{x:6}`  | at least 6 characters wide                 |
-| `{x:<6}` | the same, with the value on the left       |
-| `{x:>6}` | the same, with the value on the right      |
+| `{x:6}`  | at least 6 wide, with numbers on the right |
+| `{x:<6}` | the same, with any value on the left       |
+| `{x:>6}` | the same, with any value on the right      |
 | `{x:06}` | a number, filled up with zeros on the left |
-| `{x:.2}` | 2 digits after the decimal point           |
+| `{x:.2}` | rounded to 2 digits after the point        |
 | `{x:?}`  | as in a program, so text has its quotes    |
 
 ```rust

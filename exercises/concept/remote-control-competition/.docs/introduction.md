@@ -23,7 +23,7 @@ struct Cat;
 
 impl Animal for Dog {
     fn sound(&self) -> String {
-        format!("Woof after {} meals", self.meals)
+        format!("Woof! Meals: {}", self.meals)
     }
 
     fn feed(&mut self) {
@@ -54,7 +54,7 @@ You can call the methods of the trait, and nothing else:
 for animal in &mut animals {
     animal.feed();
 }
-animals[0].sound(); // => "Woof after 1 meals"
+animals[0].sound(); // => "Woof! Meals: 1"
 ```
 
 A function that only needs to borrow a value takes `&dyn Animal` or `&mut dyn Animal`:
@@ -67,25 +67,23 @@ fn feed_twice(animal: &mut dyn Animal) {
 
 let mut rex = Dog { meals: 0 };
 feed_twice(&mut rex);
-rex.sound(); // => "Woof after 2 meals"
+rex.sound(); // => "Woof! Meals: 2"
 ```
-
-From a box, you get such a reference with `as_ref()` or `as_mut()`.
 
 ### Returning different types
 
 A function can choose the type when it runs, and return a box:
 
 ```rust
-fn adopt(kind: &str) -> Option<Box<dyn Animal>> {
-    match kind {
-        "dog" => Some(Box::new(Dog { meals: 0 })),
-        "cat" => Some(Box::new(Cat)),
-        _ => None,
+fn adopt(has_garden: bool) -> Box<dyn Animal> {
+    if has_garden {
+        Box::new(Dog { meals: 0 })
+    } else {
+        Box::new(Cat)
     }
 }
 
-adopt("cat").is_some(); // => true
+adopt(false).sound(); // => "Meow"
 ```
 
 With `impl Animal` as the result, all the branches would need to have the same type.

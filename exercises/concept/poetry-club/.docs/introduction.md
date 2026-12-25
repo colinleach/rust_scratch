@@ -8,7 +8,7 @@ The compiler works out most lifetimes by itself.
 
 ### A reference from one argument
 
-If a function takes one reference and returns another, the result must come from the argument:
+If a function takes one reference and returns another, the compiler assumes that the result comes from the argument:
 
 ```rust
 fn first_word(text: &str) -> &str {
@@ -59,6 +59,8 @@ fn after<'a>(text: &'a str, start: &str) -> &'a str {
 
 after("--help", "--"); // => "help"
 ```
+
+`trim_start_matches` removes a text from the start, as often as it is there.
 
 ### References in a struct
 

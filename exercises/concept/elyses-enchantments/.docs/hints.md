@@ -42,6 +42,12 @@
 - Start with an empty vector that can change.
 - A [range][concept-ranges] and a `for` loop give the numbers one by one.
 
+## 9. Move the top card to the bottom
+
+- You have already written functions for both steps.
+- Work out the position of the top card first, in a line of its own.
+- An empty stack has no top card, so test for that before anything else.
+
 [concept-ranges]: https://exercism.org/tracks/rust/concepts/ranges
 [concept-vectors]: https://exercism.org/tracks/rust/concepts/vectors
 [ref-std-vec]: https://doc.rust-lang.org/std/vec/struct.Vec.html

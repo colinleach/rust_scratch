@@ -44,7 +44,7 @@ my_temporary_debug_variable.join("-")
 ```
 
 But that's tedious!
-We don't wan't to rewrite our nice expressions just to be able to debug them.
+We don't want to rewrite our nice expressions just to be able to debug them.
 Please welcome to the stage: `dbg!`
 
 ```rust

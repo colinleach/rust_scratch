@@ -16,8 +16,8 @@ scores.iter().fold(0, |total, score| total + score); // => 18
 The type of the accumulator is up to you:
 
 ```rust
-let digits = [4, 0, 7];
-digits.iter().fold(0, |number, digit| number * 10 + digit); // => 407
+let answers = [true, false, true];
+answers.iter().fold(0, |correct, answer| if *answer { correct + 1 } else { correct }); // => 2
 let steps = [3, -5, 1];
 let up_and_down = steps.iter().fold((0, 0), |(up, down), step| {
     if *step > 0 { (up + step, down) } else { (up, down - step) }
@@ -71,14 +71,14 @@ Its closure gets a mutable reference to the accumulator, and returns `Some` valu
 
 ```rust
 let scores = [7, 2, 9];
-let totals: Vec<u32> = scores
+let best_so_far: Vec<u32> = scores
     .iter()
-    .scan(0, |total, score| {
-        *total += score;
-        Some(*total)
+    .scan(0, |best, score| {
+        *best = (*best).max(*score);
+        Some(*best)
     })
     .collect();
-totals; // => [7, 9, 18]
+best_so_far; // => [7, 7, 9]
 ```
 
 ## What to choose

@@ -1,7 +1,7 @@
 # Introduction
 
 A *thread* is a part of a program that runs at the same time as the others.
-A computer with several processor cores can so finish its work sooner.
+A computer with several processor cores can then finish its work sooner.
 
 ## Starting a thread, and waiting for it
 
@@ -14,6 +14,8 @@ let handle = thread::spawn(|| (1..=10).sum::<u32>());
 handle.join().unwrap(); // => 55
 ```
 
+`sum::<u32>()` names the type of the sum, as `parse::<u32>()` does for a number.
+
 `spawn` returns at once, with a *handle*.
 `join` waits until the thread has finished, and gives the result of the closure.
 
@@ -21,18 +23,20 @@ That comes in a `Result`, since the thread may have panicked, and `unwrap` gets 
 `panic!` causes a panic with a message, which ends only its own thread:
 
 ```rust
-let handle = thread::spawn(|| {
-    if 1 + 1 == 2 {
-        panic!("something is wrong");
-    }
-});
+let handle = thread::spawn(|| panic!("something is wrong"));
 handle.join().is_err(); // => true
 ```
 
 ## Giving values to a thread
 
 A new thread may run longer than the function that started it.
-So the closure is not allowed to borrow local variables.
+So the closure is not allowed to borrow local variables:
+
+```rust
+let names = vec!["Ada", "Bob"];
+let handle = thread::spawn(|| names.len()); // Error: closure may outlive the current function
+```
+
 With `move` in front, it takes ownership of the values that it uses:
 
 ```rust
@@ -56,6 +60,9 @@ for handle in handles {
 squares; // => [9, 16, 25]
 ```
 
+`for handle in handles` loops over the vector itself, and not over a reference to it.
+So it gives the values away one by one, and each of them can move.
+
 The threads may finish in any order, but the results are in the order of the handles.
 
 ## Borrowing in a scope
@@ -65,7 +72,8 @@ So these may borrow, and need no `move`:
 
 ```rust
 let numbers = vec![1, 2, 3, 4];
-let (left, right) = numbers.split_at(2);
+let left = &numbers[..2];
+let right = &numbers[2..];
 let total: i32 = thread::scope(|scope| {
     let first = scope.spawn(|| left.iter().sum::<i32>());
     let second = scope.spawn(|| right.iter().sum::<i32>());

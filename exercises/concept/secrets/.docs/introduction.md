@@ -51,6 +51,8 @@ In binary, the results are `1100` and `0001`.
 On an unsigned number, zeros fill the places that become free.
 Bits that move past the end are lost.
 
+Both sides of the other operators have the same type, but the number of places may have another one than the number that is shifted.
+
 `1 << n` is a number with a single 1, at position `n`.
 
 ### Comparing the result

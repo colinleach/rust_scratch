@@ -42,7 +42,7 @@ After the colon comes the [kind of code][ref-reference-fragments] that the varia
 | `block`   | a block in braces                            |
 | `tt`      | a single token, or anything between brackets |
 
-An `expr` stays together, so `square!(1 + 2)` is `(1 + 2) * (1 + 2)`, and not `1 + 2 * 1 + 2`.
+An `expr` stays together, so if a macro turns `$number` into `2 * $number`, then `1 + 2` becomes `2 * (1 + 2)`, and not `2 * 1 + 2`.
 
 ### Repetition
 
@@ -53,7 +53,8 @@ An `expr` stays together, so `square!(1 + 2)` is `(1 + 2) * (1 + 2)`, and not `1
 | `$( ... )?`  | at most once                             |
 
 The separator can be another sign, or be left out.
-`$(,)?` at the end allows a comma after the last argument:
+`$(,)?` at the end allows a comma after the last argument.
+This macro makes a `BTreeMap`, a map that keeps its keys in order:
 
 ```rust
 use std::collections::BTreeMap;
@@ -76,7 +77,7 @@ ages; // => {"Ada": 36, "Bob": 41}
 ### Writing items
 
 Macros can also define functions, types and implementations.
-The standard library uses this to give the same trait to all the number types:
+The standard library uses this to give the same [trait][concept-traits] to all the number types:
 
 ```rust
 trait Describe {
@@ -113,7 +114,7 @@ true.describe(); // => "true is of type bool"
 
 A [*procedural macro*][ref-reference-proc-macros] is a function that takes code and returns code.
 It has to be in a crate of its own.
-You use such macros all the time:
+You have used the first of these already, or something like it:
 
 - `#[derive(Debug)]` writes an implementation of a trait;
 - attributes such as `#[tokio::main]` change the item below them;

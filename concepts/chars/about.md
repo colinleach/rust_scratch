@@ -72,7 +72,7 @@ These are the most common of [the methods of `char`][ref-std-char]:
 | `is_uppercase()`    | upper-case letters                      |
 | `is_lowercase()`    | lower-case letters                      |
 | `is_numeric()`      | digits and other characters for numbers |
-| `is_alphanumeric()` | either of these                         |
+| `is_alphanumeric()` | alphabetic or numeric characters        |
 | `is_whitespace()`   | spaces, tabs and line breaks            |
 | `is_ascii_digit()`  | `0` to `9` only                         |
 
