@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch11-00-testing.html",
+    "description": "Writing Automated Tests, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/testing.html",
+    "description": "Testing, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html",
+    "description": "Documentation tests, in The rustdoc book"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch18-02-trait-objects.html",
+    "description": "Using Trait Objects, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/trait/dyn.html",
+    "description": "Returning Traits with dyn, in Rust by Example"
+  }
+]

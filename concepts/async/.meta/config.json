@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Async functions can wait without blocking their thread. They return a future, which does nothing until it is awaited, and a runtime that runs it."
+}

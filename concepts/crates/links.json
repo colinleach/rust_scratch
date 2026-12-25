@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/cargo/guide/dependencies.html",
+    "description": "Dependencies, in The Cargo Book"
+  },
+  {
+    "url": "https://docs.rs/",
+    "description": "Docs.rs, with the documentation of every published crate"
+  },
+  {
+    "url": "https://rust-random.github.io/book/",
+    "description": "The Rust Rand Book"
+  }
+]

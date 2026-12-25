@@ -1,0 +1,37 @@
+# Hints
+
+## General
+
+- The [Threads concept][concept-threads] has an example for each task.
+- The Rust book has a chapter about [threads][ref-book-threads].
+- A test that never ends is reported as one that timed out.
+
+## 1. Weigh a crate
+
+- [Iterators][concept-iterators] can add up their values.
+
+## 2. Weigh all the crates at once
+
+- Each thread needs to own its crate.
+- Start all the threads before you join the first one.
+- The handles are in the same order as the crates.
+
+## 3. Survive an accident
+
+- [`join`][ref-std-join] returns a `Result`.
+- One method turns a `Result` into an `Option`.
+
+## 4. Weigh the cargo of two ships
+
+- Only threads in a [scope][ref-std-scope] can borrow.
+
+## 5. Load the cargo
+
+- Each thread needs a sender of its own, so clone it.
+- The receiver waits until all the senders are gone, including the one that you cloned.
+
+[concept-iterators]: https://exercism.org/tracks/rust/concepts/iterators
+[concept-threads]: https://exercism.org/tracks/rust/concepts/threads
+[ref-book-threads]: https://doc.rust-lang.org/book/ch16-01-threads.html
+[ref-std-join]: https://doc.rust-lang.org/std/thread/struct.JoinHandle.html#method.join
+[ref-std-scope]: https://doc.rust-lang.org/std/thread/fn.scope.html

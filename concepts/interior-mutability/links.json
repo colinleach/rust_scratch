@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch15-05-interior-mutability.html",
+    "description": "RefCell<T> and the Interior Mutability Pattern, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/cell/index.html",
+    "description": "The documentation of the module `cell` in the standard library"
+  }
+]

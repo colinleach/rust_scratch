@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Threads let a program do several things at once. Spawn them, wait for their results, let them borrow in a scope, and send values through a channel."
+}

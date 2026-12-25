@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "`Cell` and `RefCell` hold a value that can be changed through a shared reference. A `RefCell` checks the borrowing rules while the program runs."
+}

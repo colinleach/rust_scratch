@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch20-05-macros.html",
+    "description": "Macros, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/macros.html",
+    "description": "macro_rules!, in Rust by Example"
+  },
+  {
+    "url": "https://lukaswirth.dev/tlborm/",
+    "description": "The Little Book of Rust Macros"
+  }
+]

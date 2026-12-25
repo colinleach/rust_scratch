@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A macro writes code for you when the program is compiled. Write your own with `macro_rules!`, whose patterns match pieces of code."
+}

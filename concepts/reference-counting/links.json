@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch15-04-rc.html",
+    "description": "Rc<T>, the Reference Counted Smart Pointer, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/rc/index.html",
+    "description": "The documentation of the module `rc` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/rc.html",
+    "description": "Rc, in Rust by Example"
+  }
+]

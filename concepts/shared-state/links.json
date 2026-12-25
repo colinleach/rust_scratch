@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch16-03-shared-state.html",
+    "description": "Shared-State Concurrency, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/sync/index.html",
+    "description": "The documentation of the module `sync` in the standard library"
+  },
+  {
+    "url": "https://marabos.nl/atomics/",
+    "description": "Rust Atomics and Locks, a free book by Mara Bos"
+  }
+]

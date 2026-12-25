@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A trait object, such as `Box<dyn Animal>`, holds a value of any type with the trait. It lets a vector contain values of different types."
+}

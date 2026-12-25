@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch16-00-concurrency.html",
+    "description": "Fearless Concurrency, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/thread/index.html",
+    "description": "The documentation of threads in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std_misc/threads.html",
+    "description": "Threads, in Rust by Example"
+  }
+]

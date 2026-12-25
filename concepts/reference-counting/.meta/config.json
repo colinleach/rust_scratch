@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "An `Rc` lets a value have several owners. It counts them, and drops the value together with the last one. A `Weak` pointer does not count."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Other people's code comes in crates, which you name in `Cargo.toml`. Learn how to add one and read its docs, with random numbers as the example."
+}

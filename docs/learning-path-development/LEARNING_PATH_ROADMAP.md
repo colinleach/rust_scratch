@@ -265,70 +265,70 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Poetry Club* (`poetry-club`, existing story, from `swift/poetry-club`): pick lines and phrases out of poems without copying them.
 - **Note**: The compiler checks the concept, so the signatures and a struct in the stub return borrowed text.
 
-### `trait-objects`
+### `trait-objects` ✅
 
 - **Prerequisites**: `traits`, `boxes`
 - **Teaches**: `dyn Trait`, `Box<dyn Trait>` and `&dyn Trait`, collections of mixed types, and the choice between generics and trait objects.
 - **Concept Exercise**: *Remote Control Competition* (`remote-control-competition`, existing story, from `java/remote-control-competition`): race different kinds of remote-controlled cars.
 
-### `reference-counting`
+### `reference-counting` ✅
 
 - **Prerequisites**: `boxes`
 - **Teaches**: `Rc<T>`, `Rc::clone`, counts, shared ownership, cycles and `Weak`.
-- **Concept Exercise**: *Power of Troy* (`power-of-troy`, existing story, from `cpp/power-of-troy`): share artifacts and powers between the people of Troy.
+- **Concept Exercise**: *Power of Troy* (`power-of-troy`, existing story, from `cpp/power-of-troy`): share magical powers between the people of Troy.
 
-### `interior-mutability`
+### `interior-mutability` ✅
 
-- **Prerequisites**: `reference-counting`
+- **Prerequisites**: `reference-counting`, `results`
 - **Teaches**: `Cell` and `RefCell`, `borrow` and `borrow_mut`, a panic in place of a compile error, and `Rc<RefCell<T>>`.
 - **Concept Exercise**: *Visitors' Book* (`visitors-book`, new story): keep a guest book that several guides write in.
 - **Note**: A new story, since none was found.
 
-### `modules`
+### `modules` ✅
 
-- **Prerequisites**: `methods`, `enums`
+- **Prerequisites**: `methods`, `options`
 - **Teaches**: `mod`, `pub`, private fields, `use`, paths, `super` and `crate`, and re-exports.
 - **Concept Exercise**: *Red vs. Blue: Darwin Style* (`red-vs-blue-darwin-style`, existing story, from `cairo/red-vs-blue-darwin-style`): keep two teams' code apart in modules.
 
-### `crates`
+### `crates` ✅
 
-- **Prerequisites**: `modules`, `vectors`
+- **Prerequisites**: `modules`, `slices`, `chars`
 - **Teaches**: `Cargo.toml`, dependencies, versions, reading a crate's docs, and random numbers with `rand`.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
 - **Note**: The stub's `Cargo.toml` must already name `rand`.
 
-### `threads`
+### `threads` ✅
 
 - **Prerequisites**: `iterators`, `reference-counting`
 - **Teaches**: `thread::spawn` and `join`, `move` closures, `thread::scope`, channels, and `Send` and `Sync` in a sentence.
 - **Concept Exercise**: *Quayside Crew* (`quayside-crew`, existing story, from `factor/quayside-crew`): share the unloading of ships between workers.
 - **Note**: Tests must not depend on timing.
 
-### `shared-state`
+### `shared-state` ✅
 
 - **Prerequisites**: `threads`, `interior-mutability`
 - **Teaches**: `Arc`, `Mutex`, `RwLock`, atomics, and deadlock.
 - **Concept Exercise**: None: docs only
 
-### `testing`
+### `testing` ✅
 
 - **Prerequisites**: `modules`, `results`
 - **Teaches**: `#[test]`, `assert_eq!`, `#[should_panic]`, unit and integration tests, and doctests.
 - **Concept Exercise**: None: docs only
 
-### `macros`
+### `macros` ✅
 
 - **Prerequisites**: `pattern-matching`, `vectors`
 - **Teaches**: `macro_rules!`, patterns with repetition, and derive macros from the outside.
 - **Concept Exercise**: None: docs only
 
-### `async`
+### `async` ✅
 
 - **Prerequisites**: `threads`, `traits`
 - **Teaches**: `async fn`, `.await`, futures being lazy, and the need for a runtime.
 - **Concept Exercise**: None: docs only
 
-### `unsafe`
+### `unsafe` ✅
 
 - **Prerequisites**: `references`, `traits`
 - **Teaches**: What `unsafe` allows, raw pointers, and safe wrappers.

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Several threads can work on the same value with `Arc` and `Mutex`. A lock makes sure that only one of them changes it at a time."
+}

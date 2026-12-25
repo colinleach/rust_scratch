@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html",
+    "description": "Packages, Crates, and Modules, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/mod.html",
+    "description": "Modules, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/visibility-and-privacy.html",
+    "description": "Visibility and privacy, in the Rust reference"
+  }
+]

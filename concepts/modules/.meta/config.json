@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Modules divide a program into parts with names of their own. Everything in a module is private, unless it is marked with `pub`."
+}

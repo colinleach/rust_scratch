@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "In an `unsafe` block, you promise what the compiler cannot check. Learn what it allows, what the risks are, and how to hide it behind safe functions."
+}

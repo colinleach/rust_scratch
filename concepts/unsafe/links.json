@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html",
+    "description": "Unsafe Rust, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/nomicon/",
+    "description": "The Rustonomicon, the book about unsafe Rust"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/behavior-considered-undefined.html",
+    "description": "Behavior considered undefined, in the Rust reference"
+  }
+]

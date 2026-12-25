@@ -105,6 +105,7 @@ ALLOWED = {
     ("go", "closures"): "the introduction explains the argument of map_err",
     ("mecha-munch-management", "closures"): "the introduction explains the argument of and_modify",
     ("magical-measurements", "closures"): "the argument of map_err, as in error-propagation",
+    ("remote-control-competition", "error-propagation"): "clippy asks for ? on an Option; a match will do for students",
     ("log-levels", "references"): "the introduction explains joining with &",
 }
 

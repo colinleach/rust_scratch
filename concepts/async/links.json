@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch17-00-async-await.html",
+    "description": "Fundamentals of Asynchronous Programming, in The Rust Programming Language"
+  },
+  {
+    "url": "https://tokio.rs/tokio/tutorial",
+    "description": "The tutorial of Tokio, the most common runtime"
+  },
+  {
+    "url": "https://rust-lang.github.io/async-book/",
+    "description": "Asynchronous Programming in Rust"
+  }
+]

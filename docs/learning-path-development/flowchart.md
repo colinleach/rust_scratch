@@ -140,17 +140,24 @@ style lifetimes fill:#0f0
 
 traits -->|trait-objects| trait-objects["remote-control-competition"]
 boxes -->|trait-objects| trait-objects["remote-control-competition"]
+style trait-objects fill:#0f0
 
 boxes -->|reference-counting| reference-counting["power-of-troy"]
+style reference-counting fill:#0f0
 
 reference-counting -->|interior-mutability| interior-mutability["visitors-book"]
+results -->|interior-mutability| interior-mutability["visitors-book"]
+style interior-mutability fill:#0f0
 
 methods -->|modules| modules["red-vs-blue-darwin-style"]
-enums -->|modules| modules["red-vs-blue-darwin-style"]
+options -->|modules| modules["red-vs-blue-darwin-style"]
+style modules fill:#0f0
 
 modules -->|crates| crates["captains-log"]
-vectors -->|crates| crates["captains-log"]
+chars -->|crates| crates["captains-log"]
+style crates fill:#0f0
 
 iterators -->|threads| threads["quayside-crew"]
 reference-counting -->|threads| threads["quayside-crew"]
+style threads fill:#0f0
 ```

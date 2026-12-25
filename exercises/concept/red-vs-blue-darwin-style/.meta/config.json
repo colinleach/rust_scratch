@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs",
+      "Cargo.toml"
+    ],
+    "test": [
+      "tests/red_vs_blue_darwin_style.rs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.rs"
+    ]
+  },
+  "forked_from": [
+    "cairo/red-vs-blue-darwin-style"
+  ],
+  "blurb": "Learn about modules by keeping the code of two competing teams apart."
+}

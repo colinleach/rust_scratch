@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Rust comes with a test framework. Write unit tests next to your code, integration tests in `tests/`, and examples in your documentation that run as tests."
+}

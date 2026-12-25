@@ -518,6 +518,90 @@
           "iterators"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "remote-control-competition",
+        "name": "Remote Control Competition",
+        "uuid": "b10dc42f-b13a-4c01-93ca-3ac1ddf274fd",
+        "difficulty": 1,
+        "concepts": [
+          "trait-objects"
+        ],
+        "prerequisites": [
+          "traits",
+          "boxes"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "power-of-troy",
+        "name": "Power of Troy",
+        "uuid": "fe4ef2b0-da09-4573-9210-ea6f9e9e6e33",
+        "difficulty": 1,
+        "concepts": [
+          "reference-counting"
+        ],
+        "prerequisites": [
+          "boxes"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "visitors-book",
+        "name": "Visitors' Book",
+        "uuid": "28ed8019-aae7-4799-bed5-a995f9ed6ab9",
+        "difficulty": 1,
+        "concepts": [
+          "interior-mutability"
+        ],
+        "prerequisites": [
+          "reference-counting",
+          "results"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "red-vs-blue-darwin-style",
+        "name": "Red vs. Blue: Darwin Style",
+        "uuid": "5142d029-f62b-42d8-b15c-4c161bdc5614",
+        "difficulty": 1,
+        "concepts": [
+          "modules"
+        ],
+        "prerequisites": [
+          "methods",
+          "options"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "c29e1cc8-cb9a-49d2-ae42-00be3c2169e7",
+        "difficulty": 1,
+        "concepts": [
+          "crates"
+        ],
+        "prerequisites": [
+          "modules",
+          "slices",
+          "chars"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "quayside-crew",
+        "name": "Quayside Crew",
+        "uuid": "a93e5889-5548-4b9c-8fea-224f90046834",
+        "difficulty": 1,
+        "concepts": [
+          "threads"
+        ],
+        "prerequisites": [
+          "iterators",
+          "reference-counting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1983,6 +2067,61 @@
       "uuid": "105646b0-83e4-4610-aca4-aab7e76256e9",
       "slug": "lifetimes",
       "name": "Lifetimes"
+    },
+    {
+      "uuid": "53fa9604-323d-4ab5-a255-a33354b48c22",
+      "slug": "trait-objects",
+      "name": "Trait Objects"
+    },
+    {
+      "uuid": "6153a4bc-75d9-40b8-8e80-ee4cd8e6befb",
+      "slug": "reference-counting",
+      "name": "Reference Counting"
+    },
+    {
+      "uuid": "98b4aa78-d7e4-435c-930d-4530aeed99ad",
+      "slug": "interior-mutability",
+      "name": "Interior Mutability"
+    },
+    {
+      "uuid": "8ba87fdc-0891-49a9-ace4-b1978856d579",
+      "slug": "modules",
+      "name": "Modules"
+    },
+    {
+      "uuid": "4adda939-f28d-45e4-8989-ad3b4c3a4391",
+      "slug": "crates",
+      "name": "Crates"
+    },
+    {
+      "uuid": "c0953165-1224-46a5-bfaf-1b19582c0846",
+      "slug": "threads",
+      "name": "Threads"
+    },
+    {
+      "uuid": "d352bf91-dd46-4e32-8aed-e176399a4c3e",
+      "slug": "shared-state",
+      "name": "Shared State"
+    },
+    {
+      "uuid": "9c5fa2d5-e2e2-45a3-a328-9dff89fec662",
+      "slug": "testing",
+      "name": "Testing"
+    },
+    {
+      "uuid": "27e343c5-afb7-4bc2-b961-c51819bf5e07",
+      "slug": "macros",
+      "name": "Macros"
+    },
+    {
+      "uuid": "ef6031ac-7fb9-4cc9-8115-4e5486e0b02c",
+      "slug": "async",
+      "name": "Async"
+    },
+    {
+      "uuid": "04aa9307-44da-4e03-ab3d-782a691bc6dd",
+      "slug": "unsafe",
+      "name": "Unsafe"
     }
   ],
   "key_features": [
