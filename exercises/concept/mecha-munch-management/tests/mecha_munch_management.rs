@@ -97,3 +97,35 @@ fn task_4_group_several_products() {
 fn task_4_group_no_products() {
     assert!(group_by_aisle(&[]).is_empty());
 }
+
+#[test]
+#[ignore]
+fn task_5_one_product_for_several_customers() {
+    let list = picking_list(&[("apple", 2, 3), ("apple", 2, 4), ("apple", 2, 1)]);
+    assert_eq!(list, HashMap::from([(2, cart_with(&[("apple", 8)]))]));
+}
+
+#[test]
+#[ignore]
+fn task_5_several_products_and_aisles() {
+    let list = picking_list(&[
+        ("apple", 2, 3),
+        ("milk", 5, 1),
+        ("banana", 2, 6),
+        ("apple", 2, 4),
+        ("milk", 5, 2),
+    ]);
+    assert_eq!(
+        list,
+        HashMap::from([
+            (2, cart_with(&[("apple", 7), ("banana", 6)])),
+            (5, cart_with(&[("milk", 3)])),
+        ])
+    );
+}
+
+#[test]
+#[ignore]
+fn task_5_no_orders() {
+    assert!(picking_list(&[]).is_empty());
+}

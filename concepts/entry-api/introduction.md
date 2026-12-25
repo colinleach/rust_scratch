@@ -14,26 +14,26 @@ If there is one already, it stays:
 ```rust
 use std::collections::HashMap;
 
-let mut stock = HashMap::from([("tea".to_string(), 5)]);
-stock.entry("tea".to_string()).or_insert(1);
-stock.entry("milk".to_string()).or_insert(1);
-stock.get("tea"); // => Some(5)
-stock.get("milk"); // => Some(1)
+let mut settings = HashMap::from([("color", "red")]);
+settings.entry("color").or_insert("blue");
+settings.entry("size").or_insert("small");
+settings.get("color"); // => Some("red")
+settings.get("size"); // => Some("small")
 ```
 
 In both cases, the result is a mutable reference to the value that is in the map now.
 With `*`, you can change that value:
 
 ```rust
-let mut counts: HashMap<&str, u32> = HashMap::new();
-for drink in ["tea", "milk", "tea"] {
-    *counts.entry(drink).or_insert(0) += 1;
+let mut cups: HashMap<&str, u32> = HashMap::new();
+for (drink, number) in [("tea", 2), ("milk", 1), ("tea", 3)] {
+    *cups.entry(drink).or_insert(0) += number;
 }
-counts.get("tea"); // => Some(2)
+cups.get("tea"); // => Some(5)
 ```
 
-This counts how often each drink occurs.
-For a new drink, the entry starts with 0, and then 1 is added.
+This adds up the cups of each drink.
+For a new drink, the entry starts with 0, and then the number is added.
 
 ## `or_default`
 
@@ -55,12 +55,14 @@ by_length.get(&3); // => Some(["tea", "egg"])
 `and_modify` changes the value only if there is one, and can be followed by `or_insert` for the other case:
 
 ```rust
-let mut stock = HashMap::from([("tea".to_string(), 5)]);
-stock.entry("tea".to_string()).and_modify(|amount| *amount += 10).or_insert(1);
-stock.entry("milk".to_string()).and_modify(|amount| *amount += 10).or_insert(1);
-stock.get("tea"); // => Some(15)
-stock.get("milk"); // => Some(1)
+let mut orders = HashMap::from([("Ada", "tea".to_string())]);
+for name in ["Ada", "Bob"] {
+    orders.entry(name).and_modify(|order| order.push_str(" and cake")).or_insert("cake".to_string());
+}
+orders.get("Ada"); // => Some("tea and cake")
+orders.get("Bob"); // => Some("cake")
 ```
 
-`|amount| *amount += 10` is a small function without a name.
+`|order| order.push_str(" and cake")` is a small function without a name.
 Its parameter, between the bars, is a mutable reference to the value.
+As before, a number needs a `*` to be changed.

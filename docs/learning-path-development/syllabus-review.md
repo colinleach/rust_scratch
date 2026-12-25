@@ -2,7 +2,7 @@
 
 This is a review of the whole concept syllabus from a student's point of view, made with the skill `review-syllabus`.
 It is for maintainers.
-The findings under "Must fix" and all the themes but the fifth have been applied: see "Decisions" at the end.
+The findings under "Must fix" and all seven themes have been applied: see "Decisions" at the end.
 
 ## Method
 
@@ -585,4 +585,9 @@ The instructions of the exercises have no `// Error:` claims, so problem no. 1 d
   Both are done.
   - The exemplars use only what their students know, for the cases listed, and have blank lines between items; so do five test files.
   - The examples with `chars()` were changed, rather than making `chars` a prerequisite, so the tree is as before.
-- Theme 5, and the other suggestions and nits, are still open.
+- **2026-12-25, by the user**: apply theme 5.
+  - `mecha-munch-management`: the examples of `entry-api` are different from the tasks now, and there is a fifth task, `picking_list`, with a map of maps.
+  - `treasure-chest`: students write the generic function `swap_treasures` with its whole signature, and the tests use it through the new function `trade_jewel`.
+  - `quayside-crew`: the introduction has a channel with one sender, and says in words that all the clones must be gone, too.
+  - `hyperia-forex` and `annalyns-infiltration`: the introductions have other examples.
+- The other suggestions and nits are still open.

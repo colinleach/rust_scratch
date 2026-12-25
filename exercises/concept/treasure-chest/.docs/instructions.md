@@ -57,14 +57,17 @@ count_opened(&chests, "sesame"); // => 1
 
 ## 5. Swap two treasures
 
-Complete the function `swap_treasures`.
+First, write a generic function `swap_treasures`, all of it by yourself.
 It takes two chests, whose treasures can be of different kinds.
-It returns the two chests in the same order and with the same passwords, but with their treasures swapped.
+It returns a tuple of two chests in the same order and with the same passwords, but with their treasures swapped.
+
+Then complete the function `trade_jewel`, with the help of `swap_treasures`.
+It takes a chest with the name of a jewel, and a chest with a number of coins, and returns them with their treasures swapped.
 
 ```rust
-let gold = TreasureChest::new("sesame", "gold");
+let jewel = TreasureChest::new("sesame", "ruby".to_string());
 let coins = TreasureChest::new("poppy", 250);
-let (first, second) = swap_treasures(gold, coins);
+let (first, second) = trade_jewel(jewel, coins);
 first.peek("sesame"); // => Some(250)
-second.peek("poppy"); // => Some("gold")
+second.peek("poppy"); // => Some("ruby")
 ```

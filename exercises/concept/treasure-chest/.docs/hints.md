@@ -27,7 +27,10 @@
 
 ## 5. Swap two treasures
 
+- `swap_treasures` needs a type parameter for each of the two treasures, announced after its name.
+- In the type of the result, these two change places.
 - Build two new chests from the parts of the old ones.
+- `trade_jewel` only has to call the generic function.
 
 [concept-generics]: https://exercism.org/tracks/rust/concepts/generics
 [concept-options]: https://exercism.org/tracks/rust/concepts/options

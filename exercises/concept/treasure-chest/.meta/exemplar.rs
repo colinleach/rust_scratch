@@ -45,12 +45,25 @@ pub fn count_opened<T>(chests: &[TreasureChest<T>], password: &str) -> usize {
     count
 }
 
-pub fn swap_treasures<A, B>(
+fn swap_treasures<A, B>(
     first: TreasureChest<A>,
     second: TreasureChest<B>,
 ) -> (TreasureChest<B>, TreasureChest<A>) {
     (
-        TreasureChest::new(&first.password, second.treasure),
-        TreasureChest::new(&second.password, first.treasure),
+        TreasureChest {
+            password: first.password,
+            treasure: second.treasure,
+        },
+        TreasureChest {
+            password: second.password,
+            treasure: first.treasure,
+        },
     )
+}
+
+pub fn trade_jewel(
+    jewel: TreasureChest<String>,
+    coins: TreasureChest<u32>,
+) -> (TreasureChest<u32>, TreasureChest<String>) {
+    swap_treasures(jewel, coins)
 }

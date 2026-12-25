@@ -31,13 +31,15 @@ pub fn count_opened<T>(chests: &[TreasureChest<T>], password: &str) -> usize {
     todo!("try the password {password} on {} chests", chests.len())
 }
 
-pub fn swap_treasures<A, B>(
-    first: TreasureChest<A>,
-    second: TreasureChest<B>,
-) -> (TreasureChest<B>, TreasureChest<A>) {
+// TODO: write the generic function `swap_treasures`
+
+pub fn trade_jewel(
+    jewel: TreasureChest<String>,
+    coins: TreasureChest<u32>,
+) -> (TreasureChest<u32>, TreasureChest<String>) {
     todo!(
-        "swap the treasures of {} and {}",
-        first.password,
-        second.password
+        "swap the {} and the {} coins",
+        jewel.treasure,
+        coins.treasure
     )
 }

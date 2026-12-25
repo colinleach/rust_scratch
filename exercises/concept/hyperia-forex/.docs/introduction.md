@@ -45,18 +45,18 @@ Deriving `Copy` lets you use a value again afterwards.
 The right side can have another type, which goes between `<` and `>`:
 
 ```rust
-use std::ops::Mul;
+use std::ops::Div;
 
-impl Mul<i32> for Meters {
+impl Div<i32> for Meters {
     type Output = Meters;
 
-    fn mul(self, factor: i32) -> Meters {
-        Meters(self.0 * factor)
+    fn div(self, parts: i32) -> Meters {
+        Meters(self.0 / parts)
     }
 }
 
-Meters(3) * 5; // => Meters(15)
+Meters(15) / 5; // => Meters(3)
 ```
 
 The result can be of a third type.
-Each pair of types needs a block of its own, so `5 * Meters(3)` still does not compile.
+Each pair of types needs a block of its own, so `15 / Meters(5)` still does not compile.

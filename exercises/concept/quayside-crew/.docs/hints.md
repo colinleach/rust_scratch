@@ -28,7 +28,8 @@
 ## 5. Load the cargo
 
 - Each thread needs a sender of its own, so clone it.
-- The receiver waits until all the senders are gone, including the one that you cloned.
+- The receiver waits until all the senders are gone, and that includes the original one, from which you made the clones.
+- If the tests time out, look for a sender that is still there when you start to receive.
 
 [concept-iterators]: https://exercism.org/tracks/rust/concepts/iterators
 [concept-threads]: https://exercism.org/tracks/rust/concepts/threads

@@ -69,11 +69,12 @@ With `or_insert(slow_square(number))`, the function would have been called three
 It returns the entry, so `or_insert` can follow:
 
 ```rust
-let mut stock = HashMap::from([("tea", 5)]);
-stock.entry("tea").and_modify(|amount| *amount *= 2).or_insert(1);
-stock.entry("milk").and_modify(|amount| *amount *= 2).or_insert(1);
-stock.get("tea"); // => Some(10)
-stock.get("milk"); // => Some(1)
+let mut best = HashMap::from([("Ada", 5)]);
+for (name, score) in [("Ada", 9), ("Bob", 4), ("Ada", 7)] {
+    best.entry(name).and_modify(|old| *old = score.max(*old)).or_insert(score);
+}
+best.get("Ada"); // => Some(9)
+best.get("Bob"); // => Some(4)
 ```
 
 The order matters: with `or_insert` first, there would be no entry left to modify.

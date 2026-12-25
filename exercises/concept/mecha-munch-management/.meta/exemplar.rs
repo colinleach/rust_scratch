@@ -25,3 +25,12 @@ pub fn group_by_aisle(products: &[(&str, u32)]) -> HashMap<u32, Vec<String>> {
     }
     aisles
 }
+
+pub fn picking_list(orders: &[(&str, u32, u32)]) -> HashMap<u32, HashMap<String, u32>> {
+    let mut list: HashMap<u32, HashMap<String, u32>> = HashMap::new();
+    for (name, aisle, quantity) in orders {
+        let products = list.entry(*aisle).or_default();
+        *products.entry(name.to_string()).or_insert(0) += quantity;
+    }
+    list
+}

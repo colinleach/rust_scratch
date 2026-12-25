@@ -23,11 +23,12 @@ true || false; // => true
 Functions can take and return booleans, like any other type:
 
 ```rust
-fn is_picnic_day(is_dry: bool, is_windy: bool) -> bool {
-    is_dry && !is_windy
+fn is_boat_safe(is_stormy: bool, is_in_harbor: bool) -> bool {
+    !is_stormy || is_in_harbor
 }
 
-is_picnic_day(true, false); // => true
+is_boat_safe(true, true); // => true
+is_boat_safe(true, false); // => false
 ```
 
 ### Order of operations

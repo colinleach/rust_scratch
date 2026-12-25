@@ -80,22 +80,23 @@ numbers.len(); // => 4
 ### Channels
 
 A *channel* carries values from one thread to another.
-It has a sender, which can be cloned, and a receiver:
+It has a sender and a receiver:
 
 ```rust
 use std::sync::mpsc;
 
 let (sender, receiver) = mpsc::channel();
-for number in 1..=3 {
-    let sender = sender.clone();
-    thread::spawn(move || {
+thread::spawn(move || {
+    for number in 1..=3 {
         sender.send(number * 10).unwrap();
-    });
-}
-drop(sender);
+    }
+});
 receiver.iter().sum::<i32>(); // => 60
 ```
 
-The receiver is an iterator over the values, in the order in which they arrive, which can change from run to run.
-It ends when all the senders are gone.
-That is why the first sender is dropped here: otherwise the program would wait for ever.
+The receiver is an iterator over the values, in the order in which they arrive.
+It ends when the sender is gone, which happens here at the end of the thread.
+
+`sender.clone()` makes another sender for the same channel, so that several threads can send values.
+Their order can then change from run to run.
+The receiver goes on until *all* the senders are gone, and waits for ever if one of them is left.

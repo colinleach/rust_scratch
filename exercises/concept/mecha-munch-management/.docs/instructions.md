@@ -69,3 +69,18 @@ let aisles = group_by_aisle(&[("apple", 2), ("milk", 5), ("banana", 2)]);
 aisles.get(&2); // => Some(["apple", "banana"])
 aisles.get(&5); // => Some(["milk"])
 ```
+
+## 5. Prepare a picking list
+
+At busy times, one person collects the items for several customers in a single round.
+
+Complete the function `picking_list`.
+It takes a list of orders, each of them a tuple of the name of a product, the number of its aisle, and a quantity.
+Several customers may order the same product.
+It returns a map from the number of each aisle to another map, which has the total quantity of each product in this aisle.
+
+```rust
+let list = picking_list(&[("apple", 2, 3), ("milk", 5, 1), ("apple", 2, 4)]);
+list[&2].get("apple"); // => Some(7)
+list[&5].get("milk"); // => Some(1)
+```

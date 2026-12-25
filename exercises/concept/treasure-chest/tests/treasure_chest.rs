@@ -92,11 +92,11 @@ fn task_4_count_no_chests() {
 
 #[test]
 #[ignore]
-fn task_5_swap_treasures() {
-    let gold = TreasureChest::new("sesame", "gold");
+fn task_5_trade_a_jewel_for_coins() {
+    let jewel = TreasureChest::new("sesame", "ruby".to_string());
     let coins = TreasureChest::new("poppy", 250);
-    let (first, second) = swap_treasures(gold, coins);
+    let (first, second) = trade_jewel(jewel, coins);
     assert_eq!(first.peek("sesame"), Some(&250));
     assert_eq!(first.peek("poppy"), None);
-    assert_eq!(second.peek("poppy"), Some(&"gold"));
+    assert_eq!(second.peek("poppy"), Some(&"ruby".to_string()));
 }

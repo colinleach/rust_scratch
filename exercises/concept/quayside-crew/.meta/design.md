@@ -21,6 +21,7 @@ Teach the `threads` concept: running code in several threads, and getting their 
 - The Factor version protects a shared tally with a lock.
   Here a channel does this job.
 - The tests cannot see whether threads are used, and must not depend on timing.
+- The introduction has a channel with a single sender, so that students find out about the first one themselves.
 - If the first sender is not dropped, `load_cargo` never returns, and the whole run times out.
 
 ## Concepts

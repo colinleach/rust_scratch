@@ -15,3 +15,7 @@ pub fn apply_offer(cart: &mut HashMap<String, u32>, item: &str) {
 pub fn group_by_aisle(products: &[(&str, u32)]) -> HashMap<u32, Vec<String>> {
     todo!("group {products:?} by aisle")
 }
+
+pub fn picking_list(orders: &[(&str, u32, u32)]) -> HashMap<u32, HashMap<String, u32>> {
+    todo!("make a picking list for {orders:?}")
+}
