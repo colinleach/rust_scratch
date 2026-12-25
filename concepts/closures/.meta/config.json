@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A closure is a function without a name that can use the variables around it. Pass closures to functions, and return them from functions."
+}

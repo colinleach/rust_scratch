@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch13-01-closures.html",
+    "description": "Closures: Anonymous Functions that Capture Their Environment, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/fn/closures.html",
+    "description": "Closures, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/ops/trait.Fn.html",
+    "description": "The documentation of `Fn` in the standard library"
+  }
+]

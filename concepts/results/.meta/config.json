@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `Result` is either `Ok` with a value or `Err` with the reason for a failure. Functions that may fail return one, and callers decide what to do."
+}

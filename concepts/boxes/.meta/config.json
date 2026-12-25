@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `Box` keeps a value on the heap, and stands for it with a pointer of fixed size. This makes types possible that contain values of the same type."
+}

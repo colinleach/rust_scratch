@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "`entry` stands for the place of a key in a hash map, whether or not it has a value. Add a value if it is missing, or change the one that is there."
+}

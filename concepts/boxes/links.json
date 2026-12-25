@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch15-01-box.html",
+    "description": "Using Box<T> to Point to Data on the Heap, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/box.html",
+    "description": "Box, stack and heap, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/boxed/index.html",
+    "description": "The documentation of `Box` in the standard library"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "The `?` operator gets the value out of a `Result` or `Option`, or passes the failure on to the caller at once."
+}

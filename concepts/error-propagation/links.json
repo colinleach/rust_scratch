@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#propagating-errors",
+    "description": "Propagating Errors, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/error/result/enter_question_mark.html",
+    "description": "Introducing ?, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/expressions/operator-expr.html#the-try-propagation-expression",
+    "description": "The operator `?`, in the Rust reference"
+  }
+]

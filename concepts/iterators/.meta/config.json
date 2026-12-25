@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "An iterator gives a series of values, one after the other. Chain methods such as `map` and `filter` to transform the series, and `collect` the results."
+}

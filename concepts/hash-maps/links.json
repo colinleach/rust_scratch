@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch08-03-hash-maps.html",
+    "description": "Storing Keys with Associated Values in Hash Maps, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/collections/struct.HashMap.html",
+    "description": "The documentation of `HashMap` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/hash.html",
+    "description": "HashMap, in Rust by Example"
+  }
+]

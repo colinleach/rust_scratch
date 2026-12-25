@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/collections/hash_map/enum.Entry.html",
+    "description": "The documentation of `Entry` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/ch08-03-hash-maps.html#updating-a-hash-map",
+    "description": "Updating a Hash Map, in The Rust Programming Language"
+  }
+]

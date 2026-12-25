@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `HashMap` connects keys with values. Insert, look up and remove a value by its key, and go through all of them, in no particular order."
+}

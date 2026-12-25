@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html",
+    "description": "Recoverable Errors with Result, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/result/index.html",
+    "description": "The documentation of `Result`, with an overview of its methods"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/error/result.html",
+    "description": "Result, in Rust by Example"
+  }
+]

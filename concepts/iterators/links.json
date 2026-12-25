@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch13-02-iterators.html",
+    "description": "Processing a Series of Items with Iterators, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html",
+    "description": "The documentation of `Iterator`, with all its methods"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/trait/iter.html",
+    "description": "Iterators, in Rust by Example"
+  }
+]
