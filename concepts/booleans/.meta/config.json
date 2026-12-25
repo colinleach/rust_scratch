@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `bool` is either `true` or `false`. Combine booleans with `!`, `&&` and `||`, which work out only as much as they need."
+}

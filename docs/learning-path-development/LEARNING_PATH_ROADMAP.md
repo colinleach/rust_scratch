@@ -45,13 +45,13 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers type annotations, unused names, `return`, documentation comments and `const`.
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute remaining, preparation and total cooking times with simple functions.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: `bool`, `true` and `false`, `!`, `&&` and `||`, precedence, and short-circuit evaluation.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
 - **Teaches**: Integer types and their ranges, `f64`, literals, no implicit conversion, `as`, integer `/` and `%`, and calling methods such as `floor` and `abs` on a number.
@@ -59,13 +59,13 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
 - **Note**: The exercise must not need `if` or comparisons.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: `==`, `!=`, `<`, `>`, `<=` and `>=`, `if` and `else if` as expressions, both branches having the same type, and conditions having to be `bool`.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `&`, `|`, `^`, `!`, `<<` and `>>`, unsigned types, and binary and hexadecimal literals.

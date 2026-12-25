@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs",
+      "Cargo.toml"
+    ],
+    "test": [
+      "tests/currency_exchange.rs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.rs"
+    ]
+  },
+  "forked_from": [
+    "julia/currency-exchange"
+  ],
+  "blurb": "Learn about numbers by helping Chandler to exchange money."
+}

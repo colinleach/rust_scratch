@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Work on the single bits of a number: combine them with `&`, `|` and `^`, turn them over with `!`, and move them with `<<` and `>>`."
+}

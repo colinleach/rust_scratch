@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html#the-boolean-type",
+    "description": "The Boolean Type, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.bool.html",
+    "description": "The documentation of `bool` in the standard library"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html",
+    "description": "Data Types, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.i32.html",
+    "description": "The documentation of `i32`, whose functions the other integer types share"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.f64.html",
+    "description": "The documentation of `f64` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/types/cast.html",
+    "description": "Casting, in Rust by Example"
+  }
+]

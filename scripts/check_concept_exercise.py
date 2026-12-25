@@ -86,7 +86,7 @@ def check_lints(exercise):
                             ["cargo", "fmt", "--check"]):
                 done = subprocess.run(command, cwd=work, env=LOCAL, capture_output=True, text=True)
                 if done.returncode:
-                    problems.append(f"the {kind} fails {' '.join(command[:2])}:\n{done.stdout}{done.stderr}")
+                    problems.append(f"the {kind} fails {' '.join(command[:2])}:\n{docs.shorten(done.stdout + done.stderr, 20)}")
     return problems
 
 

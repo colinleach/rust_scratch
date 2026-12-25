@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Rust has integer types of several sizes, and floating-point numbers. They never convert by themselves: use `as` to turn one type into another."
+}

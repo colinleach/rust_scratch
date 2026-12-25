@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Compare values with `==`, `<` and similar operators, and choose between expressions with `if` and `else`."
+}

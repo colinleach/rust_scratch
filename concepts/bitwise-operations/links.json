@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/reference/expressions/operator-expr.html#arithmetic-and-logical-binary-operators",
+    "description": "The operators, in the Rust reference"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+    "description": "Bitwise operation, on Wikipedia"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.u8.html",
+    "description": "The documentation of `u8`, with many methods that work on bits"
+  }
+]

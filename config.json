@@ -45,6 +45,58 @@
         ],
         "prerequisites": [],
         "status": "wip"
+      },
+      {
+        "slug": "annalyns-infiltration",
+        "name": "Annalyn's Infiltration",
+        "uuid": "ba7b682a-69da-4397-825b-3a7b8a82ff0f",
+        "difficulty": 1,
+        "concepts": [
+          "booleans"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "currency-exchange",
+        "name": "Currency Exchange",
+        "uuid": "452cfd2f-9b46-4e18-897b-ff29b0c42db2",
+        "difficulty": 1,
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "booleans"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "1d31c029-61d2-4dd7-acbe-0a161a4e25d7",
+        "difficulty": 1,
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "5031d234-ff0b-483f-ac67-5f2864bd6c2e",
+        "difficulty": 1,
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1335,6 +1387,26 @@
       "uuid": "6cd00b48-bc8f-4a78-903e-81b1fc0ce632",
       "slug": "basics",
       "name": "Basics"
+    },
+    {
+      "uuid": "cea3fdc8-b7dc-4b30-a3e5-27410d0359be",
+      "slug": "booleans",
+      "name": "Booleans"
+    },
+    {
+      "uuid": "0e668118-92ee-4bc1-acc0-0cdc52f9d289",
+      "slug": "numbers",
+      "name": "Numbers"
+    },
+    {
+      "uuid": "aac4d556-1e3a-48e8-9bdb-e53a98cee4ef",
+      "slug": "conditionals",
+      "name": "Conditionals"
+    },
+    {
+      "uuid": "79096cc5-a231-4963-8ade-ffa4ac50d7ba",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [
