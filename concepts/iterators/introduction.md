@@ -41,7 +41,14 @@ let numbered: Vec<String> = names
 numbered; // => ["0:Ada", "1:Bob", "2:Cyd"]
 ```
 
-`zip` takes anything that a `for` loop accepts, and stops at the end of the shorter series.
+`zip` takes anything that a `for` loop accepts, and stops at the end of the shorter series:
+
+```rust
+let names = ["Ada", "Bob", "Cyd"];
+let ages = [36, 41];
+let pairs: Vec<(&str, u32)> = names.iter().copied().zip(ages).collect();
+pairs; // => [("Ada", 36), ("Bob", 41)]
+```
 
 `filter` only looks at the values, so its closure gets a reference to each.
 After `iter`, that is a reference to a reference, and `**` gets to the value:

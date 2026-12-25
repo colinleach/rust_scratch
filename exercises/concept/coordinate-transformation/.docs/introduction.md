@@ -15,7 +15,12 @@ add(3, 4); // => 7
 
 The types can mostly be left out.
 A longer body goes in braces, and `||` starts a closure without parameters.
-A parameter can be a pattern, such as `|(x, y)|` for a tuple.
+A parameter can be a pattern, such as `(x, y)` for a tuple:
+
+```rust
+let swap = |(x, y): (i32, i32)| (y, x);
+swap((1, 2)); // => (2, 1)
+```
 
 ### Using variables from outside
 

@@ -109,6 +109,22 @@ fn task_5_same_team_with_other_stats() {
 
 #[test]
 #[ignore]
+fn task_5_other_team_with_the_same_coach_and_stats() {
+    let first = create_team(
+        "Indiana Pacers",
+        coach("Larry Bird", true),
+        create_stats(58, 24),
+    );
+    let second = create_team(
+        "Boston Celtics",
+        coach("Larry Bird", true),
+        create_stats(58, 24),
+    );
+    assert!(!is_same_team(&first, &second));
+}
+
+#[test]
+#[ignore]
 fn task_6_record_a_win() {
     let mut team = create_team(
         "Denver Nuggets",

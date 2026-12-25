@@ -30,6 +30,7 @@
 ## 5. Print the receipt
 
 - A `for` loop over a reference to the map gives the names and the quantities.
+  `bill` is a reference already, so it needs no `&`.
 - The order is random, so sort the vector at the end.
 
 [concept-hash-maps]: https://exercism.org/tracks/rust/concepts/hash-maps

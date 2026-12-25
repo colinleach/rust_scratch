@@ -73,7 +73,9 @@ parse_order("5"); // => Err(NoCake)
 ## With options
 
 `?` also works on an `Option`, in a function that returns an `Option`.
-`None?` returns `None` at once:
+`None?` returns `None` at once.
+
+For example, `last` gives a reference to the last value of a slice or vector, or `None` if it is empty:
 
 ```rust
 fn last_price(prices: &[u32]) -> Option<u32> {

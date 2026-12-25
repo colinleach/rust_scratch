@@ -37,6 +37,7 @@
 
 - A boring card is in the first collection, so it is enough to look at the cards of that one.
 - Keep the cards that all the collections contain.
+- In `filter`, the closure gets a reference to a reference, so `contains` needs a `*` in front of the card.
 - There may be no first collection.
 
 [concept-hash-sets]: https://exercism.org/tracks/rust/concepts/hash-sets

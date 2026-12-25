@@ -89,6 +89,15 @@ fn task_4_label_without_drops() {
 
 #[test]
 #[ignore]
+fn task_4_label_without_a_space() {
+    assert_eq!(
+        "250drops".parse::<Essence>(),
+        Err(MeasurementError::BadLabel)
+    );
+}
+
+#[test]
+#[ignore]
 fn task_4_label_without_a_number() {
     assert_eq!(
         "some drops".parse::<Essence>(),

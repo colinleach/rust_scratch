@@ -38,6 +38,16 @@ Dog.sound(); // => "Woof!"
 
 `struct Dog;` is a struct without fields, whose only value is written `Dog`.
 
+A struct can also have fields without names, like a tuple.
+In such a *tuple struct*, `.0` is the first field:
+
+```rust
+struct Meters(i32);
+
+let height = Meters(3);
+height.0; // => 3
+```
+
 ### Functions for every type with a trait
 
 `impl Animal` as the type of a parameter accepts every type that has the trait:
@@ -93,6 +103,31 @@ Cat.greet(); // => "Hello, cat!"
 ```
 
 An `impl` block that does define `greet` replaces the default.
+
+### Associated types
+
+A trait can leave a type open, and each implementation chooses it.
+This is an *associated type*, and `Self::Product` stands for it here:
+
+```rust
+trait Shop {
+    type Product;
+
+    fn sell(&self) -> Self::Product;
+}
+
+struct Bakery;
+
+impl Shop for Bakery {
+    type Product = String;
+
+    fn sell(&self) -> Self::Product {
+        "bread".to_string()
+    }
+}
+
+Bakery.sell(); // => "bread"
+```
 
 ### Implementing a trait for a generic type
 

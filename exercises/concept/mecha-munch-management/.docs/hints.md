@@ -23,6 +23,8 @@
 ## 4. Group the products by aisle
 
 - The values of this map are vectors, which start empty.
+- Give the new map a type, since the compiler cannot always work it out.
+- The loop gives references, but the key of the new map is a number, so get to it with a `*`.
 - [`or_default`][ref-std-or-default] returns a mutable reference to the vector, so you can call its methods.
 
 [concept-entry-api]: https://exercism.org/tracks/rust/concepts/entry-api

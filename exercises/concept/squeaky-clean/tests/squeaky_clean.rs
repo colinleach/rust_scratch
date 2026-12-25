@@ -19,6 +19,12 @@ fn task_1_a_digit_is_unwanted() {
 
 #[test]
 #[ignore]
+fn task_1_other_characters_for_numbers_are_unwanted() {
+    assert!(is_unwanted('½'));
+}
+
+#[test]
+#[ignore]
 fn task_1_a_letter_is_wanted() {
     assert!(!is_unwanted('é'));
 }

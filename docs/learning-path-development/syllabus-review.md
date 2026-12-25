@@ -2,7 +2,7 @@
 
 This is a review of the whole concept syllabus from a student's point of view, made with the skill `review-syllabus`.
 It is for maintainers.
-All the findings under "Must fix" have been applied, and nothing else: see "Decisions" at the end.
+The findings under "Must fix" and themes 1 to 4 have been applied: see "Decisions" at the end.
 
 ## Method
 
@@ -576,4 +576,9 @@ The instructions of the exercises have no `// Error:` claims, so problem no. 1 d
   - `threads`: `unwrap` is now taught in the introductions of `options` and `results`.
   - `testing`, `macros` and `unsafe` are linked from the `about.md` of `basics`, `string-formatting`, `modules` and `references`.
     `docs/TESTS.md` was left alone, since it comes from upstream.
-- The suggestions and nits are still open.
+- **2026-12-25, by the user**: apply themes 1 to 4.
+  All four are done, and so are the suggestions under "Findings by concept" that they cover.
+  - `conditionals` has a section on constants, and `traits` has tuple structs and associated types.
+  - `squeaky-clean` now says that other characters for numbers, such as `½`, are unwanted, too, and tests it.
+  - The seven exercises of theme 4 have eight new tests, and the wrong solutions described there now fail.
+- Themes 5 to 7, and the other suggestions and nits, are still open.

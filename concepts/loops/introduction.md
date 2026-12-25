@@ -22,6 +22,20 @@ height; // => 30
 
 The value can change, but its type cannot.
 
+A parameter cannot change either, so give its value to a new name, which may be the same as the old one:
+
+```rust
+fn grow(height: u32) -> u32 {
+    let mut height = height;
+    height += 5;
+    height
+}
+
+grow(10); // => 15
+```
+
+`mut` in front of the parameter, as in `fn grow(mut height: u32)`, does the same.
+
 ## Repeating with `while`
 
 `while` repeats a block of code for as long as a condition is `true`:

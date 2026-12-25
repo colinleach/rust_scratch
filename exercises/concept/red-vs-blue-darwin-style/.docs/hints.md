@@ -7,7 +7,7 @@
 
 ## 1. Build the motor of the red team
 
-- Numbers have a method that returns the smaller one of two.
+- Numbers have a method that returns the smaller one of two, [`min`][ref-std-min].
 
 ## 2. Build the motor of the blue team
 
@@ -31,3 +31,4 @@
 [concept-modules]: https://exercism.org/tracks/rust/concepts/modules
 [ref-book-paths]: https://doc.rust-lang.org/book/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html
 [ref-book-use]: https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html
+[ref-std-min]: https://doc.rust-lang.org/std/cmp/trait.Ord.html#method.min

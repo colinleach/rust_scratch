@@ -16,6 +16,9 @@ fn first_word(text: &str) -> &str {
 first_word("hello world"); // => "hello"
 ```
 
+`split_whitespace` is an iterator over the words of a text.
+`next` gives the next value of an iterator as an `Option`, which is `None` at the end.
+
 So the result is valid for as long as the argument is.
 Nothing is copied: the result is a part of the same text.
 

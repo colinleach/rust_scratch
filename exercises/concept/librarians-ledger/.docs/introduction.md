@@ -28,6 +28,13 @@ It takes two arguments:
 The result so far is called the *accumulator*.
 Here it is 0, then 7, then 9, then 18.
 
+The methods `min` and `max` are often useful in a fold, since they give the smaller and the larger of two numbers:
+
+```rust
+3.min(7); // => 3
+3.max(7); // => 7
+```
+
 For an empty series, the result is the starting value.
 
 ### Accumulators of other types
@@ -75,3 +82,4 @@ words.iter().copied().reduce(|a, b| if b.len() > a.len() { b } else { a }); // =
 ```
 
 The accumulator has the same type as the values.
+After `iter`, these are references, so `copied` comes first if the closure should get and return the values themselves.

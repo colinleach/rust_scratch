@@ -51,7 +51,8 @@ These are the same choices as for any other parameter.
 The call looks the same for all of them, since Rust adds the `&` or `&mut`.
 For a method with `&mut self`, the variable has to be `mut`.
 
-A method with `self` often returns the value, changed in some way:
+A method with `self` often returns the value, changed in some way.
+`mut` in front of `self` lets the method change the value, which it now owns:
 
 ```rust
 impl Jar {

@@ -63,3 +63,20 @@ ticket_price_by_age(12); // => 9.0
 ```
 
 The second condition does not need to say `age >= 3`, since it is tried only if the first one was `false`.
+
+## Constants
+
+A number in the middle of a condition or a calculation does not say what it means.
+`const` gives it a name, outside of the functions, so that all of them can use it:
+
+```rust
+const CHILD_PRICE: f64 = 4.5;
+
+fn child_tickets(children: u32) -> f64 {
+    children as f64 * CHILD_PRICE
+}
+
+child_tickets(2); // => 9.0
+```
+
+The type of a constant has to be given, and by convention its name is in capital letters.

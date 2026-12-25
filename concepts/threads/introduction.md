@@ -18,7 +18,7 @@ handle.join().unwrap(); // => 55
 `join` waits until the thread has finished, and gives the result of the closure.
 
 That comes in a `Result`, since the thread may have panicked, and `unwrap` gets the value out of it.
-A panic ends only its own thread:
+`panic!` causes a panic with a message, which ends only its own thread:
 
 ```rust
 let handle = thread::spawn(|| {

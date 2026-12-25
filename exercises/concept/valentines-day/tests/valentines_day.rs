@@ -166,6 +166,18 @@ fn task_4_another_movie_stays() {
 
 #[test]
 #[ignore]
+fn task_4_a_board_game_stays() {
+    assert_eq!(make_easier(Activity::BoardGame), Activity::BoardGame);
+}
+
+#[test]
+#[ignore]
+fn task_4_chilling_stays() {
+    assert_eq!(make_easier(Activity::Chill), Activity::Chill);
+}
+
+#[test]
+#[ignore]
 fn task_4_a_restaurant_stays() {
     assert_eq!(
         make_easier(Activity::Restaurant(Cuisine::Turkish)),

@@ -98,6 +98,12 @@ fn task_5_steps_to_the_north() {
 
 #[test]
 #[ignore]
+fn task_5_steps_to_the_south() {
+    assert_eq!(follow_clue((0, -7)), "Follow the river");
+}
+
+#[test]
+#[ignore]
 fn task_5_steps_to_the_east_and_south() {
     assert_eq!(follow_clue((4, -2)), "Cross the hills");
 }

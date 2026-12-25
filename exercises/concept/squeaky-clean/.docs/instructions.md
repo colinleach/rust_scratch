@@ -7,7 +7,7 @@ Some of them were written by people with a lot of imagination, and contain chara
 
 Complete the function `is_unwanted`.
 It takes a character, and returns `true` if it has to be removed from a name.
-That goes for whitespace, such as spaces and tabs, and for digits.
+That goes for whitespace, such as spaces and tabs, and for digits and other characters for numbers, such as `½`.
 
 ```rust
 is_unwanted(' '); // => true
@@ -22,7 +22,7 @@ It takes a character, and returns the text that replaces it in a clean name:
 | Character                                  | Replacement                             |
 | ------------------------------------------ | --------------------------------------- |
 | a hyphen, `-`                              | an underscore, `_`                      |
-| whitespace or a digit                      | nothing, which is an empty string       |
+| an unwanted character, as in task 1        | nothing, which is an empty string       |
 | a lower-case Greek letter, from `α` to `ω` | a question mark, `?`                    |
 | an upper-case letter                       | a hyphen, then the letter in lower case |
 | any other character                        | the character itself                    |

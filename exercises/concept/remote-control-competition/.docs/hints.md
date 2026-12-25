@@ -22,6 +22,8 @@
 
 - One loop goes inside another.
 - To change the cars in a slice, loop over mutable references to them.
+- `cars` is a mutable reference already, so it needs no `&mut`, but a `for` loop over it uses it up.
+  Either make this the outer loop, or call [`iter_mut`][ref-std-iter-mut] for new references in each round.
 - A method call goes through the box by itself.
 
 ## 5. Find the leader
@@ -33,3 +35,4 @@
 [concept-trait-objects]: https://exercism.org/tracks/rust/concepts/trait-objects
 [concept-traits]: https://exercism.org/tracks/rust/concepts/traits
 [ref-book-trait-objects]: https://doc.rust-lang.org/book/ch18-02-trait-objects.html
+[ref-std-iter-mut]: https://doc.rust-lang.org/std/primitive.slice.html#method.iter_mut

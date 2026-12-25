@@ -24,6 +24,8 @@ title.contains("Rust"); // => true
 title.starts_with("The"); // => true
 ```
 
+`len` returns a `usize`, the type of whole number that Rust uses for lengths and positions.
+
 `==` compares two strings, and upper and lower case count as different.
 
 Other methods make new text, as a `String`:

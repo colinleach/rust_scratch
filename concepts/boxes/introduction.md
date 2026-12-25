@@ -65,6 +65,19 @@ large.count(); // => 3
 Each call deals with one doll, and leaves the rest to the next call.
 The solid doll ends it.
 
+A method that takes `self` can also be called on a box, and moves the value out of it:
+
+```rust
+impl Doll {
+    fn paint(self) -> String {
+        format!("{self:?}, painted")
+    }
+}
+
+let boxed = Box::new(Doll::Solid);
+boxed.paint(); // => "Solid, painted"
+```
+
 `*` takes the value out of a box that you own:
 
 ```rust

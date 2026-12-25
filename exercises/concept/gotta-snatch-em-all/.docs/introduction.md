@@ -63,3 +63,12 @@ only_friday; // => ["Ada"]
 
 As with a hash map, **the order is random**.
 If it matters, collect the values into a vector, and call `sort`.
+
+`sort` changes the vector itself, and returns nothing:
+
+```rust
+let guests = HashSet::from(["Bob".to_string(), "Ada".to_string()]);
+let mut names: Vec<String> = guests.iter().cloned().collect();
+names.sort();
+names; // => ["Ada", "Bob"]
+```

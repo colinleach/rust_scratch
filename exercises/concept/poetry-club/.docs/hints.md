@@ -23,7 +23,7 @@
 ## 4. Take a couplet
 
 - Call `next` twice on the same iterator.
-- [`split_whitespace`][ref-std-split-whitespace] gives the words of a line, and iterators have a method for the last value.
+- [`split_whitespace`][ref-std-split-whitespace] gives the words of a line, and iterators have a method for the last value, [`last`][ref-std-last].
 - `last_word` returns a part of the poem, and not of the couplet.
 
 ## 5. Enter by the back door
@@ -32,5 +32,6 @@
 - An empty line has no last word.
 
 [concept-lifetimes]: https://exercism.org/tracks/rust/concepts/lifetimes
+[ref-std-last]: https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.last
 [ref-std-lines]: https://doc.rust-lang.org/std/primitive.str.html#method.lines
 [ref-std-split-whitespace]: https://doc.rust-lang.org/std/primitive.str.html#method.split_whitespace

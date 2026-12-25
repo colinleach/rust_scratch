@@ -12,10 +12,11 @@
 ## 2. Read the book
 
 - [`get` and `set`][ref-std-cell] are the two most important methods of a `Cell`.
-- A vector of strings has a method that joins them.
+- A vector of strings has a method that joins them, [`join`][ref-std-join].
 
 ## 3. Agree with the last visitor
 
+- The entries are of type `String`, so `cloned` makes the copy, and not `copied`.
 - Get a copy of the last entry first, in a statement of its own.
 - Only then borrow the entries again, to add it.
 
@@ -32,4 +33,5 @@
 [concept-interior-mutability]: https://exercism.org/tracks/rust/concepts/interior-mutability
 [concept-reference-counting]: https://exercism.org/tracks/rust/concepts/reference-counting
 [ref-std-cell]: https://doc.rust-lang.org/std/cell/struct.Cell.html
+[ref-std-join]: https://doc.rust-lang.org/std/primitive.slice.html#method.join
 [ref-std-try-borrow-mut]: https://doc.rust-lang.org/std/cell/struct.RefCell.html#method.try_borrow_mut

@@ -25,16 +25,19 @@
 
 - The accumulator is the vector with the balances so far.
 - The previous balance is the last value of this vector, if there is one.
+  [`last`][ref-std-last] gives an `Option` with a reference to it.
 - The closure has to return the vector.
 - [`scan`][ref-std-scan] is another way.
 
 ## 5. Work out the opening hours
 
 - There is no good value to start with, so use [`reduce`][ref-std-reduce].
+- `iter` gives references to the shifts, so call `copied` before `reduce`.
 - The closure gets two shifts, and returns one that covers them both.
 - `min` and `max` give the smaller and the larger of two numbers.
 
 [concept-folds]: https://exercism.org/tracks/rust/concepts/folds
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
+[ref-std-last]: https://doc.rust-lang.org/std/primitive.slice.html#method.last
 [ref-std-reduce]: https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.reduce
 [ref-std-scan]: https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.scan

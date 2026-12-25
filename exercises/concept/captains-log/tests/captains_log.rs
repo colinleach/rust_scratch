@@ -78,6 +78,14 @@ fn task_3_rounded_stardates_have_one_decimal_place() {
 
 #[test]
 #[ignore]
+fn task_3_rounded_stardates_are_spread_out() {
+    let stardates: Vec<f64> = (0..DRAWS).map(|_| random_rounded_stardate()).collect();
+    assert!(stardates.iter().any(|stardate| *stardate < 41100.0));
+    assert!(stardates.iter().any(|stardate| *stardate > 41900.0));
+}
+
+#[test]
+#[ignore]
 fn task_3_rounded_stardates_are_not_whole_numbers_only() {
     assert!((0..DRAWS).any(|_| random_rounded_stardate().fract() != 0.0));
 }

@@ -58,6 +58,15 @@ fn task_1_no_digit() {
 
 #[test]
 #[ignore]
+fn task_1_other_characters_for_numbers_are_not_digits() {
+    assert_eq!(
+        check_password("Abcdefghijk²#"),
+        Err(PasswordError::MissingDigit)
+    );
+}
+
+#[test]
+#[ignore]
 fn task_1_no_symbol() {
     assert_eq!(
         check_password("Abcdefghijk5"),

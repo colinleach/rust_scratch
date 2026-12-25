@@ -47,7 +47,17 @@ book.pages += 200;
 book.pages; // => 612
 ```
 
-To change a field, the variable has to be `mut`, or the reference has to be a `&mut Book`.
+To change a field, the variable has to be `mut`, or the reference has to be a `&mut Book`:
+
+```rust
+fn add_pages(book: &mut Book) {
+    book.pages += 10;
+}
+
+let mut book = new_book("Dune".to_string(), 412);
+add_pages(&mut book);
+book.pages; // => 422
+```
 
 `..` takes the fields that are not named from another value of the same type, which moves them out of it:
 

@@ -54,18 +54,30 @@ if let Some(last) = names.borrow().last() {
 }
 ```
 
-Get what you need first, in a statement of its own:
+Get what you need first, in a statement of its own.
+`last` gives an `Option` with a reference to the last value, and `cloned` turns it into an `Option` with a value of its own:
 
 ```rust
-let names = RefCell::new(vec!["Ada"]);
-let last = names.borrow().last().copied();
+let names = RefCell::new(vec!["Ada".to_string()]);
+let last = names.borrow().last().cloned();
 if let Some(name) = last {
     names.borrow_mut().push(name);
 }
 names.borrow().len(); // => 2
 ```
 
-`try_borrow_mut` returns a `Result` instead of a panic.
+`try_borrow_mut` returns a `Result` instead of a panic:
+
+```rust
+let names = RefCell::new(vec!["Ada"]);
+let reader = names.borrow();
+names.try_borrow_mut().is_err(); // => true
+drop(reader);
+if let Ok(mut list) = names.try_borrow_mut() {
+    list.push("Bob");
+}
+names.borrow().len(); // => 2
+```
 
 ## Shared and changeable
 

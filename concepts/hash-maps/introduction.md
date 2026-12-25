@@ -58,11 +58,21 @@ A `for` loop gives references to each key and its value:
 
 ```rust
 let mut total = 0;
-for (name, age) in &ages {
+for (_, age) in &ages {
     total += age;
 }
 total; // => 36
 ```
 
+If `ages` is a parameter of type `&HashMap<String, u32>`, it is a reference already, so write `in ages`.
+
 **The order is random**, and may differ each time that the program runs.
 If the order matters, put the results into a vector and sort it with `sort`.
+
+`sort` changes the vector itself, and returns nothing:
+
+```rust
+let mut names = vec!["Bob", "Ada"];
+names.sort();
+names; // => ["Ada", "Bob"]
+```

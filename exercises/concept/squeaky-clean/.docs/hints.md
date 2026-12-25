@@ -20,6 +20,7 @@
 - Start with an empty `String`, and go through the characters in a loop.
 - `push` adds a `char`, and `push_str` adds text.
   Which one fits the result of `transform`?
+- `push_str` takes a `&str`, so a `String` needs an `&` in front.
 
 ## 4. Check the length of a name
 

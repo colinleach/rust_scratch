@@ -4,6 +4,8 @@
 
 - The [Tuples concept][concept-tuples] shows how to make tuples, and how to take them apart.
 - The Rust book has a section about [tuples][ref-book-tuples].
+- `{:?}` in the `todo!` lines shows a whole tuple.
+  You do not need it in your solution.
 
 ## 1. Extract a coordinate
 

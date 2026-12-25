@@ -61,6 +61,19 @@ price; // => 24
 
 A method call, such as `title.len()`, needs no `*`, and neither do `format!` and `println!`.
 
+A parameter that is a reference already is passed on as it is, without another `&` or `&mut`:
+
+```rust
+fn add_two_endings(title: &mut String) {
+    add_ending(title);
+    add_ending(title);
+}
+
+let mut title = "Dune".to_string();
+add_two_endings(&mut title);
+title; // => "Dune II II"
+```
+
 ### The rule
 
 At any one time, a value can have:
