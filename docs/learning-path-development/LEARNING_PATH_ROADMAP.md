@@ -6,7 +6,8 @@ It is a working document for maintainers, and is not shown on the Exercism websi
 
 It is planned and built with Claude Code skills: `syllabus-design` writes and updates it, and `add-concept` and `add-concept-exercise` read it.
 
-**Everything after `basics` is a proposal** by Claude, of 2026-12-25, which the user has not reviewed yet.
+The user accepted the order of the concepts on 2026-12-25.
+Everything in the roadmap has been written since then, but no person has reviewed the texts and exercises yet.
 
 ## Design principles
 
