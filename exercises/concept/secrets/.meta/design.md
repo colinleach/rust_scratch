@@ -18,6 +18,7 @@ Teach the `bitwise-operations` concept: operators on the bits of unsigned number
 ## Notes for maintainers
 
 - The positions and shifts are at most 7, since more would be a panic.
+- In task 6, every step changes the result, so a test fails if one is left out.
 - Task 6 uses the earlier functions, but a solution with operators passes too.
 
 ## Concepts

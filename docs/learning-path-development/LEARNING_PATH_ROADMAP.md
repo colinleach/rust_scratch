@@ -300,7 +300,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `threads` ✅
 
-- **Prerequisites**: `iterators`, `reference-counting`
+- **Prerequisites**: `iterators`, `reference-counting`, `results`
 - **Teaches**: `thread::spawn` and `join`, `move` closures, `thread::scope`, channels, and `Send` and `Sync` in a sentence.
 - **Concept Exercise**: *Quayside Crew* (`quayside-crew`, existing story, from `factor/quayside-crew`): share the unloading of ships between workers.
 - **Note**: Tests must not depend on timing.

@@ -61,7 +61,7 @@ An iterator that never returns `None` has no end, which is no problem as long as
 `collect`, `sum`, `count`, `max` and `last` need an end, and so run until the program crashes or is stopped.
 
 With numbers, there is an end after all: a calculation that [overflows][concept-numbers] is a panic while you test.
-An iterator can stop there instead, with `checked_add` and `?`:
+An iterator can stop there instead, with `checked_mul` and `?`:
 
 ```rust
 struct Doubles {

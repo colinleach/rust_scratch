@@ -98,8 +98,9 @@ def parse(text):
     blocks = []
     for m in BLOCK.finditer(text):
         code = re.sub(rf"^{m.group(1)}", "", m.group(2), flags=re.MULTILINE)
-        source, checks = instrument(code)
         expected = EXPECTED.search(code)
+        # The compiler quotes the source, so an expected error must not be in it: it would always be found.
+        source, checks = instrument(re.sub(r"[ \t]*// Error: .*$", "", code, flags=re.MULTILINE))
         blocks.append({"line": text.count("\n", 0, m.start()) + 2, "code": source, "checks": checks,
                        "kind": expected.group(1) if expected else None,
                        "message": expected.group(2).strip() if expected else ""})

@@ -19,5 +19,5 @@ pub fn is_bit_set(value: u8, position: u32) -> bool {
 }
 
 pub fn decrypt(value: u8) -> u8 {
-    shift_back(flip_bits(clear_bits(value, 0b0000_0011), 0b1111_0000), 2)
+    shift_back(flip_bits(clear_bits(value, 0b1100_0000), 0b0011_1100), 2)
 }

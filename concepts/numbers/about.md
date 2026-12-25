@@ -70,7 +70,7 @@ let small: u8 = 300; // Error: literal out of range for `u8`
 ```
 
 ```rust
-7.0 / 2; // Error: cannot divide a float by an integer
+7.0 / 2; // Error: cannot divide `{float}` by `{integer}`
 ```
 
 Dividing integers cuts off the fraction, and `%` gives the remainder.

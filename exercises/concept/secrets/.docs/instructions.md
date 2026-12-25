@@ -73,15 +73,15 @@ is_bit_set(0b0101, 1); // => false
 Your friend has now told you how each number of the message was scrambled.
 To undo it, do these steps in order:
 
-1. clear the two rightmost bits, which are only noise;
-2. flip the four leftmost bits;
+1. clear the two leftmost bits, which are only noise;
+2. flip the four bits in the middle;
 3. shift the result back by two places.
 
 Complete the function `decrypt`.
 It takes a scrambled number, and returns the decrypted one.
 
 ```rust
-decrypt(0b0101_0011); // => 40
+decrypt(0b1101_0011); // => 11
 ```
 
-In binary, the result is `0b0010_1000`.
+In binary, the result is `0b0000_1011`.

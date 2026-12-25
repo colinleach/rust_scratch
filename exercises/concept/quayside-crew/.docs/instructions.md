@@ -26,6 +26,9 @@ It takes a vector of crates, and weighs each of them in a thread of its own.
 All the threads should run at the same time.
 It returns the weights in the order of the crates.
 
+A variable cannot have the name `crate`, since this word has a special meaning in Rust.
+Use another one, such as `items`.
+
 ```rust
 weigh_all(vec![vec![5, 5], vec![11], vec![3, 4, 5]]); // => [10, 11, 12]
 ```

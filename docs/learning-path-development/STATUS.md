@@ -10,7 +10,8 @@ It was started on 2026-12-25.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
   The user accepted the order of the concepts on 2026-12-25.
 - All 47 concepts are written, and the 42 of them that have an exercise have theirs, all with status `wip`.
-- They were checked with the scripts and with trial solutions, but **not reviewed**, neither by a person nor with the skills `review-concept-docs`, `review-concept-exercise` and `review-syllabus`.
+- They were checked with the scripts and with trial solutions, and reviewed with the skill `review-syllabus` on 2026-12-25, but **not by a person**.
+  The report is `syllabus-review.md`; its "Must fix" findings have been applied, and its suggestions and nits are open.
 
 ## Decisions
 
@@ -30,7 +31,7 @@ It was started on 2026-12-25.
 
 ## Deferred work
 
-- **Reviews** of the concepts and exercises, by a person or with the review skills.
+- **A review by a person**, and the suggestions and nits in `syllabus-review.md`.
 - **Icons**: the website has none for `currency-exchange`, `cloakroom`, `password-checker`, `go`, `mecha-munch-management`, `librarians-ledger`, `gotta-snatch-em-all`, `airport-robot`, `blorkemon-cards`, `magical-measurements`, `lucas-numbers` and `visitors-book`.
   The skill `request-exercise-icon` asks for one, in a public issue.
 - **The test runner** gives no `task_id`, so the website cannot group tests by task.

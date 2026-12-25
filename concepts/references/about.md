@@ -147,6 +147,8 @@ fn make_title() -> &str { // Error: missing lifetime specifier
 Return the `String` itself instead.
 The compiler's message talks about *lifetimes*, which have [a concept of their own][concept-lifetimes].
 
+Only the raw pointers of [`unsafe` code][concept-unsafe] have no such guarantee.
+
 ## Which one to choose
 
 | Parameter | The function can                | After the call, the caller |
@@ -162,6 +164,7 @@ For small `Copy` types, such as numbers, take the value itself instead of a `&T`
 [concept-lifetimes]: https://exercism.org/tracks/rust/concepts/lifetimes
 [concept-ownership]: https://exercism.org/tracks/rust/concepts/ownership
 [concept-slices]: https://exercism.org/tracks/rust/concepts/slices
+[concept-unsafe]: https://exercism.org/tracks/rust/concepts/unsafe
 [ref-book-mutable]: https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html#mutable-references
 [ref-book-references]: https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html
 [ref-reference-borrow]: https://doc.rust-lang.org/reference/expressions/operator-expr.html#borrow-operators

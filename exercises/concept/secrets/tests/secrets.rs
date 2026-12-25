@@ -98,17 +98,17 @@ fn task_5_the_leftmost_bit() {
 #[test]
 #[ignore]
 fn task_6_decrypt_a_number() {
-    assert_eq!(decrypt(0b0101_0011), 0b0010_1000);
+    assert_eq!(decrypt(0b1101_0011), 0b0000_1011);
 }
 
 #[test]
 #[ignore]
-fn task_6_decrypt_ignores_the_last_two_bits() {
-    assert_eq!(decrypt(0b0101_0000), 0b0010_1000);
+fn task_6_decrypt_ignores_the_two_leftmost_bits() {
+    assert_eq!(decrypt(0b0001_0011), 0b0000_1011);
 }
 
 #[test]
 #[ignore]
 fn task_6_decrypt_zero() {
-    assert_eq!(decrypt(0), 0b0011_1100);
+    assert_eq!(decrypt(0), 0b0000_1111);
 }

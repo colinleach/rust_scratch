@@ -50,17 +50,17 @@ The result is a `u64`, since the numbers become very large.
 grains_on_square(4); // => 8
 ```
 
-## 5. Count the grains on the light squares
+## 5. Count the grains on the dark squares
 
-The king is short of rice, and wants to fill only the light squares: square 1, 3, 5, and so on, along the first rank.
+The king is short of rice, and wants to fill only the dark squares: square 1, 3, 5, and so on, along the first rank.
 Each of them still gets the number of grains from task 4.
 
-Complete the function `grains_on_light_squares`.
+Complete the function `grains_on_dark_squares`.
 It takes the number of the last square to look at, from 0 to 8.
-It returns the total number of grains on the light squares from square 1 up to that square, including it if it is light.
+It returns the total number of grains on the dark squares from square 1 up to that square, including it if it is dark.
 
 ```rust
-grains_on_light_squares(5); // => 21
+grains_on_dark_squares(5); // => 21
 ```
 
 That is 1 grain on square 1, 4 on square 3, and 16 on square 5.

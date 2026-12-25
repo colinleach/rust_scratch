@@ -102,7 +102,7 @@ use std::fmt::Result as FmtResult;
 - Braces bring in several names from one place.
 - `as` gives a new name, for instance if two modules have the same one.
 - `use kitchen::*;` brings in everything that is public.
-  It is common for tests, but elsewhere it hides where a name comes from.
+  It is common for [tests][concept-testing], but elsewhere it hides where a name comes from.
 
 A `use` counts only for the module in which it is written.
 So an inner module needs its own.
@@ -154,6 +154,7 @@ On Exercism, a solution is mostly a single file, and modules can be written in i
 [concept-crates]: https://exercism.org/tracks/rust/concepts/crates
 [concept-enums]: https://exercism.org/tracks/rust/concepts/enums
 [concept-structs]: https://exercism.org/tracks/rust/concepts/structs
+[concept-testing]: https://exercism.org/tracks/rust/concepts/testing
 [ref-book-files]: https://doc.rust-lang.org/book/ch07-05-separating-modules-into-different-files.html
 [ref-book-modules]: https://doc.rust-lang.org/book/ch07-02-defining-modules-to-control-scope-and-privacy.html
 [ref-book-paths]: https://doc.rust-lang.org/book/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html

@@ -197,6 +197,7 @@ Most Rust programmers indent by four spaces, and let the tool [`rustfmt`][ref-bo
 Your solution goes in `src/lib.rs`, and the tests are in a file in the directory `tests`.
 The tests are separate code, so they can use only what your file marks with `pub`, which is short for *public*.
 Your file may define other functions as well, without `pub`, and they stay private to it.
+The [Testing concept][concept-testing] explains how tests are written, and how to write your own.
 
 The file `Cargo.toml` describes the project to Cargo, Rust's build tool.
 Few exercises need any change there.
@@ -216,9 +217,12 @@ It fits any result type, so the file compiles before you have written every func
 
 The `!` shows that `todo!` is a *macro*, not a function.
 Macros are called in much the same way, but can do things that functions cannot, such as filling in the `{width}` in the text.
+The [Macros concept][concept-macros] shows how they work.
 
 [concept-loops]: https://exercism.org/tracks/rust/concepts/loops
+[concept-macros]: https://exercism.org/tracks/rust/concepts/macros
 [concept-numbers]: https://exercism.org/tracks/rust/concepts/numbers
+[concept-testing]: https://exercism.org/tracks/rust/concepts/testing
 [concept-tuples]: https://exercism.org/tracks/rust/concepts/tuples
 [ref-book-comments]: https://doc.rust-lang.org/book/ch03-04-comments.html
 [ref-book-constants]: https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#declaring-constants

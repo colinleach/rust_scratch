@@ -50,4 +50,4 @@ With empty braces it works in the same way, as in `{:06}`.
 ## Printing
 
 `println!` works like `format!`, but shows the text in the terminal, and returns nothing.
-It is useful to find mistakes when you run your code on your own computer.
+It is useful to find mistakes, since the result of a failed test also shows what your code printed.

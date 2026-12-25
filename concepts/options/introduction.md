@@ -84,3 +84,14 @@ price_tag(None); // => "not for sale"
 divide(8, 0).unwrap_or(1); // => 1
 divide(8, 0).is_none(); // => true
 ```
+
+`unwrap` also gives the value, but stops the program with an error, called a *panic*, if there is none.
+So use it only if you are sure that there is a value, or in a short example:
+
+```rust
+divide(8, 4).unwrap(); // => 2
+```
+
+```rust
+divide(8, 0).unwrap(); // Panics: called `Option::unwrap()` on a `None` value
+```

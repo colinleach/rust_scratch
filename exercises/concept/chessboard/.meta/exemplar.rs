@@ -20,7 +20,7 @@ pub fn grains_on_square(square: u32) -> u64 {
     grains
 }
 
-pub fn grains_on_light_squares(last_square: u32) -> u64 {
+pub fn grains_on_dark_squares(last_square: u32) -> u64 {
     let mut total = 0;
     for square in (1..=last_square).step_by(2) {
         total += grains_on_square(square);

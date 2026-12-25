@@ -58,6 +58,16 @@ reply(&check_order(0)); // => "What would you like?"
 
 `if let` and `let ... else` work as well, and so do `unwrap_or`, `is_ok` and `is_err`.
 
+`unwrap` gives the value of an `Ok`, and panics if it is an `Err`:
+
+```rust
+check_order(5).unwrap(); // => 5
+```
+
+```rust
+check_order(500).unwrap(); // Panics: called `Result::unwrap()` on an `Err` value: TooMany
+```
+
 ### Turning text into numbers
 
 `parse` turns a string into another type, which you name between `::<` and `>`.

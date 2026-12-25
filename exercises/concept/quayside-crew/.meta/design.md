@@ -31,3 +31,4 @@ Teach the `threads` concept: running code in several threads, and getting their 
 
 - `iterators`
 - `reference-counting`
+- `results`

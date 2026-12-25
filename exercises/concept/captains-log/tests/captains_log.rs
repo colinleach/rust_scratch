@@ -56,7 +56,8 @@ fn task_2_stardates_are_spread_out() {
 #[test]
 #[ignore]
 fn task_3_rounded_stardates_are_in_range() {
-    for _ in 0..DRAWS {
+    // Rounding gives 42000.0 only once in 20,000 draws, so many are needed to find it.
+    for _ in 0..20 * DRAWS {
         let stardate = random_rounded_stardate();
         assert!(
             (41000.0..42000.0).contains(&stardate),

@@ -150,7 +150,8 @@ let primes: [u32; 3] = [2, 3, 5];
 primes[0]; // => 2
 ```
 
-Arrays are `Copy` if their values are, and need no memory of their own.
+Arrays are `Copy` if their values are.
+Their values are stored directly in the variable, not in a separate piece of memory as with a vector.
 Use one if the number of values is known when you write the program, as for the days of the week, and a vector otherwise.
 
 A constant position past the end of an array is a compile error, not a panic.

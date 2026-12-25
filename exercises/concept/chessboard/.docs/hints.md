@@ -24,10 +24,10 @@
 - How many times do you have to double for square 4?
   Choose the form of the range that gives this number of rounds.
 
-## 5. Count the grains on the light squares
+## 5. Count the grains on the dark squares
 
 - You already have a function that gives the grains on one square.
-- [`step_by`][ref-std-step-by] can skip the dark squares.
+- [`step_by`][ref-std-step-by] can skip the light squares.
 
 [concept-ranges]: https://exercism.org/tracks/rust/concepts/ranges
 [ref-example-for]: https://doc.rust-lang.org/rust-by-example/flow_control/for.html

@@ -19,7 +19,7 @@ handle.join().unwrap(); // => 55
 `spawn` returns at once, with a *handle*.
 `join` waits until the thread has finished, and gives the result of the closure.
 
-That comes in a `Result`, since the thread may have panicked.
+That comes in a `Result`, since the thread may have panicked, and `unwrap` gets the value out of it.
 A panic ends only its own thread:
 
 ```rust

@@ -79,30 +79,30 @@ fn task_4_grains_on_the_last_square() {
 
 #[test]
 #[ignore]
-fn task_5_grains_on_one_light_square() {
-    assert_eq!(grains_on_light_squares(1), 1);
+fn task_5_grains_on_one_dark_square() {
+    assert_eq!(grains_on_dark_squares(1), 1);
 }
 
 #[test]
 #[ignore]
-fn task_5_grains_up_to_a_dark_square() {
-    assert_eq!(grains_on_light_squares(2), 1);
+fn task_5_grains_up_to_a_light_square() {
+    assert_eq!(grains_on_dark_squares(2), 1);
 }
 
 #[test]
 #[ignore]
-fn task_5_grains_on_three_light_squares() {
-    assert_eq!(grains_on_light_squares(5), 21);
+fn task_5_grains_on_three_dark_squares() {
+    assert_eq!(grains_on_dark_squares(5), 21);
 }
 
 #[test]
 #[ignore]
-fn task_5_grains_on_the_light_squares_of_a_rank() {
-    assert_eq!(grains_on_light_squares(8), 85);
+fn task_5_grains_on_the_dark_squares_of_a_rank() {
+    assert_eq!(grains_on_dark_squares(8), 85);
 }
 
 #[test]
 #[ignore]
 fn task_5_grains_on_no_squares() {
-    assert_eq!(grains_on_light_squares(0), 0);
+    assert_eq!(grains_on_dark_squares(0), 0);
 }

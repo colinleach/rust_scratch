@@ -159,5 +159,6 @@ style crates fill:#0f0
 
 iterators -->|threads| threads["quayside-crew"]
 reference-counting -->|threads| threads["quayside-crew"]
+results -->|threads| threads["quayside-crew"]
 style threads fill:#0f0
 ```

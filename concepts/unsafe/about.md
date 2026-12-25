@@ -67,7 +67,7 @@ let values = [7, 8, 9];
 unsafe { first_unchecked(&values) }; // => 7
 ```
 
-The body needs a block of its own, so that each promise is visible.
+The compiler warns if the body has no `unsafe` block of its own, so that each promise is visible.
 
 Functions of other languages are declared in an `extern` block:
 

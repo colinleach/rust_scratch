@@ -74,7 +74,7 @@ Four traits are about comparing:
 | `PartialOrd` | `<`, `<=`, `>` and `>=`                                  |
 | `Ord`        | `cmp`, `max`, `min` and `sort`                           |
 
-Each one needs those above it, so derive all four:
+`Ord` needs the three others, so derive all four:
 
 ```rust
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]

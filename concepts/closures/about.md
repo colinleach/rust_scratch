@@ -151,11 +151,12 @@ let mut other = counter();
 other(); // => 1
 ```
 
-`impl Fn` stands for a single type, so a function cannot return one of two different closures.
-A vector cannot hold different closures either.
+`impl Fn` stands for a single type, but each closure that captures variables has a type of its own.
+So a function cannot return one of two such closures, and a vector cannot hold different ones.
 Both are possible with `Box<dyn Fn(i32) -> i32>`, as the [Trait Objects concept][concept-trait-objects] explains.
 
 Closures that capture nothing, and ordinary functions, also fit the simpler type `fn(i32) -> i32`, with a small `f`.
+So they can be mixed without a box.
 
 [concept-iterators]: https://exercism.org/tracks/rust/concepts/iterators
 [concept-options]: https://exercism.org/tracks/rust/concepts/options

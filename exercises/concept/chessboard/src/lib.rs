@@ -16,6 +16,6 @@ pub fn grains_on_square(square: u32) -> u64 {
     todo!("return the number of grains on square {square}")
 }
 
-pub fn grains_on_light_squares(last_square: u32) -> u64 {
+pub fn grains_on_dark_squares(last_square: u32) -> u64 {
     todo!("return the number of grains on every second square, up to {last_square}")
 }

@@ -89,7 +89,7 @@ A step of 0 is a panic.
 A floating-point range can be tested with `contains`, but not used in a loop, since it is not clear which value comes next:
 
 ```rust
-for number in 0.0..1.0 { // Error: is not satisfied
+for number in 0.0..1.0 { // Error: is not an iterator
 }
 ```
 

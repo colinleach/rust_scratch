@@ -31,7 +31,7 @@ format!("{next}, yes, {next}", next = age + 1); // => "12, yes, 12"
 format!("{0}-{1}-{0}", "a", "b"); // => "a-b-a"
 ```
 
-The `!` shows that `format!` is a *macro*, not a function.
+The `!` shows that `format!` is a *macro*, not a function, as the [Macros concept][concept-macros] explains.
 It is checked when the program is compiled, so a missing value is a compile error:
 
 ```rust
@@ -124,13 +124,14 @@ println!("{:>5}", 42); // => 42
 
 `eprintln!` does the same, but for error messages, and `dbg!` shows an expression together with its value.
 
-The test results on the Exercism website do not show what your code prints.
-On your own computer, `cargo test` shows it for tests that fail.
+When a test fails, its result also shows what your code printed, both on the Exercism website and with `cargo test`.
+For tests that pass, the output is hidden.
 
 ## Panic messages
 
 `todo!`, `panic!` and `assert!` take a text with values in the same way, which is how the `todo!` in the exercises shows its arguments.
 
+[concept-macros]: https://exercism.org/tracks/rust/concepts/macros
 [ref-std-fmt]: https://doc.rust-lang.org/std/fmt/index.html
 [ref-std-fmt-fill]: https://doc.rust-lang.org/std/fmt/index.html#fillalignment
 [ref-std-fmt-precision]: https://doc.rust-lang.org/std/fmt/index.html#precision

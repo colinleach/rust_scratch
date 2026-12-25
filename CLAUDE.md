@@ -125,7 +125,7 @@ It writes `results.json` version 2, with a result and the code of each test, but
 - Each test runs by itself, so a `todo!()` fails only the tests that reach it.
   A compile error anywhere gives `error`, with no results at all.
 - A run of more than about 15 seconds is an `error`, with the message "One of the tests timed out".
-- What the solution prints is not shown, and doctests do not run.
+- What the solution prints is reported for a test that fails, but not for one that passes. Doctests do not run.
 - **A test cannot show that something does not compile**, and that is what ownership, borrowing and lifetimes are about.
   Exercises on these must put the constraint in the signatures of the stub, such as `&[String]`, `self` or `&'a str`, so that a wrong idea leads to a compile error.
 
