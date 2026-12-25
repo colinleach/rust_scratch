@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/collections/struct.HashSet.html",
+    "description": "The documentation of `HashSet` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/hash/hashset.html",
+    "description": "HashSet, in Rust by Example"
+  }
+]

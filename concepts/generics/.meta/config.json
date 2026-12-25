@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A generic function or type works with values of many types. A type parameter such as `T` stands for the type that is chosen later."
+}

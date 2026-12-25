@@ -104,24 +104,28 @@ closures -->|iterators| iterators["cheese-club"]
 style iterators fill:#0f0
 
 iterators -->|folds| folds["librarians-ledger"]
-structs -->|folds| folds["librarians-ledger"]
+options -->|folds| folds["librarians-ledger"]
+style folds fill:#0f0
 
 hash-maps -->|hash-sets| hash-sets["gotta-snatch-em-all"]
 iterators -->|hash-sets| hash-sets["gotta-snatch-em-all"]
+style hash-sets fill:#0f0
 
 options -->|generics| generics["treasure-chest"]
 methods -->|generics| generics["treasure-chest"]
 slices -->|generics| generics["treasure-chest"]
+style generics fill:#0f0
 
 generics -->|traits| traits["airport-robot"]
+style traits fill:#0f0
 
 traits -->|ordering| ordering["blorkemon-cards"]
-closures -->|ordering| ordering["blorkemon-cards"]
+iterators -->|ordering| ordering["blorkemon-cards"]
 
 traits -->|operator-overloading| operator-overloading["hyperia-forex"]
 
 traits -->|conversions| conversions["magical-measurements"]
-results -->|conversions| conversions["magical-measurements"]
+error-propagation -->|conversions| conversions["magical-measurements"]
 
 traits -->|implementing-iterators| implementing-iterators["lucas-numbers"]
 iterators -->|implementing-iterators| implementing-iterators["lucas-numbers"]

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `HashSet` holds each value only once. Test quickly whether a value is in it, and combine sets with union, intersection and difference."
+}

@@ -392,6 +392,63 @@
           "closures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "librarians-ledger",
+        "name": "Librarian's Ledger",
+        "uuid": "4b9a111e-bacf-4add-b2ef-8302ef01dac6",
+        "difficulty": 1,
+        "concepts": [
+          "folds"
+        ],
+        "prerequisites": [
+          "iterators",
+          "options"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "gotta-snatch-em-all",
+        "name": "Gotta Snatch 'Em All",
+        "uuid": "1db15b85-369e-4fd3-b169-0a24ba0b45ee",
+        "difficulty": 1,
+        "concepts": [
+          "hash-sets"
+        ],
+        "prerequisites": [
+          "hash-maps",
+          "iterators"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "treasure-chest",
+        "name": "Treasure Chest",
+        "uuid": "1bfa3f9b-7d9e-4ef1-8124-42242f614323",
+        "difficulty": 1,
+        "concepts": [
+          "generics"
+        ],
+        "prerequisites": [
+          "options",
+          "methods",
+          "slices"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "airport-robot",
+        "name": "Airport Robot",
+        "uuid": "a8d2ecb2-757f-4072-ad15-39a035b77927",
+        "difficulty": 1,
+        "concepts": [
+          "traits"
+        ],
+        "prerequisites": [
+          "generics",
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1812,6 +1869,26 @@
       "uuid": "4a563d3b-da9d-4696-bc44-4d85c8447700",
       "slug": "iterators",
       "name": "Iterators"
+    },
+    {
+      "uuid": "9065024c-1b3f-4127-a79c-e6949274a1f1",
+      "slug": "folds",
+      "name": "Folds"
+    },
+    {
+      "uuid": "fa44cac6-0fb8-4ccc-ab29-261d8383efe0",
+      "slug": "hash-sets",
+      "name": "Hash Sets"
+    },
+    {
+      "uuid": "6f4641e9-7d3c-4a19-b1f9-8c87a81e8a47",
+      "slug": "generics",
+      "name": "Generics"
+    },
+    {
+      "uuid": "ad73a7b0-065d-4dbe-8876-9346c1fc4333",
+      "slug": "traits",
+      "name": "Traits"
     }
   ],
   "key_features": [

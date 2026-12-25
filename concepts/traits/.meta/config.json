@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A trait names methods that several types have in common. Implement it for your types, and write functions for every type that has it."
+}

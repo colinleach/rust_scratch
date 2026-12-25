@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.fold",
+    "description": "The documentation of `fold` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.reduce",
+    "description": "The documentation of `reduce` in the standard library"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Fold_(higher-order_function)",
+    "description": "Fold, on Wikipedia"
+  }
+]

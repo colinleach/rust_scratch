@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A fold goes through a series and builds up a single result, step by step. `fold` starts with a value of your choice, and `reduce` with the first of the series."
+}

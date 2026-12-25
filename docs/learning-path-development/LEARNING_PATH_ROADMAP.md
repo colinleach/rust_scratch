@@ -210,25 +210,25 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `iter`, `into_iter` and `iter_mut`, laziness, `map`, `filter`, `enumerate`, `zip`, `any`, `all`, `sum`, and `collect`.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`): classify customers and transform their ratings.
 
-### `folds`
+### `folds` ✅
 
-- **Prerequisites**: `iterators`, `structs`
+- **Prerequisites**: `iterators`, `options`
 - **Teaches**: `fold`, `reduce`, `try_fold` in `about.md`, and choosing between a fold, a loop and `sum`.
 - **Concept Exercise**: *Librarian's Ledger* (`librarians-ledger`, existing story, from `factor/librarians-ledger`): work out patrons' balances from their fines and payments.
 
-### `hash-sets`
+### `hash-sets` ✅
 
 - **Prerequisites**: `hash-maps`, `iterators`
 - **Teaches**: `HashSet`, `insert` giving a `bool`, `contains`, union, intersection and difference.
 - **Concept Exercise**: *Gotta Snatch 'Em All* (`gotta-snatch-em-all`, existing story, from `elm/gotta-snatch-em-all`): collect and trade cards.
 
-### `generics`
+### `generics` ✅
 
 - **Prerequisites**: `options`, `methods`, `slices`
 - **Teaches**: Type parameters on functions, structs, enums and `impl` blocks, and what the compiler makes of them.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`): keep any kind of treasure in a chest with a password.
 
-### `traits`
+### `traits` ✅
 
 - **Prerequisites**: `generics`, `string-formatting`
 - **Teaches**: Defining and implementing a trait, default methods, trait bounds, `impl Trait` and `where`.
@@ -236,7 +236,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `ordering`
 
-- **Prerequisites**: `traits`, `closures`
+- **Prerequisites**: `traits`, `iterators`
 - **Teaches**: `PartialEq`, `Eq`, `PartialOrd` and `Ord`, deriving them, `cmp`, `Ordering`, `sort_by` and `sort_by_key`, and `total_cmp`.
 - **Concept Exercise**: *Blorkemon Cards* (`blorkemon-cards`, existing story, from `elm/blorkemon-cards`): compare and sort trading cards.
 
@@ -248,7 +248,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `conversions`
 
-- **Prerequisites**: `traits`, `results`
+- **Prerequisites**: `traits`, `error-propagation`
 - **Teaches**: `From` and `Into`, `TryFrom`, `FromStr`, and `Display`.
 - **Concept Exercise**: *Magical Measurements* (`magical-measurements`, existing story, from `cairo/magical-measurements`): convert between units of measurement.
 

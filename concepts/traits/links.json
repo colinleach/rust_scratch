@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch10-02-traits.html",
+    "description": "Defining Shared Behavior with Traits, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/trait.html",
+    "description": "Traits, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/items/traits.html",
+    "description": "Traits, in the Rust reference"
+  }
+]
