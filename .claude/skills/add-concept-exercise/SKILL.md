@@ -62,7 +62,7 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug in `snake_case`:
 - `.docs/hints.md`: a `# Hints` heading, a `## General` section, then a section per task with the same headings as the instructions.
   Hints point towards the right idea and link to documentation, and never give a line that can be copied into the solution.
 - `.meta/design.md`: the sections Goal, Learning objectives, Out of scope, Concepts, Prerequisites.
-- `.meta/config.json`: `authors`, `files` (`solution`, `test` and `exemplar`), `blurb`, and `forked_from` if adapted from another track.
+- `.meta/config.json`: `authors`, `contributors` if there are any, `files` (`solution`, `test` and `exemplar`), `forked_from` if adapted from another track, and `blurb`, in that order.
 
 The entry in `exercises.concept[]` of `config.json` has `slug`, `name`, `uuid`, `difficulty`, `concepts`, `prerequisites` and `"status": "wip"`, in syllabus order.
 

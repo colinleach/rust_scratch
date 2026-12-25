@@ -26,7 +26,7 @@ Under `concepts/<slug>/`:
   This is the most important file.
 - `introduction.md`: the learner reads it before and during the exercise, so keep it short: only what the exercise needs.
 - `links.json`: an array of `{"url": ..., "description": ...}` objects.
-- `.meta/config.json`: `blurb` (at most 350 characters), `authors` (GitHub usernames, `colinleach`) and `contributors` (may be empty).
+- `.meta/config.json`: `authors` (GitHub usernames, `colinleach`), `contributors` (may be empty) and `blurb` (at most 350 characters), in that order.
 
 Then add an entry to `concepts[]` in the top-level `config.json`, in syllabus order:
 
