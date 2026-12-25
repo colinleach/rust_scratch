@@ -1,4 +1,5 @@
 use std::f64::consts::PI;
+
 pub fn number_of_slices(order: Option<u32>) -> u32 {
     order.unwrap_or(8)
 }

@@ -55,7 +55,7 @@ pub fn status_message(result: &Result<String, PasswordError>) -> &'static str {
 
 pub fn parse_expiry(text: &str) -> Result<u32, ExpiryError> {
     match text.parse::<u32>() {
-        Ok(days @ 1..=365) => Ok(days),
+        Ok(days) if (1..=365).contains(&days) => Ok(days),
         Ok(_) => Err(ExpiryError::OutOfRange),
         Err(_) => Err(ExpiryError::NotANumber),
     }

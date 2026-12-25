@@ -69,7 +69,10 @@ pub fn race(cars: &mut [Box<dyn RemoteControlCar>], rounds: u32) {
 }
 
 pub fn leader(cars: &[Box<dyn RemoteControlCar>]) -> Option<String> {
-    let mut leader = cars.first()?;
+    if cars.is_empty() {
+        return None;
+    }
+    let mut leader = &cars[0];
     for car in cars {
         if car.distance() > leader.distance() {
             leader = car;

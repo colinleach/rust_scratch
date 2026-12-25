@@ -1,6 +1,7 @@
 use remote_control_competition::*;
 
 struct BrokenCar;
+
 impl RemoteControlCar for BrokenCar {
     fn drive(&mut self) {}
 
@@ -12,6 +13,7 @@ impl RemoteControlCar for BrokenCar {
         "broken car".to_string()
     }
 }
+
 fn cars() -> Vec<Box<dyn RemoteControlCar>> {
     vec![
         Box::new(ProductionCar { distance: 0 }),

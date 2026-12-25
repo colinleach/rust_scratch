@@ -37,7 +37,7 @@ let drink = Drink::Coffee(Size::Large, 2);
 ```
 
 A water has no data, a tea has the name of its flavor, and a coffee has a size and a number of sugars.
-All of them are of type `Drink`, so a vector can hold a mixture.
+All of them are of type `Drink`, so a function can take or return any of them.
 
 ## Finding out which variant it is
 

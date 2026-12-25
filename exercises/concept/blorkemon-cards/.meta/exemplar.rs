@@ -1,4 +1,5 @@
 use std::cmp::Ordering;
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub enum Rarity {
     Common,
@@ -36,7 +37,7 @@ pub fn expected_winner(first: &Card, second: &Card) -> String {
 }
 
 pub fn rarest(rarities: &[Rarity]) -> Option<Rarity> {
-    rarities.iter().max().copied()
+    rarities.iter().copied().max()
 }
 
 pub fn sort_prices(prices: &mut [f64]) {

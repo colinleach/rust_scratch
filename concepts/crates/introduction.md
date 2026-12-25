@@ -38,8 +38,8 @@ let coin = rng.random_bool(0.5);
   All of them are equally likely.
 - `random_bool` returns `true` with the given probability.
 
-These methods belong to the trait `RngExt`.
-They can be used only if the trait has been brought in with `use`.
+A *trait* is a named group of methods that several types can have.
+These methods belong to the trait `RngExt`, and can be used only if the trait has been brought in with `use`.
 
 Two other traits have methods for slices and vectors:
 

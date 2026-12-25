@@ -1,5 +1,6 @@
 use std::sync::mpsc;
 use std::thread;
+
 const LIMIT: u32 = 1000;
 
 pub fn hoist(weight: u32) -> u32 {

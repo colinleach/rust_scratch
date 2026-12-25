@@ -32,7 +32,15 @@ let length = future.await;
 
 Something has to run the first future, and decide which task is next.
 This is the job of a *runtime*, which is not part of the standard library.
-The most common one is the crate `tokio`:
+The most common one is `tokio`.
+It is a *crate*, a library that other people have published, and has to be listed in the file `Cargo.toml`:
+
+```toml
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+```
+
+It can then run your `main` function:
 
 ```rust,ignore
 #[tokio::main]

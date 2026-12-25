@@ -25,8 +25,10 @@ guests.remove("Bob"); // => false
 Both drop the values that occur more than once:
 
 ```rust
-let letters: HashSet<char> = "banana".chars().collect();
-letters.len(); // => 3
+let drinks = HashSet::from(["tea", "milk", "tea"]);
+drinks.len(); // => 2
+let scores: HashSet<u32> = [7, 2, 7, 7].iter().copied().collect();
+scores.len(); // => 2
 ```
 
 ## Combining sets

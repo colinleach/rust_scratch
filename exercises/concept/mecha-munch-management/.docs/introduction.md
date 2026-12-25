@@ -27,15 +27,15 @@ In both cases, the result is a mutable reference to the value that is in the map
 With `*`, you can change that value:
 
 ```rust
-let mut counts: HashMap<char, u32> = HashMap::new();
-for c in "banana".chars() {
-    *counts.entry(c).or_insert(0) += 1;
+let mut counts: HashMap<&str, u32> = HashMap::new();
+for drink in ["tea", "milk", "tea"] {
+    *counts.entry(drink).or_insert(0) += 1;
 }
-counts.get(&'a'); // => Some(3)
+counts.get("tea"); // => Some(2)
 ```
 
-This counts how often each character occurs.
-For a new character, the entry starts with 0, and then 1 is added.
+This counts how often each drink occurs.
+For a new drink, the entry starts with 0, and then 1 is added.
 
 ### `or_default`
 

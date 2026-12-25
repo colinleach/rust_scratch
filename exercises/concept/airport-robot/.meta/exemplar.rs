@@ -35,6 +35,7 @@ impl Greeter for Italian {
         format!("Arrivederci, {name}!")
     }
 }
+
 impl Greeter for Portuguese {
     fn language_name(&self) -> String {
         "Portuguese".to_string()
@@ -44,6 +45,7 @@ impl Greeter for Portuguese {
         format!("Olá {name}!")
     }
 }
+
 pub fn welcome_from_lisbon(name: &str) -> String {
     say_hello(name, &Portuguese)
 }

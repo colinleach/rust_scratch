@@ -1,4 +1,5 @@
 const CARS_PER_HOUR: u32 = 221;
+
 pub fn success_rate(speed: u32) -> f64 {
     if speed == 0 {
         0.0

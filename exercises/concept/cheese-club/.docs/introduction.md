@@ -6,7 +6,7 @@ An *iterator* gives a series of values, one after the other.
 Every `for` loop uses one.
 
 `iter` makes an iterator over the values of a slice or vector, which gives a reference to each.
-A range such as `1..=5` is an iterator already, and so is the result of `chars`.
+A range such as `1..=5` is an iterator already.
 
 Iterators have methods that do the work of a loop, and can be chained:
 

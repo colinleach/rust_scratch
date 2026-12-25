@@ -2,6 +2,7 @@ use captains_log::*;
 use std::collections::HashSet;
 
 const DRAWS: usize = 5000;
+
 fn fleet() -> Vec<String> {
     let mut ships = Vec::new();
     for number in 1..=5 {

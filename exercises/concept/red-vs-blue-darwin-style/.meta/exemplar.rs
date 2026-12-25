@@ -34,7 +34,9 @@ pub mod blue {
     pub struct Motor {
         cells: u32,
     }
+
     const POWER_OF_CELL: u32 = 15;
+
     impl Motor {
         pub fn new(cells: u32) -> Self {
             Self { cells }
@@ -51,6 +53,7 @@ pub mod blue {
         }
     }
 }
+
 mod referee {
     use crate::Team;
 
@@ -63,6 +66,7 @@ mod referee {
         text.to_string()
     }
 }
+
 pub fn winner(red: &red::Motor, blue: &blue::Motor) -> Option<Team> {
     if red.power() > blue.power() {
         Some(Team::Red)
@@ -72,6 +76,7 @@ pub fn winner(red: &red::Motor, blue: &blue::Motor) -> Option<Team> {
         None
     }
 }
+
 pub fn announce_race(red: &red::Motor, blue: &blue::Motor) -> String {
     referee::announce(winner(red, blue))
 }

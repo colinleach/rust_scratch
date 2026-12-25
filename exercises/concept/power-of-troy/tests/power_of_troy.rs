@@ -7,6 +7,7 @@ fn human() -> Human {
         influenced_by: None,
     }
 }
+
 fn effect(power: &Option<Rc<Power>>) -> Option<&str> {
     power.as_ref().map(|power| power.effect.as_str())
 }

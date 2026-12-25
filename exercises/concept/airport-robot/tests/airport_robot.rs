@@ -1,6 +1,7 @@
 use airport_robot::*;
 
 struct German;
+
 impl Greeter for German {
     fn language_name(&self) -> String {
         "German".to_string()
@@ -10,7 +11,9 @@ impl Greeter for German {
         format!("Hallo {name}!")
     }
 }
+
 struct Klingon;
+
 impl Greeter for Klingon {
     fn language_name(&self) -> String {
         "Klingon".to_string()

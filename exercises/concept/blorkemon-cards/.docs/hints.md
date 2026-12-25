@@ -30,7 +30,7 @@
 - The [derived order][ref-std-ord-derive] of an enum is the one in which the variants are written.
 - The compiler tells you if a trait needs another one.
 - [Iterators][concept-iterators] have a method that finds the largest value.
-  Its result has a reference in it.
+  Call `copied` before it, to get the value itself and not a reference to it.
 
 ## 6. Sort the prices
 

@@ -38,7 +38,10 @@ pub fn running_balance(transactions: &[i32]) -> Vec<i32> {
     transactions
         .iter()
         .fold(Vec::new(), |mut balances, amount| {
-            let previous = balances.last().copied().unwrap_or(0);
+            let previous = match balances.last() {
+                Some(balance) => *balance,
+                None => 0,
+            };
             balances.push(previous + amount);
             balances
         })

@@ -1,5 +1,4 @@
-use std::ops::Sub;
-use std::ops::{Add, Mul, Neg};
+use std::ops::{Add, Mul, Neg, Sub};
 
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub struct HyperiaDollars(pub i64);
@@ -25,6 +24,7 @@ impl Neg for HyperiaDollars {
         HyperiaDollars(-self.0)
     }
 }
+
 impl Sub for HyperiaDollars {
     type Output = HyperiaDollars;
 
@@ -32,6 +32,7 @@ impl Sub for HyperiaDollars {
         HyperiaDollars(self.0 - other.0)
     }
 }
+
 pub fn change(paid: HyperiaDollars, price: HyperiaDollars) -> HyperiaDollars {
     paid - price
 }

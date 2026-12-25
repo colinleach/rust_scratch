@@ -7,6 +7,7 @@ fn card(monster: &str, power: u32, shiny: bool) -> Card {
         shiny,
     }
 }
+
 fn monsters(cards: &[Card]) -> Vec<&str> {
     cards.iter().map(|card| card.monster.as_str()).collect()
 }

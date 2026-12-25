@@ -76,7 +76,9 @@ You rarely need to deal with either of them.
 ## Tokio
 
 The standard library defines futures, but has no runtime, no timers and no async network functions.
-Nearly everybody uses the crate [`tokio`][ref-crate-tokio] for these:
+Nearly everybody uses the crate [`tokio`][ref-crate-tokio] for these.
+The [Crates concept][concept-crates] shows how to add it to a project.
+This is an example:
 
 ```rust,ignore
 use std::time::Duration;
@@ -123,6 +125,7 @@ The crate [`futures`][ref-crate-futures] has more tools, among them *streams*, w
 
 If a program does only a few things at once, threads are simpler.
 
+[concept-crates]: https://exercism.org/tracks/rust/concepts/crates
 [concept-shared-state]: https://exercism.org/tracks/rust/concepts/shared-state
 [concept-threads]: https://exercism.org/tracks/rust/concepts/threads
 [ref-book-async]: https://doc.rust-lang.org/book/ch17-00-async-await.html
