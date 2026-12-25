@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A slice such as `&[u32]` borrows some or all of the values of a vector or an array, to read them or to change them in place."
+}

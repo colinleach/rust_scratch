@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A reference borrows a value without owning it. Any number of shared references can read a value, or one mutable reference can change it."
+}

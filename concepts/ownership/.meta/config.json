@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Every value has exactly one owner. Assigning a value or passing it to a function moves it to a new owner, unless its type is `Copy` or you `clone` it."
+}

@@ -111,27 +111,27 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: Tuples, `.0`, destructuring in `let`, parameters and `match`, and the unit type `()`.
 - **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `fsharp/tisbury-treasure-hunt`): extract, match and combine treasure map coordinates.
 
-### `ownership`
+### `ownership` ✅
 
 - **Prerequisites**: `string-formatting`, `tuples`
 - **Teaches**: Each value having one owner, moves on assignment and calls, giving a value back, scope and dropping, `Copy` types, and `clone`.
 - **Concept Exercise**: *Cloakroom* (`cloakroom`, existing story, from `idris_scratch/cloakroom`): take in and hand back coats, each exactly once.
 - **Note**: The compiler checks the concept, so the signatures in the stub must take and return `String` by value.
 
-### `references`
+### `references` ✅
 
 - **Prerequisites**: `ownership`, `loops`
 - **Teaches**: `&T` and `&mut T`, borrowing in place of moving, `*`, the rule of one mutable or many shared references, no dangling references, and `&str` and `&String`.
 - **Concept Exercise**: *Election Day* (`election-day`, existing story, from `go/election-day`): count votes through references to shared counters.
 
-### `vectors`
+### `vectors` ✅
 
 - **Prerequisites**: `references`, `ranges`
 - **Teaches**: `Vec<T>`, `vec!`, `push`, `pop`, `insert`, `remove`, `len`, indexing, and passing `&mut Vec<T>`.
   `about.md` also covers arrays and capacity.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): manipulate a stack of magic cards.
 
-### `slices`
+### `slices` ✅
 
 - **Prerequisites**: `vectors`
 - **Teaches**: `&[T]` and `&mut [T]`, ranges as indexes, `for` over a slice, `contains`, and slices accepting arrays and vectors.

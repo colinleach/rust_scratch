@@ -175,6 +175,61 @@
           "pattern-matching"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cloakroom",
+        "name": "Cloakroom",
+        "uuid": "0f081dc4-e6e8-4fd6-8f0a-9fbe28d14515",
+        "difficulty": 1,
+        "concepts": [
+          "ownership"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "tuples"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "election-day",
+        "name": "Election Day",
+        "uuid": "5ea37161-f41a-4849-895d-c46c24c51628",
+        "difficulty": 1,
+        "concepts": [
+          "references"
+        ],
+        "prerequisites": [
+          "ownership",
+          "loops"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "8a2fb859-5b25-4a0f-b2fe-dab9dbd37241",
+        "difficulty": 1,
+        "concepts": [
+          "vectors"
+        ],
+        "prerequisites": [
+          "references",
+          "ranges"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "cceee3af-e61b-42c2-9f3b-c359b2f32532",
+        "difficulty": 1,
+        "concepts": [
+          "slices"
+        ],
+        "prerequisites": [
+          "vectors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1515,6 +1570,26 @@
       "uuid": "32b1471c-a162-47c1-9e94-f6486ac5e9e9",
       "slug": "tuples",
       "name": "Tuples"
+    },
+    {
+      "uuid": "2d6b9e9f-e131-4030-8e51-78fead720dd1",
+      "slug": "ownership",
+      "name": "Ownership"
+    },
+    {
+      "uuid": "3c8449a2-5211-4d8b-a848-978586076afb",
+      "slug": "references",
+      "name": "References"
+    },
+    {
+      "uuid": "50d0d3ec-fb1e-4860-b44b-c0a68bf1a7a8",
+      "slug": "vectors",
+      "name": "Vectors"
+    },
+    {
+      "uuid": "7007afe8-2745-44b5-806e-69afb04f6ed3",
+      "slug": "slices",
+      "name": "Slices"
     }
   ],
   "key_features": [

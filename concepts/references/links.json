@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+    "description": "References and Borrowing, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/scope/borrow.html",
+    "description": "Borrowing, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.reference.html",
+    "description": "The documentation of references in the standard library"
+  }
+]

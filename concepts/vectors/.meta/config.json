@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `Vec` holds any number of values of one type. Get values by position, and add or remove them with `push`, `pop`, `insert` and `remove`."
+}

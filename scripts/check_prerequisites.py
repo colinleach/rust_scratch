@@ -101,6 +101,7 @@ FEATURES = {
 ALLOWED = {
     ("chessboard", "chars"): "the introduction explains ranges of char",
     ("chessboard", "references"): "contains needs a &, which the introduction explains",
+    ("elyses-enchantments", "slices"): "the introduction explains the type, as was done for &str",
     ("log-levels", "references"): "the introduction explains joining with &",
 }
 

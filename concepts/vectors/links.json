@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html",
+    "description": "Storing Lists of Values with Vectors, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/vec/struct.Vec.html",
+    "description": "The documentation of `Vec` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/vec.html",
+    "description": "Vectors, in Rust by Example"
+  }
+]

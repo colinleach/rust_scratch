@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+    "description": "What Is Ownership?, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/scope/move.html",
+    "description": "Ownership and moves, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/marker/trait.Copy.html",
+    "description": "The documentation of `Copy` in the standard library"
+  }
+]

@@ -49,26 +49,28 @@ style tuples fill:#0f0
 
 string-formatting -->|ownership| ownership["cloakroom"]
 tuples -->|ownership| ownership["cloakroom"]
+style ownership fill:#0f0
 
 ownership -->|references| references["election-day"]
 loops -->|references| references["election-day"]
+style references fill:#0f0
 
 references -->|vectors| vectors["elyses-enchantments"]
 ranges -->|vectors| vectors["elyses-enchantments"]
+style vectors fill:#0f0
 
 vectors -->|slices| slices["bird-watcher"]
+style slices fill:#0f0
 
 slices -->|chars| chars["squeaky-clean"]
 
-ownership -->|structs| structs["bandwagoner"]
+references -->|structs| structs["bandwagoner"]
 
 structs -->|methods| methods["jedliks-toys"]
-references -->|methods| methods["jedliks-toys"]
 
 structs -->|enums| enums["valentines-day"]
 
 enums -->|options| options["pizza-slices"]
-references -->|options| options["pizza-slices"]
 
 options -->|boxes| boxes["pizza-pricing"]
 methods -->|boxes| boxes["pizza-pricing"]

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch04-03-slices.html",
+    "description": "The Slice Type, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.slice.html",
+    "description": "The documentation of slices, with all their methods"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/primitives/array.html",
+    "description": "Arrays and Slices, in Rust by Example"
+  }
+]
