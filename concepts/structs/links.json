@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch05-00-structs.html",
+    "description": "Using Structs to Structure Related Data, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/custom_types/structs.html",
+    "description": "Structures, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/appendix-03-derivable-traits.html",
+    "description": "Derivable Traits, in The Rust Programming Language"
+  }
+]

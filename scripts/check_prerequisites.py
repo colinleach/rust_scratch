@@ -102,6 +102,8 @@ ALLOWED = {
     ("chessboard", "chars"): "the introduction explains ranges of char",
     ("chessboard", "references"): "contains needs a &, which the introduction explains",
     ("elyses-enchantments", "slices"): "the introduction explains the type, as was done for &str",
+    ("go", "closures"): "the introduction explains the argument of map_err",
+    ("mecha-munch-management", "closures"): "the introduction explains the argument of and_modify",
     ("log-levels", "references"): "the introduction explains joining with &",
 }
 

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/option/index.html",
+    "description": "The documentation of `Option`, with an overview of its methods"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/ch06-03-if-let.html",
+    "description": "Concise Control Flow with if let and let else, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/std/option.html",
+    "description": "Option, in Rust by Example"
+  }
+]

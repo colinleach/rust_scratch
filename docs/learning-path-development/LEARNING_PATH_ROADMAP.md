@@ -138,75 +138,75 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers `first` and `last`, which return an `Option`.
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query daily bird counts, and fix a mistake in place.
 
-### `chars`
+### `chars` ✅
 
 - **Prerequisites**: `slices`
 - **Teaches**: `char`, `chars`, building a `String` with `push`, tests such as `is_alphabetic`, conversion with `as u32`, and why strings have no indexes.
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character.
 
-### `structs`
+### `structs` ✅
 
 - **Prerequisites**: `references`
 - **Teaches**: Defining a `struct`, fields, creating and updating values, field init shorthand, update syntax, `#[derive(Debug, Clone, PartialEq)]`, and tuple structs.
 - **Concept Exercise**: *Bandwagoner* (`bandwagoner`, existing story, from `fsharp/bandwagoner`): model sports teams and their coaches.
 
-### `methods`
+### `methods` ✅
 
 - **Prerequisites**: `structs`
 - **Teaches**: `impl` blocks, associated functions such as `new`, `&self`, `&mut self` and `self`, and `Self`.
 - **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, and display its distance and battery.
 
-### `enums`
+### `enums` ✅
 
 - **Prerequisites**: `structs`
 - **Teaches**: Enums with and without data, matching them exhaustively, and enums compared with structs.
 - **Concept Exercise**: *Valentine's Day* (`valentines-day`, existing story, from `fsharp/valentines-day`): choose an activity from a partner's suggestions.
 
-### `options`
+### `options` ✅
 
 - **Prerequisites**: `enums`
 - **Teaches**: `Option`, `Some` and `None`, `match`, `if let` and `let else`, `unwrap_or`, `map`, `is_some`, and why there is no null.
 - **Concept Exercise**: *Pizza Slices* (`pizza-slices`, existing story, from `swift/pizza-slices`): compute the size of a slice when the input may be missing or invalid.
 
-### `boxes`
+### `boxes` ✅
 
-- **Prerequisites**: `options`, `methods`
+- **Prerequisites**: `options`, `methods`, `slices`
 - **Teaches**: `Box<T>`, the stack and the heap, recursive types, and matching through a box.
 - **Concept Exercise**: *Pizza Pricing* (`pizza-pricing`, existing story, from `fsharp/pizza-pricing`): price pizzas with any number of extras.
 
-### `results`
+### `results` ✅
 
 - **Prerequisites**: `options`, `chars`
 - **Teaches**: `Result`, `Ok` and `Err`, error enums, `match`, `parse`, and when to panic.
 - **Concept Exercise**: *Password Checker* (`password-checker`, existing story, from `fsharp/password-checker`): check a password against a set of rules.
 
-### `error-propagation`
+### `error-propagation` ✅
 
 - **Prerequisites**: `results`, `methods`
 - **Teaches**: `?` on `Result` and `Option`, `map_err`, `ok_or`, and stopping at the first error.
 - **Concept Exercise**: *Go* (`go`, existing story, from `gleam/go`): apply the rules of the game of Go, and stop at the first broken one.
 
-### `hash-maps`
+### `hash-maps` ✅
 
 - **Prerequisites**: `options`, `slices`
 - **Teaches**: `HashMap`, `use`, `insert`, `get`, `remove`, `contains_key`, iteration, and its order.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`): track units and a customer's bill.
 
-### `entry-api`
+### `entry-api` ✅
 
 - **Prerequisites**: `hash-maps`
 - **Teaches**: `entry`, `or_insert`, `or_default`, `or_insert_with` and `and_modify`.
 - **Concept Exercise**: *Mecha Munch Management* (`mecha-munch-management`, existing story, from `python/mecha-munch-management`): manage the shopping carts of an app.
 
-### `closures`
+### `closures` ✅
 
-- **Prerequisites**: `tuples`, `vectors`
+- **Prerequisites**: `tuples`, `slices`
 - **Teaches**: Anonymous functions, capturing by reference and with `move`, functions as arguments, `Fn`, `FnMut` and `FnOnce`, and returning `impl Fn`.
 - **Concept Exercise**: *Coordinate Transformation* (`coordinate-transformation`, existing story, from `clojure/coordinate-transformation`): build reusable transformations of coordinates.
 
-### `iterators`
+### `iterators` ✅
 
-- **Prerequisites**: `closures`, `slices`
+- **Prerequisites**: `closures`
 - **Teaches**: `iter`, `into_iter` and `iter_mut`, laziness, `map`, `filter`, `enumerate`, `zip`, `any`, `all`, `sum`, and `collect`.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`): classify customers and transform their ratings.
 
@@ -224,7 +224,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `generics`
 
-- **Prerequisites**: `options`, `methods`
+- **Prerequisites**: `options`, `methods`, `slices`
 - **Teaches**: Type parameters on functions, structs, enums and `impl` blocks, and what the compiler makes of them.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`): keep any kind of treasure in a chest with a password.
 

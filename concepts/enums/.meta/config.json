@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "An `enum` is a type whose value is one of several variants, each of which can hold data of its own. `match` finds out which one it is."
+}

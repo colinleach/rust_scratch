@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "An `impl` block adds functions to a type: methods, which take `self` and are called with a dot, and associated functions such as `new`."
+}

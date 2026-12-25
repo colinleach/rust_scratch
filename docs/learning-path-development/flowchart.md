@@ -63,33 +63,45 @@ vectors -->|slices| slices["bird-watcher"]
 style slices fill:#0f0
 
 slices -->|chars| chars["squeaky-clean"]
+style chars fill:#0f0
 
 references -->|structs| structs["bandwagoner"]
+style structs fill:#0f0
 
 structs -->|methods| methods["jedliks-toys"]
+style methods fill:#0f0
 
 structs -->|enums| enums["valentines-day"]
+style enums fill:#0f0
 
 enums -->|options| options["pizza-slices"]
+style options fill:#0f0
 
 options -->|boxes| boxes["pizza-pricing"]
 methods -->|boxes| boxes["pizza-pricing"]
+slices -->|boxes| boxes["pizza-pricing"]
+style boxes fill:#0f0
 
 options -->|results| results["password-checker"]
 chars -->|results| results["password-checker"]
+style results fill:#0f0
 
 results -->|error-propagation| error-propagation["go"]
 methods -->|error-propagation| error-propagation["go"]
+style error-propagation fill:#0f0
 
 options -->|hash-maps| hash-maps["gross-store"]
 slices -->|hash-maps| hash-maps["gross-store"]
+style hash-maps fill:#0f0
 
 hash-maps -->|entry-api| entry-api["mecha-munch-management"]
+style entry-api fill:#0f0
 
-vectors -->|closures| closures["coordinate-transformation"]
+slices -->|closures| closures["coordinate-transformation"]
+style closures fill:#0f0
 
 closures -->|iterators| iterators["cheese-club"]
-slices -->|iterators| iterators["cheese-club"]
+style iterators fill:#0f0
 
 iterators -->|folds| folds["librarians-ledger"]
 structs -->|folds| folds["librarians-ledger"]
@@ -99,6 +111,7 @@ iterators -->|hash-sets| hash-sets["gotta-snatch-em-all"]
 
 options -->|generics| generics["treasure-chest"]
 methods -->|generics| generics["treasure-chest"]
+slices -->|generics| generics["treasure-chest"]
 
 generics -->|traits| traits["airport-robot"]
 
@@ -114,7 +127,6 @@ traits -->|implementing-iterators| implementing-iterators["lucas-numbers"]
 iterators -->|implementing-iterators| implementing-iterators["lucas-numbers"]
 
 generics -->|lifetimes| lifetimes["poetry-club"]
-slices -->|lifetimes| lifetimes["poetry-club"]
 
 traits -->|trait-objects| trait-objects["remote-control-competition"]
 boxes -->|trait-objects| trait-objects["remote-control-competition"]

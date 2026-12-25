@@ -230,6 +230,168 @@
           "vectors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "28192a24-131a-4c3b-a13d-71d6388a1dd5",
+        "difficulty": 1,
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "slices"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "bandwagoner",
+        "name": "Bandwagoner",
+        "uuid": "4fd6b62a-0034-4d3d-970a-19b07a9195c5",
+        "difficulty": 1,
+        "concepts": [
+          "structs"
+        ],
+        "prerequisites": [
+          "references"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "jedliks-toys",
+        "name": "Jedlik's Toys",
+        "uuid": "69217ca2-5dc1-47a4-92f3-38641fb804ec",
+        "difficulty": 1,
+        "concepts": [
+          "methods"
+        ],
+        "prerequisites": [
+          "structs"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "valentines-day",
+        "name": "Valentine's Day",
+        "uuid": "b88f2dda-0b6b-456d-b0df-034c5fdc0108",
+        "difficulty": 1,
+        "concepts": [
+          "enums"
+        ],
+        "prerequisites": [
+          "structs"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "pizza-slices",
+        "name": "Pizza Slices",
+        "uuid": "6619b89f-88b7-4539-b155-febcb9a99764",
+        "difficulty": 1,
+        "concepts": [
+          "options"
+        ],
+        "prerequisites": [
+          "enums"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "pizza-pricing",
+        "name": "Pizza Pricing",
+        "uuid": "0839d988-64ee-4ba4-874a-f8edc425b21b",
+        "difficulty": 1,
+        "concepts": [
+          "boxes"
+        ],
+        "prerequisites": [
+          "options",
+          "methods",
+          "slices"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "password-checker",
+        "name": "Password Checker",
+        "uuid": "cdb19b6d-d620-4265-a7c3-5f45a0b37855",
+        "difficulty": 1,
+        "concepts": [
+          "results"
+        ],
+        "prerequisites": [
+          "options",
+          "chars"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "go",
+        "name": "Go",
+        "uuid": "6139c17b-f60e-4009-942d-d8fd963c83d1",
+        "difficulty": 1,
+        "concepts": [
+          "error-propagation"
+        ],
+        "prerequisites": [
+          "results",
+          "methods"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "gross-store",
+        "name": "Gross Store",
+        "uuid": "b8331192-6289-4d70-8f5b-7ed75cfe3389",
+        "difficulty": 1,
+        "concepts": [
+          "hash-maps"
+        ],
+        "prerequisites": [
+          "options",
+          "slices"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "mecha-munch-management",
+        "name": "Mecha Munch Management",
+        "uuid": "86c462b5-0f9f-4774-9a16-a50f6a1af23c",
+        "difficulty": 1,
+        "concepts": [
+          "entry-api"
+        ],
+        "prerequisites": [
+          "hash-maps"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "coordinate-transformation",
+        "name": "Coordinate Transformation",
+        "uuid": "3fb6a44e-9740-4672-9dd8-e7e1f2882b15",
+        "difficulty": 1,
+        "concepts": [
+          "closures"
+        ],
+        "prerequisites": [
+          "tuples",
+          "slices"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "433b91ba-1ecf-4beb-aadc-7a395a23cc94",
+        "difficulty": 1,
+        "concepts": [
+          "iterators"
+        ],
+        "prerequisites": [
+          "closures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1590,6 +1752,66 @@
       "uuid": "7007afe8-2745-44b5-806e-69afb04f6ed3",
       "slug": "slices",
       "name": "Slices"
+    },
+    {
+      "uuid": "3e5a8519-3fee-4ff9-ad01-27095e3394ff",
+      "slug": "chars",
+      "name": "Chars"
+    },
+    {
+      "uuid": "552228d7-cb18-4790-823b-bab86870eb65",
+      "slug": "structs",
+      "name": "Structs"
+    },
+    {
+      "uuid": "10dbcab2-942b-4077-9354-8959e3536862",
+      "slug": "methods",
+      "name": "Methods"
+    },
+    {
+      "uuid": "1a271ff2-1f40-4edd-8e06-548ca817c062",
+      "slug": "enums",
+      "name": "Enums"
+    },
+    {
+      "uuid": "c40c441d-4428-4c99-ab60-a0a77de11840",
+      "slug": "options",
+      "name": "Options"
+    },
+    {
+      "uuid": "bcf20cb7-7649-430d-b90b-9f45d2363e9d",
+      "slug": "boxes",
+      "name": "Boxes"
+    },
+    {
+      "uuid": "7009a37a-fca7-421a-9d41-538439b08353",
+      "slug": "results",
+      "name": "Results"
+    },
+    {
+      "uuid": "f01478c1-45f0-4f6a-ba66-a59617a82042",
+      "slug": "error-propagation",
+      "name": "Error Propagation"
+    },
+    {
+      "uuid": "6ed0393d-ee31-429e-812e-7056d0360c2e",
+      "slug": "hash-maps",
+      "name": "Hash Maps"
+    },
+    {
+      "uuid": "4cdf91fb-3b94-4f13-b82f-01864a6f2f81",
+      "slug": "entry-api",
+      "name": "Entry API"
+    },
+    {
+      "uuid": "bd451f92-6c46-4c41-b9a0-23858cbd53c2",
+      "slug": "closures",
+      "name": "Closures"
+    },
+    {
+      "uuid": "4a563d3b-da9d-4696-bc44-4d85c8447700",
+      "slug": "iterators",
+      "name": "Iterators"
     }
   ],
   "key_features": [

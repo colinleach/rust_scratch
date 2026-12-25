@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch06-00-enums.html",
+    "description": "Enums and Pattern Matching, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/custom_types/enum.html",
+    "description": "Enums, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/reference/items/enumerations.html",
+    "description": "Enumerations, in the Rust reference"
+  }
+]

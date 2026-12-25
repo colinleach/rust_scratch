@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `struct` is a type of your own that groups values under names. Create it, read and change its fields, and derive common abilities for it."
+}

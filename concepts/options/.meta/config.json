@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "An `Option` is either `Some` value or `None`. It stands for values that may be missing, and the compiler makes sure that you deal with both cases."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A `char` is a single Unicode character. Go through the characters of a string with `chars`, test and convert them, and build a new string."
+}

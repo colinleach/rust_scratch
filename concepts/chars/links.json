@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.char.html",
+    "description": "The documentation of `char` in the standard library"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/ch08-02-strings.html",
+    "description": "Storing UTF-8 Encoded Text with Strings, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/std/primitive.str.html#method.chars",
+    "description": "The documentation of `chars` in the standard library"
+  }
+]
