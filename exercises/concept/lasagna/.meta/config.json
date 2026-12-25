@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs",
+      "Cargo.toml"
+    ],
+    "test": [
+      "tests/lasagna.rs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.rs"
+    ]
+  },
+  "forked_from": [
+    "julia/lasagna"
+  ],
+  "blurb": "Learn the basics of Rust by cooking a delicious lasagna."
+}

@@ -34,7 +34,19 @@
     ]
   },
   "exercises": {
-    "concept": [],
+    "concept": [
+      {
+        "slug": "lasagna",
+        "name": "Lasagna",
+        "uuid": "04057bd6-ec3b-4ca9-92b3-ada082582506",
+        "difficulty": 1,
+        "concepts": [
+          "basics"
+        ],
+        "prerequisites": [],
+        "status": "wip"
+      }
+    ],
     "practice": [
       {
         "slug": "hello-world",
@@ -1318,7 +1330,13 @@
       "trinary"
     ]
   },
-  "concepts": [],
+  "concepts": [
+    {
+      "uuid": "6cd00b48-bc8f-4a78-903e-81b1fc0ce632",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "icon": "fast",

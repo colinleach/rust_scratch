@@ -1,0 +1,7 @@
+{
+  "blurb": "Rust programs are built from functions, whose parameters and results have types that you write down. The last expression in a function is its result.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

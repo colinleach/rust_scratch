@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html",
+    "description": "Functions, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html",
+    "description": "Variables and Mutability, in The Rust Programming Language"
+  },
+  {
+    "url": "https://doc.rust-lang.org/rust-by-example/fn.html",
+    "description": "Functions, in Rust by Example"
+  },
+  {
+    "url": "https://doc.rust-lang.org/style-guide/",
+    "description": "The Rust Style Guide"
+  }
+]
