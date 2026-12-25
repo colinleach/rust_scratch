@@ -27,8 +27,6 @@ Keep your own opinions, and findings from earlier reviews, out of the prompts.
 
 ### 1. Prepare
 
-The syllabus must have a roadmap, and its concepts a ✅: reviewing upstream's old material this way would waste the user's allowance.
-
 From the repository root, where `OUT` is a new directory in the scratchpad:
 
 ```sh
@@ -83,7 +81,7 @@ The **structure reviewer** gets this prompt:
 > Report under these headings, with findings tagged and located as the brief says, and end with a recommendation on readiness.
 
 Leave practice exercises out, unless the user asks for them: on the Scheme track they were kept separate from the syllabus.
-The reviewers need Docker: there is no local Rust.
+The reviewers need Docker for the tool.
 
 ### 3. Collect the reports
 

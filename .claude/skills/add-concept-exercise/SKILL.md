@@ -1,6 +1,6 @@
 ---
 name: add-concept-exercise
-description: Write, or rewrite, a complete concept exercise for the Exercism Rust track, given a concept slug. Creates exercises/concept/<slug>/ with the stub, tests, exemplar, Cargo files and all docs, adds the entry to config.json, then verifies it. Use when asked to add, write, scaffold, rework or port a concept exercise for a concept.
+description: Write a complete concept exercise for the Exercism Rust track, given a concept slug. Creates exercises/concept/<slug>/ with the stub, tests, exemplar, Cargo files and all docs, adds the entry to config.json, then verifies it. Use when asked to add, write, scaffold or port a concept exercise for a concept.
 ---
 
 # Add Concept Exercise
@@ -8,16 +8,14 @@ description: Write, or rewrite, a complete concept exercise for the Exercism Rus
 Full documentation is at <https://exercism.org/docs/building/tracks/concept-exercises>.
 Follow the Markdown, wording and link style in `CLAUDE.md`: in particular, no contractions.
 
-Upstream's 11 exercises have the right files, but not the standard of docs wanted here, so do not take their text as a model.
-Once one exercise has been written or reworked with this skill, and accepted by the user, name it here as the model for the rest.
+`exercises/concept/lasagna/` (concept `basics`) is the model for every concept exercise: read it before starting, and copy its structure.
 If an exercise teaches you something that this skill or `CLAUDE.md` has wrong or leaves out, correct them.
 
 ## Before starting
 
 - The concept must already exist in `concepts/<concept>/`, in `concepts[]` of `config.json`, and with a ✅ in the roadmap.
   If it does not, follow the `add-concept` skill first.
-- Each concept is taught by exactly one exercise, so check whether an entry in `exercises.concept[]` already lists this concept.
-  If one does, the roadmap says whether to rework or replace it.
+- Each concept is taught by exactly one exercise, so check that no entry in `exercises.concept[]` already lists this concept.
 - Read the concept's entry in the roadmap, `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`: its **Prerequisites**, **Teaches** list and **Concept Exercise** idea.
   The exercise may use only its own concept plus those up its prerequisite chain.
 - Read the source exercise that the roadmap names, or find one with the `find-concept-exercises` skill.
@@ -68,20 +66,14 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug in `snake_case`:
 
 The entry in `exercises.concept[]` of `config.json` has `slug`, `name`, `uuid`, `difficulty`, `concepts`, `prerequisites` and `"status": "wip"`, in syllabus order.
 
-### If the exercise exists upstream
-
-Keep its `slug`, `uuid` and `authors`, and add `colinleach` to the authors if most of it is new, or to `contributors` if not.
-Rename its tests with `task_<N>_`, add `introduction.md.tpl`, and change its `concepts` and `prerequisites` to match the roadmap.
-If it taught two concepts, make sure that the roadmap says where the other one goes.
-
 ## Verify
 
 Run each of these from the repository root, and fix anything that fails.
 `scripts/check_concept_exercise.py --trials DIR <slug>` does steps 1 to 4 in one run, and `scripts/check_links.py <slug>` checks the links in the hints.
 Put trial solutions in the scratchpad, never in the exercise directory.
 
-1. The exemplar passes, without compiler warnings.
-2. The stub compiles without warnings, and every test of it fails at a `todo!()`.
+1. The exemplar passes, with no warnings from the compiler or `clippy`, and formatted by `rustfmt`.
+2. The stub compiles, also without warnings, and every test of it fails at a `todo!()`.
 3. Trial solutions, as `DIR/<slug>/ok*.rs` and `bad*.rs`:
    - a few plausible mistakes, which should fail the tests that you expect;
    - a correct solution written differently from the exemplar, which should pass;
@@ -91,8 +83,7 @@ Put trial solutions in the scratchpad, never in the exercise directory.
 5. Each learning objective in `.meta/design.md` is taught in the introduction, and practised in a task.
 6. `bin/configlet fmt -e <slug> -u -y`, then `bin/configlet lint`, `bin/configlet generate` and `scripts/check_prerequisites.py`.
    Add or correct the pattern for the concept in `FEATURES` in `scripts/check_prerequisites.py`, if one can be written.
-7. Read the Rust files once for the formatting of `rustfmt` and for anything `clippy` would report, since neither can run here, unless Rust has been installed.
-8. `git status` shows no `target/` directory or `Cargo.lock`, and changes only where you expect them.
+7. `git status` shows no `target/` directory or `Cargo.lock`, and changes only where you expect them.
 
 ## Finish
 

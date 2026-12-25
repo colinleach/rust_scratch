@@ -8,11 +8,6 @@ description: Search the other Exercism tracks for concept exercises and concept 
 `../../exclones/` (that is, `/home/colin/Dropbox/code/exclones/`) holds read-only clones of every Exercism track.
 Its `CLAUDE.md` describes the layout.
 
-## Look at home first
-
-Rust itself has 11 concept exercises and 27 concepts from upstream, in this repository, and `concepts/planned` lists more ideas.
-Check whether one of them already covers the concept, and whether the roadmap says to keep or rework it.
-
 ## Search the index
 
 Two index files sit at the top of `../../exclones/`:

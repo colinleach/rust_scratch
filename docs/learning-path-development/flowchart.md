@@ -1,0 +1,122 @@
+# Concept tree for the Rust syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Pale green boxes have the concept's docs written, bright green boxes have the exercise too, and white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `shared-state`, `testing`, `macros`, `async`, `unsafe`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+style basics fill:#0f0
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+booleans -->|numbers| numbers["currency-exchange"]
+
+numbers -->|conditionals| conditionals["cars-assemble"]
+
+conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+
+conditionals -->|loops| loops["interest-is-interesting"]
+
+loops -->|ranges| ranges["chessboard"]
+
+conditionals -->|strings| strings["log-levels"]
+
+strings -->|string-formatting| string-formatting["party-robot"]
+
+strings -->|pattern-matching| pattern-matching["blackjack"]
+
+pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+
+string-formatting -->|ownership| ownership["cloakroom"]
+tuples -->|ownership| ownership["cloakroom"]
+
+ownership -->|references| references["election-day"]
+loops -->|references| references["election-day"]
+
+references -->|vectors| vectors["elyses-enchantments"]
+ranges -->|vectors| vectors["elyses-enchantments"]
+
+vectors -->|slices| slices["bird-watcher"]
+
+slices -->|chars| chars["squeaky-clean"]
+
+ownership -->|structs| structs["bandwagoner"]
+
+structs -->|methods| methods["jedliks-toys"]
+references -->|methods| methods["jedliks-toys"]
+
+structs -->|enums| enums["valentines-day"]
+
+enums -->|options| options["pizza-slices"]
+references -->|options| options["pizza-slices"]
+
+options -->|boxes| boxes["pizza-pricing"]
+methods -->|boxes| boxes["pizza-pricing"]
+
+options -->|results| results["password-checker"]
+chars -->|results| results["password-checker"]
+
+results -->|error-propagation| error-propagation["go"]
+methods -->|error-propagation| error-propagation["go"]
+
+options -->|hash-maps| hash-maps["gross-store"]
+slices -->|hash-maps| hash-maps["gross-store"]
+
+hash-maps -->|entry-api| entry-api["mecha-munch-management"]
+
+vectors -->|closures| closures["coordinate-transformation"]
+
+closures -->|iterators| iterators["cheese-club"]
+slices -->|iterators| iterators["cheese-club"]
+
+iterators -->|folds| folds["librarians-ledger"]
+structs -->|folds| folds["librarians-ledger"]
+
+hash-maps -->|hash-sets| hash-sets["gotta-snatch-em-all"]
+iterators -->|hash-sets| hash-sets["gotta-snatch-em-all"]
+
+options -->|generics| generics["treasure-chest"]
+methods -->|generics| generics["treasure-chest"]
+
+generics -->|traits| traits["airport-robot"]
+
+traits -->|ordering| ordering["blorkemon-cards"]
+closures -->|ordering| ordering["blorkemon-cards"]
+
+traits -->|operator-overloading| operator-overloading["hyperia-forex"]
+
+traits -->|conversions| conversions["magical-measurements"]
+results -->|conversions| conversions["magical-measurements"]
+
+traits -->|implementing-iterators| implementing-iterators["lucas-numbers"]
+iterators -->|implementing-iterators| implementing-iterators["lucas-numbers"]
+
+generics -->|lifetimes| lifetimes["poetry-club"]
+slices -->|lifetimes| lifetimes["poetry-club"]
+
+traits -->|trait-objects| trait-objects["remote-control-competition"]
+boxes -->|trait-objects| trait-objects["remote-control-competition"]
+
+boxes -->|reference-counting| reference-counting["power-of-troy"]
+
+reference-counting -->|interior-mutability| interior-mutability["visitors-book"]
+
+methods -->|modules| modules["red-vs-blue-darwin-style"]
+enums -->|modules| modules["red-vs-blue-darwin-style"]
+
+modules -->|crates| crates["captains-log"]
+vectors -->|crates| crates["captains-log"]
+
+iterators -->|threads| threads["quayside-crew"]
+reference-counting -->|threads| threads["quayside-crew"]
+```

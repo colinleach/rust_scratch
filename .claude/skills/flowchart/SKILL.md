@@ -44,7 +44,6 @@ Run from the repository root:
    - a concept other than the first has no prerequisite with an exercise, so it hangs from `Start`.
 
    A difference that only involves a docs-only concept is expected, and the script ignores it.
-   While upstream's exercises are being reworked, differences for those not reached yet are expected too: say which they are.
    Fix any other difference in the roadmap or `config.json`, whichever is wrong, and ask the user if it is not clear which.
 3. Check that the file is up to date; the script exits with 1 if it isn't:
 

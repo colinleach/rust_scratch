@@ -52,7 +52,7 @@ You are given:
    The tool runs the track's real test runner, in Docker, and prints what the website would show: a status for the whole run, and one for each test, sorted by name.
    `error` means that something does not compile, so no test has run, or that the tests took too long: then look for a loop that does not end.
    `fail` means that a test failed, or reached a `todo!()`.
-   There is no local Rust. To try something out, put it in a `rust` block of a Markdown file in your directory, and run this, which shows the compiler's messages and any result that differs from the one you wrote after `// => `:
+   To try something out, put it in a `rust` block of a Markdown file in your directory, and run this, which shows the compiler's messages and any result that differs from the one you wrote after `// => `:
 
    ```sh
    cd {{REPO}} && scripts/check_concept_docs.py -v {{OUT}}/<your batch name>/trial.md

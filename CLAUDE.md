@@ -4,14 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A private hard fork of the Exercism Rust track, used for experimentation, mainly to develop a better concept syllabus.
-There is no PR workflow here, and no `.github/` (so no CI runs on push).
-Leave changes uncommitted unless asked, and push only when asked.
+A hard fork of the Exercism Rust track, used for experimentation, mainly to develop a new concept syllabus.
+Its repository on GitHub, `colinleach/rust_scratch`, is public.
+Work goes directly on `main`; there is no PR workflow here, and no `.github/` (so no CI runs on push).
+Commit and push new content at each stage without asking, for example after each concept and its exercise (the user's decision, 2026-12-25).
 Leave alone any changes that you did not make, and mention them.
 
-Upstream already has a syllabus, with 27 concepts and 11 concept exercises, but it is **switched off** (`status.concept_exercises` is `false`) because of its low quality: see the end of `docs/CONTRIBUTING.md`.
-Treat its docs and exercises as raw material, not as models to copy.
-What is known to be wrong with them is in `docs/learning-path-development/STATUS.md`.
+Upstream has a syllabus that is switched off because of its low quality (see the end of `docs/CONTRIBUTING.md`).
+All of it was deleted here on 2026-12-25, to start afresh; it can still be read in `../../exclones/rust/`, but it is not a model to copy.
+Each concept is written together with its exercise.
 
 Related directories:
 
@@ -26,9 +27,10 @@ Edit only this repository unless asked to work on another.
 
 ## Commands
 
-There is **no local Rust** (no `cargo`, `rustc`, `rustfmt` or `clippy`): the scripts in `scripts/` run everything in the test runner's Docker image, with no network.
-The scripts in `bin/`, `rust-tooling/` and `mise.toml` come from upstream, and mostly need `cargo`, so they do not work here until Rust is installed.
-Never report `clippy` or `rustfmt` as passed: the image has neither.
+Stable Rust is installed in `~/.cargo/bin`, with `clippy` and `rustfmt`; add that to `PATH` if `cargo` is not found.
+**The test runner's image is what counts**, and its compiler is older than the local one: a method that has just become stable may work locally and fail on the website.
+So the scripts in `scripts/` compile and run everything in the image, and use the local Rust only for `clippy` and `rustfmt`, which the image does not have.
+The scripts in `bin/`, `rust-tooling/` and `mise.toml` come from upstream.
 
 ```sh
 # Compile and run every example in the concept docs: all of them, some concepts, or single files
@@ -40,7 +42,7 @@ scripts/check_links.py [CONCEPT | EXERCISE ...]
 # Create the build files and metadata of a concept exercise, and add it to config.json
 scripts/new_concept_exercise.py CONCEPT NAME BLURB [FORKED_FROM ...]
 
-# Check concept exercises in full: exemplar, stub, warnings, examples in the instructions, and trial solutions
+# Check concept exercises in full: exemplar, stub, clippy, formatting, examples in the instructions, and trial solutions
 # (DIR/<slug>/ok*.rs should pass, and bad*.rs should fail)
 scripts/check_concept_exercise.py [-j N] [--trials DIR] [<slug> ...]
 
@@ -104,6 +106,8 @@ Each exercise is a directory, where `<snake>` is the slug in `snake_case`, and a
 - `.meta/exemplar.rs` (concept) or `.meta/example.rs` (practice): the reference solution.
 - `.meta/config.json` (files and authors), `.meta/tests.toml` (practice only), `.meta/design.md` (concept only) and `.docs/`.
 
+`exercises/concept/lasagna/` is the model for the concept exercises.
+
 Rules that upstream's CI tests enforce:
 
 - Every test but the first has `#[ignore]`, under `#[test]`.
@@ -128,7 +132,7 @@ It writes `results.json` version 2, with a result and the code of each test, but
 ## Writing Markdown docs
 
 These rules apply to concept docs, exercise docs and other Markdown written for the syllabus. Exercism's guide is at <https://exercism.org/docs/building/markdown>.
-Upstream's older files break many of them: bring a file into line when you rewrite it, and otherwise leave it alone.
+The files that come from upstream break many of them: leave those alone.
 
 - Use "ventilated prose": one sentence per line, so diffs show only the sentences that changed.
 - No trailing spaces, and no HTML.
@@ -204,18 +208,16 @@ Link every mention, not only the first; define each label once per file.
 
 ## Concepts and concept exercises
 
-The plan for the syllabus will be `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill; keep it in step with `concepts/` and `config.json`.
-**It does not exist yet**, and most other skills need it, so `syllabus-design` comes first.
-A ✅ there means that the concept's **docs** have been written, or rewritten, to the standard of this file; whether its exercise exists is recorded only in `config.json`.
+The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill; keep it in step with `concepts/` and `config.json`.
+A ✅ there means that the concept's **docs** are written; whether its exercise exists is recorded only in `config.json`.
 `docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, open questions and deferred work; keep it up to date.
-The syllabus is strictly one concept per concept exercise, which upstream's is not.
+The syllabus is strictly one concept per concept exercise.
 
 - `concepts/<slug>/` holds `about.md`, `introduction.md`, `links.json` and `.meta/config.json`; each concept also needs an entry in the top-level `concepts[]`.
 - `exercises/concept/<slug>/` has the files above, with `introduction.md`, `instructions.md` and `hints.md` in `.docs/`.
-- In a new or rewritten exercise, `.docs/introduction.md` is generated from `.docs/introduction.md.tpl` by `bin/configlet generate -e <slug> -u -y`, which pulls in the concept's `introduction.md`.
+- An exercise's `.docs/introduction.md` is generated from `.docs/introduction.md.tpl` by `bin/configlet generate -e <slug> -u -y`, which pulls in the concept's `introduction.md`.
   Never edit it by hand; rerun the command after changing the concept's introduction.
-  Upstream's 11 exercises have no `.tpl` yet.
-- Never change or reuse the `uuid` of a concept or exercise that exists upstream.
+- Never reuse a `uuid`, including those of upstream's deleted concepts and exercises.
 
 ## Finishing a task
 

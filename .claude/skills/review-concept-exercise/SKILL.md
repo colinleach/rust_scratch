@@ -24,7 +24,7 @@ Then read every file of the exercise.
 ### 2. Run the checks
 
 Follow **Verify** in the `add-concept-exercise` skill, and record the exact result of each step.
-If a check cannot run, such as `clippy` or `rustfmt`, say so; never report it as passed.
+If a check cannot run, say so; never report it as passed.
 
 ### 3. Review four areas
 

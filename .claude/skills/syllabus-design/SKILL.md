@@ -1,23 +1,13 @@
 ---
 name: syllabus-design
-description: Propose an ordered syllabus of concepts and concept exercises for the Exercism Rust track, based on the existing Rust concepts and the syllabi of other tracks. Use when asked to plan, outline, extend or reorder the Rust syllabus, to decide what to do with an existing concept or exercise, or to decide which concept comes next.
+description: Propose an ordered syllabus of concepts and concept exercises for the Exercism Rust track, based on the syllabi of other tracks. Use when asked to plan, outline, extend or reorder the Rust syllabus, or to decide which concept comes next.
 ---
 
 # Syllabus design
 
 This never starts from a blank sheet.
-Rust has a syllabus already, though a poor one, and many other tracks have one too.
-
-## What Rust has
-
-- `concepts[]` and `exercises.concept[]` in `config.json`: 27 concepts and 11 exercises, switched off because of their quality.
-- `concepts/planned`: upstream's list of further ideas.
-- `docs/learning-path-development/STATUS.md`: what is wrong with them, and the decisions to make.
-- The `practices` of the practice exercises in `config.json`, which name these concepts, so renaming or removing a concept means changing them too.
-
-The plan must account for **every** existing concept and exercise: keep, rewrite, split, or retire.
-Keep the slug and `uuid` of one that is kept or rewritten.
-Retire an exercise by setting its `status` to `deprecated`, not by deleting it.
+Many other tracks have a syllabus, and they are not all equally successful.
+Upstream Rust's own, in `../../exclones/rust/`, was deleted here because of its quality; its list of ideas, `concepts/planned` there, is still a useful check that nothing is missing.
 
 ## Tracks to copy from, best first
 
@@ -28,7 +18,7 @@ Clones are under `../../exclones/<track>/`; read `config.json` (`concepts[]` and
    Their `docs/learning-path-development/` show the planning documents.
    **D** and **Free Pascal**, in `../d_scratch/` and `../free-pascal_scratch/`, are finished too, for compiled languages with mutation and explicit memory.
 3. **Cairo**: its syntax comes from Rust, and it is the only track with exercises on ownership and on traits.
-   Some of its exercises are taken from Rust's, and several teach more than one concept.
+   Several of its exercises teach more than one concept.
 4. **Gleam**, **Swift**, **C++** and **Go**: for custom types, `Result`, generics, closures, pointers and references.
 
 To see which tracks teach a concept, use the `find-concept-exercises` skill or `../../exclones/concept_exercises.md`.
@@ -40,8 +30,7 @@ These are enforced by `bin/configlet lint` or `scripts/check_prerequisites.py`, 
 
 - Concepts and concept exercises are strictly 1:1, as on the user's other tracks: each exercise teaches exactly one concept, and each concept is taught by at most one exercise (none, if it is docs only).
 - Exactly one exercise has no `prerequisites`: the first.
-  On the user's other tracks it is `lasagna`, which teaches `basics`.
-  Rust has `lucians-luscious-lasagna`, which teaches `functions`; ask the user which to use, unless `STATUS.md` records the answer.
+  It is `lasagna`, which teaches `basics`, as on the user's other tracks.
 - Every other exercise has one or more `prerequisites`, each of them a concept taught by some other exercise.
 - The prerequisite graph has no cycles.
 - Each exercise must be solvable with its own concept plus those up its prerequisite chain.
@@ -67,22 +56,20 @@ These are enforced by `bin/configlet lint` or `scripts/check_prerequisites.py`, 
 The plan lives in `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, which the other skills read.
 If it exists, read it first, and propose changes to it rather than starting again.
 
-1. Show the proposal as an ordered table with the columns: concept slug, exercise slug, prerequisites, source track/exercise to adapt, and status (existing, rewrite, split, new).
-   Add a list of the existing concepts and exercises that are to be retired, each with a reason.
+1. Show the proposal as an ordered table with the columns: concept slug, exercise slug, prerequisites, source track/exercise to adapt.
 2. Once the user agrees, or straight away if they asked not to be consulted, write it into the roadmap: a section on design principles, one on open questions, and `## Concepts`, with one entry per concept, in syllabus order, in exactly this format, which the `flowchart` skill and `scripts/check_prerequisites.py` parse:
 
    ```markdown
    ### `booleans`
 
-   - **Prerequisites**: `functions`
+   - **Prerequisites**: `basics`
    - **Teaches**: ...
    - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): ...
-   - **Note**: (only where needed, such as what happens to upstream's version)
+   - **Note**: (only where needed)
    ```
 
    The first concept has `- **Prerequisites**: None`, and a concept without an exercise has `- **Concept Exercise**: None: docs only`.
-   A concept has ` ✅` at the end of its heading once its docs meet the standard of `CLAUDE.md`, so upstream's concepts start **without** one.
+   A concept has ` ✅` at the end of its heading once its docs are written.
    Do not change what an entry marked ✅ teaches without changing its docs to match.
    Record undecided choices under **Open questions**, and decisions about the way of working in `STATUS.md`.
 3. After changing the roadmap, run the `flowchart` skill to regenerate `docs/learning-path-development/flowchart.md`, and `scripts/check_prerequisites.py`.
-   Its errors are the list of differences between the plan and upstream's `config.json`: they should go down as the work goes on.

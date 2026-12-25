@@ -1,6 +1,6 @@
 ---
 name: add-concept
-description: Write, or rewrite, the files of a concept in the Exercism Rust track (about.md, introduction.md, links.json, .meta/config.json) and its entry in the concepts list in config.json. Use when asked to add, draft, write up or rewrite a concept, to bring an existing upstream concept up to standard, or to port a concept from another track.
+description: Write the files for a new concept in the Exercism Rust track (about.md, introduction.md, links.json, .meta/config.json) and add it to the concepts list in config.json. Use when asked to add, draft or write up a concept, or to port a concept from another track.
 ---
 
 # Add Concept
@@ -12,7 +12,7 @@ Follow the Markdown, code, wording and link style in `CLAUDE.md`: in particular,
 
 Read the concept's entry in the roadmap, `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`.
 Its **Teaches** list sets the scope of `about.md`, and its **Prerequisites** say what the reader already knows.
-If the concept has no entry, or there is no roadmap, propose one (see `syllabus-design`) and confirm it with the user before writing any files.
+If the concept has no entry, propose one (see `syllabus-design`) and confirm it with the user before writing any files.
 
 Each concept is practised by a single concept exercise, which should be easy for an experienced Rust programmer and challenging, but not too hard, for a learner.
 If the **Teaches** list covers too many ideas for one exercise, split the concept in the roadmap before writing anything, and tell the user.
@@ -41,22 +41,13 @@ Then add an entry to `concepts[]` in the top-level `config.json`, in syllabus or
 Where the docs mention another concept of this syllabus, link it with a `concept-` label, following **Links between concepts** in `CLAUDE.md`.
 Never guess a documentation URL.
 
-### If upstream already has the concept
-
-Read its docs first, and keep what is true and clear.
-Most of it needs rewriting: many introductions are a few words, examples do not compile or do not show their results, and some topics belong to other concepts.
-
-- Keep the `slug` and `uuid`.
-- Keep the existing `authors`, and add `colinleach` to them if most of the text is new, or to `contributors` if not.
-- If the introduction changes, and an exercise teaches the concept, give it an `introduction.md.tpl` (see `add-concept-exercise`) and regenerate its introduction.
-
 ## Sources
 
 Never start from a blank sheet.
 Find the same concept on other tracks with the `find-concept-exercises` skill.
 
 - For the shape and style of the docs: OCaml and Idris, in `../ocaml_scratch/concepts/` and `../idris_scratch/concepts/`, and Julia and R.
-- For content: upstream's Rust docs; Cairo for ownership and traits; Gleam, Swift, C++ and Go for the rest.
+- For content: Cairo for ownership and traits; Gleam, Swift, C++ and Go for the rest.
 - For Rust itself: [the book](https://doc.rust-lang.org/book/), [the reference](https://doc.rust-lang.org/reference/), and the [standard library docs](https://doc.rust-lang.org/std/), which settle any question about a name, a type or whether a method is stable.
 
 Never copy text: read, then write it afresh.
@@ -69,8 +60,7 @@ So read **Traps** in `CLAUDE.md`, and check every claim with a trial.
    It must report no problems.
    It does not see blocks marked `text`, `toml` or `rust,ignore`, so check those by hand.
 2. `scripts/check_links.py <slug>`: every link loads, its title is the page you meant, and every anchor exists.
-3. `scripts/check_prerequisites.py`: nothing new about this concept, and no link in `introduction.md` that leads outside the prerequisite chain.
-   Errors about concepts that have not been worked on yet are expected.
+3. `scripts/check_prerequisites.py`: no errors.
 4. `bin/configlet lint`.
 5. `git status` and `git diff`: only the concept's files, its `config.json` entry and the roadmap changed.
 

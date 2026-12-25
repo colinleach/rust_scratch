@@ -9,8 +9,8 @@ For each exercise:
 
 - the exemplar passes in the test runner;
 - the stub compiles, and every test of it fails at a `todo!()`;
-- neither the exemplar nor the stub gives a compiler warning
-  (upstream's CI uses clippy too, which the image does not have);
+- neither the exemplar nor the stub gives a warning from the compiler, in the image,
+  or from clippy, with the local Rust, which also checks the formatting;
 - every test but the first has `#[ignore]`, and no name in the stub starts with an underscore;
 - each `rust` example in the instructions gives the result shown, with the exemplar,
   under the same rules as in scripts/check_concept_docs.py.
@@ -22,8 +22,10 @@ For each exercise:
 
 import argparse
 import json
+import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -42,6 +44,10 @@ for kind in exemplar stub; do
   RUSTFLAGS="-D warnings" cargo check --offline --quiet --tests 2>/tmp/log || { echo "the $kind has warnings:"; cat /tmp/log; }
 done
 """
+
+
+# A shell started before Rust was installed does not have this on its path.
+LOCAL = os.environ | {"PATH": f"{Path.home()}/.cargo/bin:{os.environ['PATH']}"}
 
 
 def read(exercise, kind):
@@ -65,6 +71,23 @@ def check_stub(exercise):
 def check_warnings(exercise):
     done = docker(exercise.resolve(), WARNINGS)
     return [done.stdout.rstrip()] if done.stdout.strip() else []
+
+
+def check_lints(exercise):
+    if not shutil.which("cargo", path=LOCAL["PATH"]):
+        return ["clippy and rustfmt did not run, since there is no local cargo"]
+    problems = []
+    for kind in ("exemplar", "solution"):
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp) / exercise.name
+            shutil.copytree(exercise, work, ignore=IGNORE)
+            (work / "src/lib.rs").write_text(read(exercise, kind))
+            for command in (["cargo", "clippy", "--quiet", "--tests", "--", "--deny", "warnings"],
+                            ["cargo", "fmt", "--check"]):
+                done = subprocess.run(command, cwd=work, env=LOCAL, capture_output=True, text=True)
+                if done.returncode:
+                    problems.append(f"the {kind} fails {' '.join(command[:2])}:\n{done.stdout}{done.stderr}")
+    return problems
 
 
 def check_text(exercise):
@@ -137,7 +160,7 @@ def main():
     with ThreadPoolExecutor(args.j) as pool:
         for slug in slugs:
             exercise = EXERCISES / slug
-            for f in (check_exemplar, check_stub, check_warnings, check_text, check_instructions):
+            for f in (check_exemplar, check_stub, check_warnings, check_lints, check_text, check_instructions):
                 jobs.append((slug, pool.submit(f, exercise)))
             found = sorted((args.trials / slug).glob("*.rs")) if args.trials else []
             trials += len(found)
